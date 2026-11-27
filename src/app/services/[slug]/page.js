@@ -1,0 +1,440 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { 
+  allServices, 
+  getServiceBySlug, 
+  getAllServiceSlugs, 
+  serviceCategories 
+} from "@/data/servicesData";
+import { 
+  CheckCircle, 
+  ArrowRight, 
+  ShieldCheck, 
+  Phone, 
+  HelpCircle, 
+  Layers, 
+  Zap, 
+  TrendingUp, 
+  Check, 
+  Award 
+} from "lucide-react";
+import GoogleReviews from "@/components/GoogleReviews";
+
+// Generate static params for all 22 dedicated service pages
+export async function generateStaticParams() {
+  return getAllServiceSlugs().map((slug) => ({
+    slug,
+  }));
+}
+
+// Generate dynamic metadata for each service page
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const service = getServiceBySlug(slug);
+
+  if (!service) {
+    return {
+      title: "Service Not Found | Ahmad Local SEO Expert",
+    };
+  }
+
+  return {
+    title: service.metaTitle,
+    description: service.metaDescription,
+    alternates: {
+      canonical: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+    },
+    openGraph: {
+      title: service.metaTitle,
+      description: service.metaDescription,
+      url: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+      type: "website",
+    },
+  };
+}
+
+export default async function ServiceDetailPage({ params }) {
+  const { slug } = await params;
+  const service = getServiceBySlug(slug);
+
+  if (!service) {
+    notFound();
+  }
+
+  // Find related services from other categories or within same category
+  const relatedServices = allServices
+    .filter((s) => s.slug !== service.slug)
+    .slice(0, 4);
+
+  // FAQ Schema JSON-LD for rich snippets
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: service.faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.title,
+    description: service.shortDesc,
+    provider: {
+      "@type": "ProfessionalService",
+      name: "Ahmad Local SEO Expert",
+      telephone: "+923196902479",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony",
+        addressLocality: "Multan",
+        postalCode: "60000",
+        addressCountry: "PK",
+      },
+    },
+    areaServed: ["US", "GB", "CA", "AU", "PK"],
+  };
+
+  return (
+    <main style={{ minHeight: "100vh", background: "var(--white)" }}>
+      {/* Structured Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+
+      {/* ── Hero Section ── */}
+      <section style={{ 
+        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        color: "white", 
+        padding: "135px 0 75px", 
+        position: "relative" 
+      }}>
+        <div className="container" style={{ maxWidth: "1000px" }}>
+          {/* Breadcrumb */}
+          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "rgba(255,255,255,0.7)" }}>
+            <Link href="/" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Home</Link>
+            {" / "}
+            <Link href="/services" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Services</Link>
+            {" / "}
+            <span style={{ color: "var(--primary)", fontWeight: "600" }}>{service.title}</span>
+          </nav>
+
+          <div style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "8px",
+            background: "rgba(16, 96, 208, 0.25)",
+            border: "1px solid rgba(16, 96, 208, 0.45)",
+            padding: "8px 18px",
+            borderRadius: "50px",
+            fontSize: "0.9rem",
+            fontWeight: "600",
+            marginBottom: "20px",
+            color: "#60a5fa"
+          }}>
+            <Award size={16} /> {service.heroBadge}
+          </div>
+
+          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "white", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
+            {service.headline}
+          </h1>
+
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "rgba(255,255,255,0.85)", marginBottom: "35px", maxWidth: "880px" }}>
+            {service.subheadline}
+          </p>
+
+          <div style={{ display: "flex", gap: "15px", flexWrap: "wrap", alignItems: "center" }}>
+            <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 32px" }}>
+              Claim Free SEO Audit <ArrowRight size={18} />
+            </Link>
+            <a 
+              href="tel:+923196902479" 
+              className="btn btn-call-nav" 
+              style={{ padding: "16px 28px" }}
+              aria-label="Call Now: 03196902479"
+            >
+              <Phone size={18} /> +92 319 6902479
+            </a>
+            <a 
+              href="https://wa.me/923196902479" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="btn btn-outline" 
+              style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)", padding: "16px 28px" }}
+            >
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Service Coverage & Technical Scope ── */}
+      <section style={{ padding: "50px 0", background: "rgba(0, 48, 96, 0.02)", borderBottom: "1px solid var(--border)" }}>
+        <div className="container" style={{ maxWidth: "1000px" }}>
+          <div style={{ 
+            background: "white", 
+            borderRadius: "20px", 
+            padding: "35px", 
+            border: "1px solid var(--border)", 
+            boxShadow: "var(--shadow)" 
+          }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "35px" }}>
+              <div>
+                <h3 style={{ fontSize: "1.15rem", marginBottom: "15px", display: "flex", alignItems: "center", gap: "8px", color: "var(--dark-navy)" }}>
+                  <Layers className="text-primary" size={20} /> Included Core Capabilities
+                </h3>
+                <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+                  {service.mappedServices.map((ms, i) => (
+                    <div key={i} style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "0.95rem" }}>
+                      <CheckCircle size={16} style={{ color: "var(--primary)", flexShrink: 0 }} />
+                      <span style={{ fontWeight: "600", color: "var(--text-main)" }}>{ms}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h3 style={{ fontSize: "1.15rem", marginBottom: "15px", display: "flex", alignItems: "center", gap: "8px", color: "var(--dark-navy)" }}>
+                  <Zap className="text-primary" size={20} /> Technical Deliverables
+                </h3>
+                <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+                  {service.technicalComponents.map((tc, i) => (
+                    <div key={i} style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "0.95rem" }}>
+                      <span style={{ 
+                        width: "8px", 
+                        height: "8px", 
+                        borderRadius: "50%", 
+                        background: "var(--primary)", 
+                        display: "inline-block", 
+                        flexShrink: 0 
+                      }} />
+                      <span style={{ color: "var(--text-muted)" }}>{tc}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Key Strategic Benefits ── */}
+      <section className="section-padding">
+        <div className="container" style={{ maxWidth: "1100px" }}>
+          <div style={{ textAlign: "center", maxWidth: "750px", margin: "0 auto 50px" }}>
+            <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
+              Measurable Business Impact
+            </div>
+            <h2 style={{ fontSize: "2.4rem", marginBottom: "15px" }}>
+              Why Invest in Professional {service.title}?
+            </h2>
+            <p style={{ color: "var(--text-muted)", fontSize: "1.05rem" }}>
+              Every deliverable is calibrated to produce tangible commercial growth, higher customer acquisition, and defensible digital authority.
+            </p>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "25px" }}>
+            {service.benefits.map((benefit, idx) => (
+              <div 
+                key={idx}
+                style={{ 
+                  background: "white", 
+                  padding: "30px", 
+                  borderRadius: "18px", 
+                  border: "1px solid var(--border)", 
+                  boxShadow: "var(--shadow)",
+                  display: "flex",
+                  gap: "16px",
+                  alignItems: "flex-start",
+                  transition: "var(--transition)"
+                }}
+              >
+                <div style={{ 
+                  width: "42px", 
+                  height: "42px", 
+                  borderRadius: "12px", 
+                  background: "var(--light-blue)", 
+                  display: "flex", 
+                  alignItems: "center", 
+                  justifyContent: "center", 
+                  flexShrink: 0 
+                }}>
+                  <Check size={20} className="text-primary" />
+                </div>
+                <div>
+                  <h3 style={{ fontSize: "1.1rem", marginBottom: "8px", fontWeight: "700" }}>Key Benefit #{idx + 1}</h3>
+                  <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: "1.6" }}>{benefit}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 4-Step Strategic Execution Process ── */}
+      <section style={{ background: "rgba(0, 48, 96, 0.02)", padding: "90px 0", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
+        <div className="container" style={{ maxWidth: "1100px" }}>
+          <div style={{ textAlign: "center", maxWidth: "700px", margin: "0 auto 50px" }}>
+            <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
+              Structured Methodology
+            </div>
+            <h2 style={{ fontSize: "2.4rem", marginBottom: "15px" }}>Our 4-Step Execution Framework</h2>
+            <p style={{ color: "var(--text-muted)" }}>
+              A disciplined, milestone-driven process ensuring predictable delivery and compounding results.
+            </p>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "25px" }}>
+            {service.process.map((step, idx) => (
+              <div 
+                key={idx}
+                style={{ 
+                  background: "white", 
+                  padding: "35px 25px", 
+                  borderRadius: "20px", 
+                  border: "1px solid var(--border)",
+                  boxShadow: "var(--shadow)",
+                  position: "relative"
+                }}
+              >
+                <div style={{ 
+                  fontSize: "2rem", 
+                  fontWeight: "800", 
+                  color: "var(--primary)", 
+                  fontFamily: "Outfit, sans-serif", 
+                  marginBottom: "15px",
+                  opacity: 0.85
+                }}>
+                  {step.step}
+                </div>
+                <h3 style={{ fontSize: "1.2rem", marginBottom: "12px", fontWeight: "700" }}>{step.title}</h3>
+                <p style={{ color: "var(--text-muted)", fontSize: "0.92rem", lineHeight: "1.7" }}>{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Frequently Asked Questions ── */}
+      <section className="section-padding">
+        <div className="container" style={{ maxWidth: "900px" }}>
+          <div style={{ textAlign: "center", marginBottom: "45px" }}>
+            <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
+              Direct Answers
+            </div>
+            <h2 style={{ fontSize: "2.3rem", marginBottom: "15px" }}>Frequently Asked Questions</h2>
+            <p style={{ color: "var(--text-muted)" }}>
+              Clear, honest explanations regarding our {service.title}.
+            </p>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+            {service.faqs.map((faq, i) => (
+              <div 
+                key={i}
+                style={{ 
+                  background: "white", 
+                  borderRadius: "16px", 
+                  padding: "28px 30px", 
+                  border: "1px solid var(--border)",
+                  boxShadow: "var(--shadow)"
+                }}
+              >
+                <h3 style={{ fontSize: "1.15rem", marginBottom: "12px", display: "flex", alignItems: "flex-start", gap: "10px", color: "var(--dark-navy)" }}>
+                  <HelpCircle size={20} className="text-primary" style={{ flexShrink: 0, marginTop: "2px" }} />
+                  {faq.q}
+                </h3>
+                <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: "1.7", paddingLeft: "30px" }}>
+                  {faq.a}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Client Reviews ── */}
+      <GoogleReviews />
+
+      {/* ── Related Services (Internal Linking) ── */}
+      <section style={{ padding: "80px 0", background: "rgba(0, 48, 96, 0.02)", borderTop: "1px solid var(--border)" }}>
+        <div className="container" style={{ maxWidth: "1100px" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "40px", flexWrap: "wrap", gap: "20px" }}>
+            <div>
+              <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "8px" }}>
+                Explore More Solutions
+              </div>
+              <h2 style={{ fontSize: "2rem" }}>Complementary Digital Growth Services</h2>
+            </div>
+            <Link href="/services" className="btn btn-outline" style={{ padding: "12px 24px" }}>
+              View All 22 Services <ArrowRight size={16} />
+            </Link>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "20px" }}>
+            {relatedServices.map((rel, idx) => (
+              <Link 
+                key={idx}
+                href={`/services/${rel.slug}`}
+                style={{ 
+                  textDecoration: "none", 
+                  background: "white", 
+                  padding: "25px", 
+                  borderRadius: "16px", 
+                  border: "1px solid var(--border)",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "space-between",
+                  transition: "var(--transition)"
+                }}
+              >
+                <div>
+                  <h4 style={{ color: "var(--dark-navy)", fontSize: "1.1rem", marginBottom: "10px" }}>{rel.title}</h4>
+                  <p style={{ color: "var(--text-muted)", fontSize: "0.88rem", lineHeight: "1.6", marginBottom: "15px" }}>{rel.shortDesc}</p>
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--primary)", fontWeight: "600", fontSize: "0.88rem" }}>
+                  Learn More <ArrowRight size={14} />
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Consultation & Audit CTA ── */}
+      <section style={{ 
+        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        color: "white", 
+        padding: "90px 0", 
+        textAlign: "center" 
+      }}>
+        <div className="container" style={{ maxWidth: "800px" }}>
+          <h2 style={{ fontSize: "clamp(2rem, 4vw, 2.8rem)", color: "white", marginBottom: "15px" }}>
+            Ready to Accelerate Your Search Dominance?
+          </h2>
+          <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
+            Contact Ahmad Local SEO Expert today for a free custom audit and strategic consultation tailored specifically to your website.
+          </p>
+          <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
+            <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>
+              Request Free SEO Audit
+            </Link>
+            <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
+              WhatsApp Directly
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

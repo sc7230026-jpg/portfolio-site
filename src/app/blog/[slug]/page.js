@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const siteUrl = "https://ahmad-seo-pro.vercel.app";
+  const siteUrl = "https://ahmad-local-seo-expert.vercel.app";
   const canonicalUrl = `${siteUrl}/blog/${post.slug}`;
 
   return {

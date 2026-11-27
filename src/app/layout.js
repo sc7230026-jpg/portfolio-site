@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "MarketingAgency",
     "name": "Ahmad Local SEO Expert",
-    "url": "https://ahmad-seo-pro.vercel.app/",
+    "url": "https://ahmad-local-seo-expert.vercel.app/",
     "telephone": "+92 319 6902479",
     "address": {
       "@type": "PostalAddress",

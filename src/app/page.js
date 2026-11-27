@@ -58,33 +58,39 @@ export default function Home() {
   const services = [
     {
       title: "Local SEO Services",
-      desc: "Dominate search results in Multan. We optimize your business website for localized keywords to ensure high search visibility.",
-      path: "/services/local-seo-multan",
-      points: ["Multan Specific Keyword Targeting", "Local Schema Markup", "Local Citation Building"]
+      desc: "Dominate Google Maps 3-Pack and regional searches with localized optimization.",
+      path: "/services/local-seo",
+      points: ["Google Maps 3-Pack Domination", "Local Schema Markup", "Local Citation Building"]
     },
     {
-      title: "Google My Business Optimization",
+      title: "Google Business Profile Optimization",
       desc: "Get featured in the Google Maps Local 3-Pack. Complete audit and ongoing optimization for higher GMB rankings.",
-      path: "/gmb-optimization",
+      path: "/services/google-business-profile",
       points: ["GMB Profile Audit", "Review Acquisition Strategy", "Google Maps Spam Fighting"]
     },
     {
-      title: "Keyword Research & Strategy",
-      desc: "Uncover high-intent keywords that your Multan and Pakistan customers are searching for to drive ready-to-buy traffic.",
-      path: "/services",
-      points: ["Search Volume Analysis", "Competitor Keyword Gap", "Intent-Based Mapping"]
-    },
-    {
-      title: "On-Page SEO Optimization",
-      desc: "Align your website content, meta tags, and internal link structure with Google algorithms for higher organic rankings.",
-      path: "/services",
-      points: ["Meta Title & Description Tuning", "H1-H6 Heading Optimization", "Content Quality Enhancement"]
+      title: "Organic SEO Services",
+      desc: "Comprehensive organic search engine optimization to build long-term traffic and topical authority.",
+      path: "/services/seo",
+      points: ["Topical Map Architecture", "Competitor Keyword Gap", "Intent-Based Content"]
     },
     {
       title: "Technical SEO Audits & Fixes",
       desc: "Speed up your site, fix crawl errors, and optimize mobile responsiveness to improve Google crawling and user experience.",
-      path: "/seo-audit",
-      points: ["Page Speed Optimization", "Sitemap & Robots.txt Tuning", "Indexation Issue Resolutions"]
+      path: "/services/technical-seo",
+      points: ["Page Speed & Core Web Vitals", "Sitemap & Robots.txt Tuning", "Indexation Issue Resolutions"]
+    },
+    {
+      title: "Custom Web Design & UI/UX",
+      desc: "Modern, high-converting digital interfaces engineered for speed and aesthetic authority.",
+      path: "/services/web-design",
+      points: ["Mobile-First UX", "Conversion Rate Optimization", "Clean Typography & Layouts"]
+    },
+    {
+      title: "Custom Web Development",
+      desc: "Scalable, secure Next.js and WordPress websites engineered for rapid performance and flawless SEO.",
+      path: "/services/web-development",
+      points: ["Next.js & React Full-Stack", "Custom WordPress Development", "Sub-Second Load Times"]
     }
   ];
 
@@ -330,6 +336,12 @@ export default function Home() {
               </FadeUp>
             ))}
           </div>
+
+          <div style={{ textAlign: "center", marginTop: "50px" }}>
+            <Link href="/services" className="btn btn-primary" style={{ padding: "16px 36px" }}>
+              Explore All 22 Services & 51 Capabilities <ArrowRight size={18} />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -338,9 +350,9 @@ export default function Home() {
         <div className="container">
           <FadeUp className="text-center">
             <div className="badge">Proven SEO Results</div>
-            <h2 className="section-title">Real Growth Stories in Multan</h2>
+            <h2 className="section-title">Client Success Stories & Case Studies</h2>
             <p className="section-subtitle">
-              See how we optimized local businesses to capture first-page real estate on Google.
+              See how we optimize local and international businesses to capture top Google rankings.
             </p>
           </FadeUp>
 
@@ -376,12 +388,18 @@ export default function Home() {
                     </div>
                   </div>
 
-                  <Link href="/results" className="btn btn-outline" style={{ width: "100%", justifyContent: "center" }}>
+                  <Link href="/case-studies" className="btn btn-outline" style={{ width: "100%", justifyContent: "center" }}>
                     View Full Case Study
                   </Link>
                 </div>
               </FadeUp>
             ))}
+          </div>
+
+          <div style={{ textAlign: "center", marginTop: "40px" }}>
+            <Link href="/case-studies" className="btn btn-outline" style={{ padding: "14px 32px" }}>
+              View All Case Studies & Results <ArrowRight size={16} />
+            </Link>
           </div>
         </div>
       </section>

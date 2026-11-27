@@ -2,14 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, useEffect } from "react";
-import { Menu, X, Phone } from "lucide-react";
+import { useState, useEffect, useRef } from "react";
+import { Menu, X, Phone, ChevronDown, Search, Palette, Code, TrendingUp } from "lucide-react";
 import Logo from "@/components/Logo";
 
 export default function Navbar() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
+  const [servicesDropdown, setServicesDropdown] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const dropdownRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,16 +25,78 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Close dropdown on outside click
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
+        setServicesDropdown(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
   const toggleMenu = () => setIsOpen(!isOpen);
-  const closeMenu = () => setIsOpen(false);
+  const closeMenu = () => {
+    setIsOpen(false);
+    setServicesDropdown(false);
+  };
 
   const navLinks = [
     { name: "Home", path: "/" },
-    { name: "Services", path: "/services" },
-    { name: "Results", path: "/results" },
-    { name: "Packages", path: "/packages" },
-    { name: "Tools", path: "/tools" },
+    { name: "About", path: "/about" },
+    { name: "Services", path: "/services", hasDropdown: true },
+    { name: "Case Studies", path: "/case-studies" },
+    { name: "Portfolio", path: "/portfolio" },
     { name: "Blog", path: "/blog" },
+    { name: "Contact", path: "/contact" },
+  ];
+
+  const serviceCategoriesMenu = [
+    {
+      title: "SEO & Local SEO",
+      href: "/services",
+      icon: <Search size={18} className="text-primary" />,
+      items: [
+        { name: "Local SEO Services", path: "/services/local-seo" },
+        { name: "Google Business Profile", path: "/services/google-business-profile" },
+        { name: "Organic SEO Services", path: "/services/seo" },
+        { name: "Technical SEO", path: "/services/technical-seo" },
+      ]
+    },
+    {
+      title: "Web Design",
+      href: "/services",
+      icon: <Palette size={18} className="text-primary" />,
+      items: [
+        { name: "Custom Web Design", path: "/services/web-design" },
+        { name: "WordPress Web Design", path: "/services/wordpress-web-design" },
+        { name: "E-commerce Web Design", path: "/services/ecommerce-web-design" },
+        { name: "Landing Page Design", path: "/services/landing-page-design" },
+      ]
+    },
+    {
+      title: "Web Development",
+      href: "/services",
+      icon: <Code size={18} className="text-primary" />,
+      items: [
+        { name: "Custom Web Development", path: "/services/web-development" },
+        { name: "WordPress Development", path: "/services/wordpress-development" },
+        { name: "E-commerce Development", path: "/services/ecommerce-development" },
+        { name: "Website Maintenance", path: "/services/website-maintenance" },
+      ]
+    },
+    {
+      title: "Digital Marketing",
+      href: "/services",
+      icon: <TrendingUp size={18} className="text-primary" />,
+      items: [
+        { name: "Digital Marketing Strategy", path: "/services/digital-marketing" },
+        { name: "Google Ads (PPC)", path: "/services/google-ads" },
+        { name: "Meta Ads (FB/Insta)", path: "/services/meta-ads" },
+        { name: "Lead Generation", path: "/services/lead-generation" },
+      ]
+    }
   ];
 
   return (
@@ -42,18 +106,101 @@ export default function Navbar() {
 
         {/* Desktop Links */}
         <ul className="nav-links">
-          {navLinks.map((link) => (
-            <li key={link.path}>
-              <Link
-                href={link.path}
-                className={pathname === link.path ? "active" : ""}
-              >
-                {link.name}
-              </Link>
-            </li>
-          ))}
+          {navLinks.map((link) => {
+            if (link.hasDropdown) {
+              return (
+                <li 
+                  key={link.path}
+                  ref={dropdownRef}
+                  style={{ position: "relative" }}
+                  onMouseEnter={() => setServicesDropdown(true)}
+                  onMouseLeave={() => setServicesDropdown(false)}
+                >
+                  <Link
+                    href={link.path}
+                    className={pathname.startsWith("/services") ? "active" : ""}
+                    style={{ display: "inline-flex", alignItems: "center", gap: "4px" }}
+                  >
+                    {link.name} <ChevronDown size={14} style={{ transform: servicesDropdown ? "rotate(180deg)" : "rotate(0deg)", transition: "0.2s" }} />
+                  </Link>
+
+                  {/* Mega Dropdown Menu */}
+                  {servicesDropdown && (
+                    <div
+                      style={{
+                        position: "absolute",
+                        top: "100%",
+                        left: "-180px",
+                        width: "680px",
+                        background: "rgba(0, 48, 96, 0.98)",
+                        backdropFilter: "blur(20px)",
+                        border: "1px solid rgba(255,255,255,0.12)",
+                        borderRadius: "16px",
+                        padding: "24px",
+                        boxShadow: "0 20px 50px rgba(0,0,0,0.3)",
+                        display: "grid",
+                        gridTemplateColumns: "1fr 1fr",
+                        gap: "20px",
+                        zIndex: 1000,
+                      }}
+                    >
+                      {serviceCategoriesMenu.map((cat, cIdx) => (
+                        <div key={cIdx} style={{ background: "rgba(255,255,255,0.03)", padding: "14px", borderRadius: "10px" }}>
+                          <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "10px", color: "white", fontWeight: "700", fontSize: "0.95rem" }}>
+                            {cat.icon}
+                            <span>{cat.title}</span>
+                          </div>
+                          <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+                            {cat.items.map((sub, sIdx) => (
+                              <Link
+                                key={sIdx}
+                                href={sub.path}
+                                onClick={closeMenu}
+                                style={{
+                                  color: "rgba(255,255,255,0.75)",
+                                  textDecoration: "none",
+                                  fontSize: "0.85rem",
+                                  transition: "0.2s",
+                                  padding: "4px 0",
+                                }}
+                                onMouseEnter={(e) => (e.target.style.color = "var(--primary)")}
+                                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.75)")}
+                              >
+                                • {sub.name}
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                      <div style={{ gridColumn: "1 / -1", textAlign: "center", borderTop: "1px solid rgba(255,255,255,0.1)", paddingTop: "12px" }}>
+                        <Link
+                          href="/services"
+                          onClick={closeMenu}
+                          style={{ color: "var(--primary)", fontWeight: "600", fontSize: "0.9rem", textDecoration: "none" }}
+                        >
+                          View All 22 Services & 51 Capabilities &rarr;
+                        </Link>
+                      </div>
+                    </div>
+                  )}
+                </li>
+              );
+            }
+
+            return (
+              <li key={link.path}>
+                <Link
+                  href={link.path}
+                  className={pathname === link.path ? "active" : ""}
+                >
+                  {link.name}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
 
+        {/* CTA buttons */}
         <div className="nav-cta">
           <a href="tel:+923196902479" className="btn btn-call-nav" style={{ padding: "12px 24px" }} aria-label="Call Now: 03196902479">
             <Phone size={16} /> Call Now
@@ -78,12 +225,14 @@ export default function Navbar() {
             top: "90px",
             left: "0",
             width: "100%",
+            maxHeight: "calc(100vh - 90px)",
+            overflowY: "auto",
             background: "rgba(0, 48, 96, 0.98)",
             backdropFilter: "blur(15px)",
-            padding: "40px 20px",
+            padding: "30px 20px",
             borderBottom: "1px solid rgba(255,255,255,0.1)",
             textAlign: "center",
-            gap: "25px",
+            gap: "20px",
             zIndex: "999",
           }}
         >
@@ -94,8 +243,8 @@ export default function Navbar() {
               onClick={closeMenu}
               style={{
                 textDecoration: "none",
-                color: pathname === link.path ? "var(--primary)" : "rgba(255,255,255,0.8)",
-                fontSize: "1.2rem",
+                color: pathname === link.path ? "var(--primary)" : "rgba(255,255,255,0.85)",
+                fontSize: "1.15rem",
                 fontWeight: "600",
                 transition: "0.3s",
               }}
@@ -103,7 +252,7 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <div style={{ display: "flex", flexDirection: "column", gap: "15px", marginTop: "20px" }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: "12px", marginTop: "15px" }}>
             <a
               href="tel:+923196902479"
               className="btn btn-call-nav"
@@ -111,7 +260,7 @@ export default function Navbar() {
               onClick={closeMenu}
               aria-label="Call Now: 03196902479"
             >
-              <Phone size={16} /> Call Now
+              <Phone size={16} /> Call Now: +92 319 6902479
             </a>
             <Link
               href="/seo-audit"

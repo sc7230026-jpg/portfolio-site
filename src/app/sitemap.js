@@ -1,71 +1,52 @@
-/**
- * Dynamic sitemap for Ahmad Local SEO Expert website.
- * Served at /sitemap.xml
- */
+import { getAllServiceSlugs } from "@/data/servicesData";
+import { targetLocations } from "@/data/locationsData";
+import { blogPosts } from "@/data/blogData";
 
 export default function sitemap() {
   const baseUrl = "https://ahmad-local-seo-expert.vercel.app";
+  const currentDate = new Date().toISOString().split("T")[0];
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/local-seo-multan`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/gmb-optimization`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/seo-audit`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/packages`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/results`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/tools`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
+  // 1. Static Core Pages
+  const staticRoutes = [
+    { url: `${baseUrl}`, lastModified: currentDate, changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/about`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/services`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${baseUrl}/case-studies`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${baseUrl}/portfolio`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/blog`, lastModified: currentDate, changeFrequency: "daily", priority: 0.8 },
+    { url: `${baseUrl}/contact`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/seo-audit`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${baseUrl}/packages`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/results`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/gmb-optimization`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/privacy-policy`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${baseUrl}/terms-and-conditions`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
   ];
+
+  // 2. 22 Dedicated Service Pages
+  const serviceRoutes = getAllServiceSlugs().map((slug) => ({
+    url: `${baseUrl}/services/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: "weekly",
+    priority: 0.85,
+  }));
+
+  // 3. Regional Location Pages
+  const locationRoutes = targetLocations.map((loc) => ({
+    url: `${baseUrl}/locations/${loc.slug}`,
+    lastModified: currentDate,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  // 4. Dynamic Blog Post URLs
+  const blogRoutes = (blogPosts || []).map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: post.date || currentDate,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...locationRoutes, ...blogRoutes];
 }
