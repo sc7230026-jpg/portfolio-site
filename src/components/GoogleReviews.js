@@ -1,10 +1,61 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { ExternalLink } from "lucide-react";
+import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { googleReviews } from "@/data/googleReviewsData";
 
 export default function GoogleReviews({ isDark = false }) {
+  const scrollerRef = useRef(null);
+  const pausedUntilRef = useRef(0);
+  const hoveringRef = useRef(false);
+
+  // Auto-scroll right to left; arrows let the user move it manually.
+  useEffect(() => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let raf;
+    const step = () => {
+      if (!hoveringRef.current && Date.now() > pausedUntilRef.current) {
+        el.scrollLeft += 0.6;
+        const half = el.scrollWidth / 2;
+        if (el.scrollLeft >= half) el.scrollLeft -= half;
+      }
+      raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, []);
+
+  const move = (dir) => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    pausedUntilRef.current = Date.now() + 4000;
+    const half = el.scrollWidth / 2;
+    if (dir < 0 && el.scrollLeft < 400) el.scrollLeft += half;
+    el.scrollBy({ left: dir * 384, behavior: "smooth" });
+  };
+
+  const arrowStyle = (side) => ({
+    position: "absolute",
+    [side]: "-22px",
+    top: "50%",
+    transform: "translateY(-50%)",
+    zIndex: 2,
+    width: "44px",
+    height: "44px",
+    borderRadius: "50%",
+    border: "1px solid rgba(0, 48, 96, 0.15)",
+    background: "#FFFFFF",
+    color: "#003060",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    cursor: "pointer",
+    boxShadow: "0 6px 18px rgba(0, 48, 96, 0.15)",
+  });
+
   return (
     <section
       className="section-padding"
@@ -44,8 +95,21 @@ export default function GoogleReviews({ isDark = false }) {
           </p>
         </div>
 
-        {/* Reviews marquee: 3-4 cards visible, scrolling right to left */}
-        <div className="reviews-marquee">
+        {/* Reviews marquee: 3-4 same-size cards, auto-scroll + arrows */}
+        <div style={{ position: "relative" }}>
+          <button type="button" aria-label="Previous reviews" onClick={() => move(-1)} style={arrowStyle("left")} className="reviews-arrow">
+            <ChevronLeft size={22} />
+          </button>
+          <button type="button" aria-label="Next reviews" onClick={() => move(1)} style={arrowStyle("right")} className="reviews-arrow">
+            <ChevronRight size={22} />
+          </button>
+        <div
+          className="reviews-marquee"
+          ref={scrollerRef}
+          onMouseEnter={() => { hoveringRef.current = true; }}
+          onMouseLeave={() => { hoveringRef.current = false; }}
+          onTouchStart={() => { pausedUntilRef.current = Date.now() + 4000; }}
+        >
           <div className="reviews-track">
           {[...googleReviews, ...googleReviews].map((rev, idx) => (
             <div
@@ -238,6 +302,7 @@ export default function GoogleReviews({ isDark = false }) {
             </div>
           ))}
           </div>
+        </div>
         </div>
       </div>
     </section>
