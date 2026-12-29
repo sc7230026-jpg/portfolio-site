@@ -13,7 +13,7 @@ export default function Footer() {
               <Logo variant="footer" />
             </div>
             <p style={{ color: "rgba(255,255,255,0.7)", lineHeight: "1.8", marginBottom: "25px", fontSize: "0.92rem" }}>
-              Professional Local SEO & Digital Growth Agency headquartered in Multan, Pakistan. Delivering data-driven SEO, custom web engineering, and international search domination for clients worldwide.
+              Ahmad Local SEO Expert, based in Multan, Pakistan. Local SEO, Google Business Profile optimization, website SEO and web development services for local businesses.
             </p>
             <div style={{ display: "flex", gap: "15px" }}>
               <a

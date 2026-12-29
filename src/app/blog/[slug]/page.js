@@ -218,21 +218,21 @@ export default async function BlogPostPage({ params }) {
     author: {
       "@type": "Person",
       name: post.author,
-      url: "https://ahmad-seo-pro.vercel.app",
+      url: "https://ahmad-local-seo-expert.vercel.app",
     },
     publisher: {
       "@type": "Organization",
       name: "Ahmad Local SEO Expert",
       logo: {
         "@type": "ImageObject",
-        url: "https://ahmad-seo-pro.vercel.app/favicon.ico",
+        url: "https://ahmad-local-seo-expert.vercel.app/favicon.ico",
       },
     },
     datePublished: post.date,
     dateModified: post.date,
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://ahmad-seo-pro.vercel.app/blog/${post.slug}`,
+      "@id": `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,
     },
   };
 
@@ -244,19 +244,19 @@ export default async function BlogPostPage({ params }) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://ahmad-seo-pro.vercel.app",
+        item: "https://ahmad-local-seo-expert.vercel.app",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: "https://ahmad-seo-pro.vercel.app/blog",
+        item: "https://ahmad-local-seo-expert.vercel.app/blog",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: post.title,
-        item: `https://ahmad-seo-pro.vercel.app/blog/${post.slug}`,
+        item: `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,
       },
     ],
   };

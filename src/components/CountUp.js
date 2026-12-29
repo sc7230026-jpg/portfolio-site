@@ -15,7 +15,7 @@ import { useInView } from "@/hooks/useInView";
  */
 export default function CountUp({ value, duration = 1800 }) {
   const [ref, isVisible] = useInView({ threshold: 0.3 });
-  const [display, setDisplay] = useState("0");
+  const [display, setDisplay] = useState(value);
   const rafRef = useRef(null);
   const hasAnimated = useRef(false);
 

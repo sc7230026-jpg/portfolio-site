@@ -9,14 +9,14 @@ export const metadata = {
 export default function Results() {
   const caseStudies = [
     {
-      title: "Google Maps #1 Ranking",
+      title: "Google Maps Visibility",
       description: "Dominating the local 3-pack for competitive service keywords. Driving 3x more phone calls and direction requests.",
       tag: "Local SEO",
       chartHeights: ["25%", "50%", "75%", "100%"],
     },
     {
-      title: "Organic Search Domination",
-      description: "Ranked #1 for high-intent transactional keywords, resulting in a 240% increase in monthly organic traffic.",
+      title: "Organic Search Visibility",
+      description: "Improved rankings for high-intent transactional keywords, with a 240% increase in monthly organic traffic.",
       tag: "Organic Growth",
       chartHeights: ["30%", "45%", "65%", "95%"],
     },

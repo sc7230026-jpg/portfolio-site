@@ -49,7 +49,7 @@ export default function TermsAndConditionsPage() {
             <div>
               <h2 style={{ fontSize: "1.6rem", marginBottom: "15px", color: "var(--dark-navy)" }}>3. SEO Disclaimer & Performance Standards</h2>
               <p style={{ color: "var(--text-muted)" }}>
-                While we apply industry-leading, 100% white-hat methodologies strictly compliant with Google Search Essentials, search engine ranking algorithms remain proprietary and subject to periodic core updates by third-party search providers. Consequently, no ethical agency can guarantee specific #1 organic ranking positions on Google. We guarantee diligent, transparent execution of all documented deliverables and data-driven optimizations.
+                While we apply industry-leading, 100% white-hat methodologies strictly compliant with Google Search Essentials, search engine ranking algorithms remain proprietary and subject to periodic core updates by third-party search providers. Consequently, no ethical SEO expert can guarantee specific ranking positions on Google. I commit to diligent, transparent execution of all documented deliverables and data-driven optimizations.
               </p>
             </div>
 

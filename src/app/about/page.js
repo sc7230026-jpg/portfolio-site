@@ -83,7 +83,7 @@ export default function AboutPage() {
             Bridging Local Precision with <span style={{ color: "var(--primary)" }}>Global Authority</span>
           </h1>
           <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "rgba(255,255,255,0.85)", marginBottom: "35px" }}>
-            Ahmad Local SEO Expert is an international digital agency headquartered in Multan, Pakistan. We empower ambitious local businesses, growing startups, and global enterprises to dominate search engines and scale inbound revenue.
+            Ahmad Local SEO Expert is a personal local SEO service based in Multan, Pakistan. I help local businesses improve their visibility on Google Search and Google Maps and reach nearby customers.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/services" className="btn btn-primary">
@@ -136,7 +136,7 @@ export default function AboutPage() {
                   "Headquartered in Multan, Pakistan with global delivery capabilities",
                   "Over 51 integrated service specializations spanning SEO, Design, Development & Paid Ads",
                   "Direct client communication via Zoom, WhatsApp, and transparent dashboard tracking",
-                  "Proven track record ranking #1 in high-density competitive metropolitan markets"
+                  "Focused on improving Google Maps and local search visibility"
                 ].map((item, i) => (
                   <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: "12px" }}>
                     <CheckCircle size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />

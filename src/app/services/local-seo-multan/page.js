@@ -2,14 +2,14 @@ import Link from "next/link";
 import { MapPin, Check, ArrowRight, TrendingUp, Search, Globe, Star, Phone, MessageSquare } from "lucide-react";
 
 export const metadata = {
-  title: "Local SEO Expert in Multan | Rank #1 on Google Maps | Ahmad Local SEO Expert",
-  description: "Professional Local SEO services in Multan, Pakistan. Dominate Google Maps, rank for local keywords, and generate more leads with data-driven local SEO strategies.",
+  title: "Local SEO Expert in Multan | Google Maps SEO | Ahmad Local SEO Expert",
+  description: "Professional Local SEO services in Multan, Pakistan. Improve Google Maps visibility, target local keywords, and reach nearby customers with data-driven local SEO strategies.",
 };
 
 export default function LocalSeoMultan() {
   const benefits = [
     { title: "Google Maps 3-Pack Ranking", desc: "Get your business listed in the top 3 Google Maps results for high-intent local searches in Multan." },
-    { title: "Local Keyword Domination", desc: "Target keywords like 'best [service] in Multan' to capture customers actively searching for your business." },
+    { title: "Local Keyword Targeting", desc: "Target keywords like 'best [service] in Multan' to capture customers actively searching for your business." },
     { title: "Local Citation Building", desc: "Build consistent NAP (Name, Address, Phone) citations across 50+ high-authority Pakistani directories." },
     { title: "Multan-Specific Schema Markup", desc: "Implement LocalBusiness structured data to help Google understand your Multan business location and services." },
     { title: "Competitor Analysis", desc: "Reverse-engineer what top-ranking Multan competitors are doing and build a strategy to outperform them." },
@@ -32,7 +32,7 @@ export default function LocalSeoMultan() {
           <div style={{ maxWidth: "800px", margin: "0 auto", textAlign: "center" }}>
             <div className="badge"><MapPin size={16} /> Local SEO Services in Multan</div>
             <h1 style={{ fontSize: "3.2rem", marginBottom: "24px", lineHeight: "1.15" }}>
-              Rank #1 on Google for <span className="text-primary">Local Searches in Multan</span>
+              Improve Your Google Visibility for <span className="text-primary">Local Searches in Multan</span>
             </h1>
             <p style={{ fontSize: "1.15rem", color: "var(--text-muted)", lineHeight: "1.7", marginBottom: "40px" }}>
               As Multan&apos;s leading Local SEO expert, I help businesses dominate Google search results and Maps listings. Get found by customers searching for your services in Multan, Punjab, and across Pakistan.
@@ -60,8 +60,8 @@ export default function LocalSeoMultan() {
               <span className="stat-label" style={{ color: "rgba(255,255,255,0.7)" }}>Average Lead Increase</span>
             </div>
             <div className="stat-item">
-              <span className="stat-number" style={{ color: "var(--primary)", fontSize: "2.5rem" }}>#1</span>
-              <span className="stat-label" style={{ color: "rgba(255,255,255,0.7)" }}>Ranked SEO Expert Multan</span>
+              <span className="stat-number" style={{ color: "var(--primary)", fontSize: "2.5rem" }}>GBP</span>
+              <span className="stat-label" style={{ color: "rgba(255,255,255,0.7)" }}>Google Business Profile Optimization</span>
             </div>
             <div className="stat-item">
               <span className="stat-number" style={{ color: "var(--primary)", fontSize: "2.5rem" }}>7+</span>
@@ -95,7 +95,7 @@ export default function LocalSeoMultan() {
         <div className="container">
           <div className="text-center">
             <h2 className="section-title">Our Local SEO Process</h2>
-            <p className="section-subtitle">A proven 5-step framework to take your Multan business from invisible to #1 on Google.</p>
+            <p className="section-subtitle">A proven 5-step framework to take your Multan business from hard to find to visible on Google.</p>
           </div>
           <div style={{ maxWidth: "700px", margin: "0 auto" }}>
             {process.map((p, i) => (
@@ -139,9 +139,9 @@ export default function LocalSeoMultan() {
       {/* CTA */}
       <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
-          <h2 style={{ fontSize: "2.5rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Ready to Dominate Local Search in Multan?</h2>
+          <h2 style={{ fontSize: "2.5rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Ready to Improve Your Local Search Visibility in Multan?</h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "600px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)" }}>
-            Get a free Local SEO audit and discover how your Multan business can rank #1 on Google.
+            Get a free Local SEO audit and discover how your Multan business can improve its Google visibility.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
             <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: 03196902479"><Phone size={18} /> Call: 03196902479</a>

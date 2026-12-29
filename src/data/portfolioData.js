@@ -7,7 +7,7 @@ export const portfolioProjects = [
     category: "SEO & Web Design",
     client: "Prime Properties Real Estate",
     description: "Full local SEO campaign, localized schema markup, and responsive website redesign for Multan's premier property agency.",
-    results: "Ranked #1 for 'Real Estate Agency in Multan', 310% increase in buyer leads.",
+    results: "Improved visibility for 'Real Estate Agency in Multan', 310% increase in buyer leads.",
     tags: ["Local SEO", "Web Design", "Google Maps 3-Pack", "Multan"],
     featured: true
   },
@@ -17,7 +17,7 @@ export const portfolioProjects = [
     category: "Local SEO & CRO",
     client: "Holborn Dental Practice",
     description: "Central London dental clinic Google Business Profile optimization, citation building, and conversion rate optimization.",
-    results: "Captured #1 spot in Google 3-Pack, 240% increase in new patient bookings.",
+    results: "Improved Google 3-Pack visibility, 240% increase in new patient bookings.",
     tags: ["Google Maps", "UK Market", "Local Citations", "Healthcare"],
     featured: true
   },

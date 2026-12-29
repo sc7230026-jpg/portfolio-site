@@ -26,7 +26,7 @@ BUSINESS CONTEXT & BRAND:
 - Contact Information:
   * Location: Multan, Pakistan (Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony)
   * WhatsApp / Phone: +92 319 6902479
-  * Website: https://ahmad-seo-pro.vercel.app/
+  * Website: https://ahmad-local-seo-expert.vercel.app/
 
 CORE RULES & PERSONALITY:
 1. Professional, friendly, helpful, clear, concise, and trustworthy.
