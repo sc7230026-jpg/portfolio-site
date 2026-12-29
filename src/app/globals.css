@@ -1668,3 +1668,27 @@ footer a:hover {
     }
 }
 
+
+/* Google reviews marquee: cards scroll right to left, loop seamlessly */
+.reviews-marquee {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.reviews-track {
+    display: flex;
+    gap: 24px;
+    width: max-content;
+    animation: reviewsScroll 70s linear infinite;
+}
+.reviews-marquee:hover .reviews-track {
+    animation-play-state: paused;
+}
+@keyframes reviewsScroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-50% - 12px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .reviews-track { animation: none; }
+    .reviews-marquee { overflow-x: auto; }
+}

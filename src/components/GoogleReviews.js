@@ -44,18 +44,15 @@ export default function GoogleReviews({ isDark = false }) {
           </p>
         </div>
 
-        {/* 10 Review Cards Responsive Grid */}
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-            gap: "24px",
-          }}
-        >
-          {googleReviews.map((rev) => (
+        {/* Reviews marquee: 3-4 cards visible, scrolling right to left */}
+        <div className="reviews-marquee">
+          <div className="reviews-track">
+          {[...googleReviews, ...googleReviews].map((rev, idx) => (
             <div
-              key={rev.id}
+              key={`${rev.id}-${idx}`}
+              aria-hidden={idx >= googleReviews.length}
               style={{
+                flex: "0 0 min(360px, 85vw)",
                 background: isDark ? "rgba(255,255,255,0.06)" : "#FFFFFF",
                 borderRadius: "20px",
                 padding: "26px",
@@ -222,6 +219,7 @@ export default function GoogleReviews({ isDark = false }) {
               >
                 <a
                   href={rev.googleLink}
+                  tabIndex={idx >= googleReviews.length ? -1 : undefined}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
@@ -239,6 +237,7 @@ export default function GoogleReviews({ isDark = false }) {
               </div>
             </div>
           ))}
+          </div>
         </div>
       </div>
     </section>
