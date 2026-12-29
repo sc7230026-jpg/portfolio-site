@@ -104,7 +104,7 @@ export const targetLocations = [
     whyUs: [
       "Targeted Australian directory citations (TrueLocal, Yellow Pages AU, Hotfrog, AussieWeb)",
       "Dedicated morning communication windows aligned with Sydney and Melbourne business hours",
-      "Cost-effective expert support with strong technical skills",
+      "Cost-effective agency partnership offering premium technical caliber at unmatched value",
       "Expertise in mobile-first optimization suited for Australia's mobile-first consumer base",
       "Clear AUD reporting with monthly video breakdowns of keyword ranking leaps"
     ],
@@ -126,7 +126,7 @@ export const targetLocations = [
     currency: "PKR (Rs)",
     timeZoneOverlap: "PKT local time, same-day meetings and direct phone/WhatsApp communication",
     metaTitle: "Local SEO & Web Development Services in Pakistan | Ahmad Local SEO",
-    metaDescription: "Local SEO and web development specialist based in Multan, serving businesses across Pakistan.",
+    metaDescription: "Pakistan's leading Local SEO and web development specialist based in Multan. Dominate Google search across Lahore, Karachi, Islamabad, and Multan.",
     headline: "Pakistan's Premier Local SEO Expert & Web Development Specialist",
     subheadline: "Headquartered in Multan, we empower Pakistani businesses to dominate local Google search, establish brand authority, and compete on the international stage.",
     overview: "As Pakistan's digital economy surges, businesses that establish organic search dominance today will lead their industries tomorrow. We deliver world-class SEO, custom web development, and digital marketing tailored to the Pakistani market.",
@@ -134,7 +134,7 @@ export const targetLocations = [
       "Physical office presence in Multan with direct face-to-face and local phone availability (+92 319 6902479)",
       "Deep understanding of Pakistani consumer search habits, Urdu/English bilingual queries, and WhatsApp purchasing flows",
       "Integration with local payment gateways including JazzCash, Easypaisa, Safepay, and direct bank transfers",
-      "Local SEO support for businesses in Multan and across Pakistan",
+      "Proven track record ranking businesses #1 across Multan, Lahore, Islamabad, and Karachi",
       "Transparent PKR pricing packages tailored for local Pakistani SMEs and startups"
     ],
     topServices: [

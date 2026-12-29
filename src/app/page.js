@@ -58,9 +58,9 @@ export default function Home() {
   const services = [
     {
       title: "Local SEO Services",
-      desc: "Improve your Google Maps 3-Pack and regional search visibility with localized optimization.",
+      desc: "Dominate Google Maps 3-Pack and regional searches with localized optimization.",
       path: "/services/local-seo",
-      points: ["Google Maps 3-Pack Visibility", "Local Schema Markup", "Local Citation Building"]
+      points: ["Google Maps 3-Pack Domination", "Local Schema Markup", "Local Citation Building"]
     },
     {
       title: "Google Business Profile Optimization",
@@ -99,16 +99,16 @@ export default function Home() {
       niche: "Real Estate Agency in Multan",
       growth: "310% Increase in Leads",
       before: "Ranked Page 4 for key terms",
-      after: "Improved visibility for 'Best apartments in Multan'",
-      keywords: ["buy property multan", "multan real estate agency"],
+      after: "Ranked #1 for 'Best apartments in Multan'",
+      keywords: ["buy property multan (#1)", "multan real estate agency (#2)"],
       description: "Implemented deep local landing pages, schema setup, and local directory listings to dominate local property searches."
     },
     {
       niche: "Private Dental Clinic",
       growth: "240% Growth in Calls",
       before: "Google Maps visibility was under 15%",
-      after: "Improved Google Maps visibility for dentist searches",
-      keywords: ["best dentist in multan", "dental clinic multan"],
+      after: "Top 3 Local Pack for all dentist searches",
+      keywords: ["best dentist in multan (#1)", "dental clinic multan (#1)"],
       description: "Optimized GMB profile structure, resolved duplicate listing issues, and executed a targeted review campaign."
     }
   ];
@@ -154,17 +154,17 @@ export default function Home() {
             <div className="hero-content">
               {/* Badge — hero-anim-0: fires immediately on load */}
               <div className="badge hero-anim-0">
-                <Award size={16} /> Local SEO Expert in Multan
+                <Award size={16} /> Certified Google SEO Expert in Multan
               </div>
 
               {/* Heading — hero-anim-1 */}
               <h1 className="hero-anim-1" style={{ fontSize: "3.5rem", fontWeight: "800", color: "var(--dark)", marginBottom: "24px", lineHeight: "1.15" }}>
-                Local SEO Expert in Multan – Grow Your Local Visibility with <span className="text-primary">Precision SEO</span>
+                Local SEO Expert in Multan – Dominate Your Market with <span className="text-primary">Precision SEO</span>
               </h1>
 
               {/* Description — hero-anim-2 */}
               <p className="hero-anim-2" style={{ fontSize: "1.15rem", color: "var(--text-muted)", marginBottom: "35px", lineHeight: "1.7" }}>
-                I help local businesses in Multan and across Pakistan improve their visibility on Google Search and Google Maps through professional Local SEO services and Google Business Profile optimization.
+                Double your organic leads and traffic. I help local businesses in Multan and across Pakistan rank on the first page of Google through professional Local SEO services and Google Business Profile optimization.
               </p>
               
               {/* CTA Buttons — hero-anim-3 */}
@@ -193,8 +193,8 @@ export default function Home() {
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
                   <ShieldCheck size={28} className="text-primary" />
                   <div>
-                    <strong style={{ display: "block", fontSize: "1rem" }}>SEO Expert in Multan</strong>
-                    <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Google Business Profile Optimization</span>
+                    <strong style={{ display: "block", fontSize: "1rem" }}>Certified SEO Expert</strong>
+                    <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Google &amp; Semrush Accredited</span>
                   </div>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -259,10 +259,10 @@ export default function Home() {
                 {/* Floating Keywords */}
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "20px" }}>
                   <span style={{ fontSize: "0.75rem", background: "rgba(255,255,255,0.05)", color: "white", padding: "6px 12px", borderRadius: "100px", border: "1px solid rgba(255,255,255,0.1)" }}>
-                    SEO Expert in Multan
+                    SEO Expert in Multan <strong style={{ color: "var(--primary)" }}>#1</strong>
                   </span>
                   <span style={{ fontSize: "0.75rem", background: "rgba(255,255,255,0.05)", color: "white", padding: "6px 12px", borderRadius: "100px", border: "1px solid rgba(255,255,255,0.1)" }}>
-                    Local SEO Services in Pakistan
+                    Local SEO Pakistan <strong style={{ color: "var(--primary)" }}>#1</strong>
                   </span>
                 </div>
               </div>

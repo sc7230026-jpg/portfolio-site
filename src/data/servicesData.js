@@ -101,7 +101,7 @@ export const allServices = [
       { step: "04", title: "Geogrid Tracking & Scaling", desc: "We monitor rank radius expansion across a 5-15 mile grid, refining signals to maximize local capture." }
     ],
     faqs: [
-      { q: "What is Local SEO and why does my business need it?", a: "Local SEO focuses on optimizing your digital presence to rank for geographically-constrained searches like 'plumber near me' or 'local SEO services in Multan'. Over 46% of all Google searches have local intent, making local visibility crucial for customer acquisition." },
+      { q: "What is Local SEO and why does my business need it?", a: "Local SEO focuses on optimizing your digital presence to rank for geographically-constrained searches like 'plumber near me' or 'digital agency Multan'. Over 46% of all Google searches have local intent, making local visibility crucial for customer acquisition." },
       { q: "How long does it take to see results in Google Maps?", a: "Most local businesses begin seeing noticeable rank improvements and call volume increases within 60 to 90 days of implementing our complete on-page, citation, and profile optimization strategy." },
       { q: "Do you work with businesses outside of Pakistan?", a: "Yes! While based in Pakistan, Ahmad Local SEO Expert provides remote international SEO services to clients across the USA, UK, Canada, Australia, and worldwide." }
     ]
@@ -244,7 +244,7 @@ export const allServices = [
     metaTitle: "Comprehensive SEO Audit Services | Forensic Analysis - Ahmad Local SEO",
     metaDescription: "Identify every barrier holding your website back. Get a forensic SEO audit covering technical architecture, on-page optimization, backlink quality, and competitor gaps.",
     shortDesc: "Full diagnostic health checks covering on-page, local pack, competitors, and technical architecture.",
-    headline: "Uncover the Hidden Obstacles Holding Back Your Website Rankings",
+    headline: "Uncover the Hidden Obstacles Preventing Your Website from Ranking #1",
     subheadline: "Stop guessing why your competitors outrank you. Receive a 360-degree forensic SEO audit complete with prioritized, step-by-step action items.",
     mappedServices: [
       "SEO Audit",
@@ -369,7 +369,7 @@ export const allServices = [
     metaDescription: "Strategic SEO consulting for growing businesses, startups, and international brands. Get direct guidance from Ahmad Local SEO Expert.",
     shortDesc: "Executive-level organic search consulting, competitor roadmaps, and international expansion guidance.",
     headline: "Strategic SEO Advisory to Navigate High-Stakes Growth & Algorithmic Shifts",
-    subheadline: "Empower your in-house marketing team or CTO with senior-level organic search guidance, enterprise architecture planning, and international SEO roadmaps.",
+    subheadline: "Empower your in-house marketing team, CTO, or agency with senior-level organic search guidance, enterprise architecture planning, and international SEO roadmaps.",
     mappedServices: [
       "SEO Consulting",
       "SEO Services"

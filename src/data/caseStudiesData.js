@@ -10,7 +10,7 @@ export const caseStudies = [
     location: "Multan, Pakistan",
     servicesProvided: ["Local SEO Services", "Google Business Profile Optimization", "Web Redesign"],
     timeframe: "4 Months",
-    summary: "Improved a hard-to-find real estate website's local visibility in Multan, driving a 310% surge in qualified buyer inquiries and property viewings.",
+    summary: "Transformed an invisible real estate website into the #1 ranked property agency in Multan, driving a 310% surge in qualified buyer inquiries and property viewings.",
     challenge: "The client was buried on Page 4 for essential search queries, with an unverified Google Business Profile receiving zero phone calls per week. Competitors dominated all local 3-pack listings.",
     strategy: [
       "Restructured website architecture with localized housing society landing pages (DHA Multan, Wapda Town, Royal Orchard).",
@@ -20,7 +20,7 @@ export const caseStudies = [
     ],
     results: [
       { metric: "+310%", label: "Inbound Buyer Leads" },
-      { metric: "Top", label: "Visibility for 'Real Estate Agency in Multan'" },
+      { metric: "#1", label: "Rank for 'Real Estate Agency in Multan'" },
       { metric: "12,400+", label: "Monthly Google Maps Impressions" },
       { metric: "48+", label: "Verified 5-Star Google Reviews" }
     ],
@@ -33,13 +33,13 @@ export const caseStudies = [
   {
     id: "dental-clinic-uk",
     slug: "london-dental-clinic-local-seo",
-    title: "Improving Google Maps 3-Pack Visibility for a London Dental Clinic",
+    title: "From Invisible to #1 Google Maps 3-Pack for London Dental Clinic",
     client: "Holborn Modern Dental",
     industry: "Healthcare & Cosmetic Dentistry",
     location: "London, United Kingdom",
     servicesProvided: ["Google Business Profile Optimization", "Local SEO", "High-Converting Landing Page Design"],
     timeframe: "3 Months",
-    summary: "Improved Google Maps 3-Pack visibility against established Central London dental competitors for high-value cosmetic dentistry terms.",
+    summary: "Outranked 12 entrenched Central London dental competitors to capture the #1 spot in Google Maps 3-Pack for high-value cosmetic dentistry terms.",
     challenge: "High competition density in Central London made organic visibility near impossible. New patient acquisition was heavily dependent on expensive Google Ads with CPCs exceeding £15 per click.",
     strategy: [
       "Conducted forensic local competitor analysis uncovering major category and citation gaps in rival listings.",
@@ -49,7 +49,7 @@ export const caseStudies = [
     ],
     results: [
       { metric: "+240%", label: "New Patient Bookings" },
-      { metric: "3-Pack", label: "Visibility for 'Invisalign Holborn'" },
+      { metric: "#1 3-Pack", label: "Rank for 'Invisalign Holborn'" },
       { metric: "-45%", label: "Reduction in Google Ads Dependency" },
       { metric: "185+", label: "Monthly Direction Requests" }
     ],

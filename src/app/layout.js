@@ -5,8 +5,8 @@ import ScrollTop from "@/components/ScrollTop";
 import AhmadChatbot from "@/components/AhmadChatbot";
 
 export const metadata = {
-  title: "Ahmad Local SEO Expert | Local SEO Services in Pakistan",
-  description: "Ahmad Local SEO Expert - Local SEO services in Pakistan to help your business improve local search visibility and reach nearby customers.",
+  title: "Ahmad Local SEO Expert | Premium SEO Agency",
+  description: "Ahmad Local SEO Expert - Premium SEO services to help your business dominate local search results and drive more leads.",
 };
 
 export const viewport = {
@@ -17,7 +17,7 @@ export const viewport = {
 export default function RootLayout({ children }) {
   const schemaData = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": "MarketingAgency",
     "name": "Ahmad Local SEO Expert",
     "url": "https://ahmad-local-seo-expert.vercel.app/",
     "telephone": "+92 319 6902479",
