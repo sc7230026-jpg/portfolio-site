@@ -1677,6 +1677,7 @@ footer a:hover {
 }
 .reviews-track {
     display: flex;
+    align-items: flex-start;
     gap: 24px;
     width: max-content;
     animation: reviewsScroll 70s linear infinite;
