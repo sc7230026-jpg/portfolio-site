@@ -5,8 +5,15 @@ import ScrollTop from "@/components/ScrollTop";
 import AhmadChatbot from "@/components/AhmadChatbot";
 
 export const metadata = {
+  metadataBase: new URL("https://ahmad-local-seo-expert.vercel.app"),
   title: "Ahmad Local SEO Expert | Premium SEO Agency",
   description: "Ahmad Local SEO Expert - Premium SEO services to help your business dominate local search results and drive more leads.",
+  icons: { icon: "/logo-icon.svg" },
+  openGraph: {
+    title: "Ahmad Local SEO Expert | Premium SEO Agency",
+    description: "Ahmad Local SEO Expert - Premium SEO services to help your business dominate local search results and drive more leads.",
+    images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
+  },
 };
 
 export const viewport = {
@@ -20,6 +27,7 @@ export default function RootLayout({ children }) {
     "@type": "MarketingAgency",
     "name": "Ahmad Local SEO Expert",
     "url": "https://ahmad-local-seo-expert.vercel.app/",
+    "logo": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
     "telephone": "+92 319 6902479",
     "address": {
       "@type": "PostalAddress",
