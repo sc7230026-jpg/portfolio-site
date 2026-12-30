@@ -1,61 +1,20 @@
 "use client";
-
 import Link from "next/link";
 import { useState } from "react";
-import { 
-  Award, 
-  ArrowRight, 
-  TrendingUp, 
-  CheckCircle, 
-  ShieldCheck, 
-  Search, 
-  MapPin, 
-  Phone, 
-  MessageSquare, 
-  Globe, 
-  Check,
-  Star,
-  BookOpen
-} from "lucide-react";
-import { useInView } from "@/hooks/useInView";
+import { Award, ArrowRight, TrendingUp, ShieldCheck, Search, MapPin, Phone, MessageSquare, Globe, Check, X, Star, BookOpen, Code } from "lucide-react";
 import CountUp from "@/components/CountUp";
 import GoogleReviews from "@/components/GoogleReviews";
-import { JourneySection, FounderSection, ValuesSection, ProcessSection } from "@/components/StructureSections";
-
-/* ─── Small helper: applies anim-fade-up + visible class + stagger delay ─── */
-function FadeUp({ children, delay = 0, className = "", style = {}, tag: Tag = "div" }) {
-  const [ref, isVisible] = useInView({ threshold: 0.12 });
-  return (
-    <Tag
-      ref={ref}
-      className={`anim-fade-up${isVisible ? " visible" : ""} ${className}`.trim()}
-      style={{ "--anim-delay": `${delay}s`, ...style }}
-    >
-      {children}
-    </Tag>
-  );
-}
+import "./cnx.css";
 
 export default function Home() {
   const [formState, setFormState] = useState({ name: "", email: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
-
   const handleSubmit = (e) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitSuccess(true);
-      setFormState({ name: "", email: "", message: "" });
-
-      setTimeout(() => {
-        setSubmitSuccess(false);
-      }, 4000);
-    }, 1500);
+    e.preventDefault(); setIsSubmitting(true);
+    setTimeout(() => { setIsSubmitting(false); setSubmitSuccess(true); setFormState({ name: "", email: "", message: "" });
+      setTimeout(() => setSubmitSuccess(false), 4000); }, 1500);
   };
-
   const services = [
     {
       title: "Local SEO Services",
@@ -146,415 +105,198 @@ export default function Home() {
     { value: "7+ Years", label: "Search Marketing Experience" },
   ];
 
+  const challenges = [
+    { q: "\u201CMy business does not show on Google Maps\u201D", a: "Customers in Multan search nearby, but your listing is buried below competitors in the Local Pack." },
+    { q: "\u201CMy website gets zero traffic from Google\u201D", a: "Your website is invisible in search results while competitors take the calls and enquiries." },
+    { q: "\u201CI am spending on marketing but seeing no leads\u201D", a: "Budget goes out every month, but rankings, calls and revenue do not move." },
+  ];
+  const audiences = [
+    "Local service businesses in Multan that live on calls and walk-in customers",
+    "Clinics, real estate and professional services competing in the Google Maps 3-Pack",
+    "Ecommerce and WordPress/Next.js websites that need technical SEO foundations",
+    "Businesses across Pakistan, and clients in the USA, UK, Canada and Australia",
+  ];
+  const why = [
+    "Certified SEO Expert — Google & Semrush Accredited",
+    "200%+ organic growth as the average client result",
+    "Local SEO, Google Business Profile and technical SEO under one roof",
+    "Direct communication on WhatsApp, Zoom and transparent reporting",
+    "Headquartered in Multan, Pakistan, with global delivery",
+  ];
+  const compare = [
+    ["Local SEO & Google Maps expertise", true, false],
+    ["Google Business Profile optimization", true, false],
+    ["Technical SEO audits & fixes", true, false],
+    ["Web design & development included", true, false],
+    ["Transparent monthly reporting", true, false],
+    ["No recruitment or training cost", true, false],
+  ];
+  const process = [
+    ["Deep Local SEO Audit", "We analyze your current rankings, citations, GMB profile, and competitor landscape in Multan."],
+    ["Keyword & Market Research", "Identify the highest-value local keywords your Multan customers are searching for."],
+    ["On-Page & Technical Optimization", "Optimize your website structure, meta tags, and content for local search relevance."],
+    ["Citation & Link Building", "Build authoritative local citations and earn backlinks from relevant Pakistani websites."],
+    ["Ongoing Monitoring & Reporting", "Track rankings, traffic, and leads with transparent monthly reports and strategy adjustments."],
+  ];
   return (
-    <main>
-      {/* ── Hero Section ────────────────────────────────────────── */}
-      <section className="hero" id="home" style={{ background: "linear-gradient(180deg, #FFFFFF 0%, var(--light) 100%)", padding: "140px 0 100px" }}>
-        <div className="container">
-          <div className="hero-grid">
-            <div className="hero-content">
-              {/* Badge — hero-anim-0: fires immediately on load */}
-              <div className="badge hero-anim-0">
-                <Award size={16} /> Certified Google SEO Expert in Multan
-              </div>
-
-              {/* Heading — hero-anim-1 */}
-              <h1 className="hero-anim-1" style={{ fontSize: "3.5rem", fontWeight: "800", color: "var(--dark)", marginBottom: "24px", lineHeight: "1.15" }}>
-                Local SEO Expert in Multan – Dominate Your Market with <span className="text-primary">Precision SEO</span>
-              </h1>
-
-              {/* Description — hero-anim-2 */}
-              <p className="hero-anim-2" style={{ fontSize: "1.15rem", color: "var(--text-muted)", marginBottom: "35px", lineHeight: "1.7" }}>
-                Double your organic leads and traffic. I help local businesses in Multan and across Pakistan rank on the first page of Google through professional Local SEO services and Google Business Profile optimization.
-              </p>
-              
-              {/* CTA Buttons — hero-anim-3 */}
-              <div className="hero-btns hero-anim-3" style={{ display: "flex", flexWrap: "wrap", gap: "15px" }}>
-                <a href="#contact" className="btn btn-primary" style={{ padding: "16px 30px" }}>
-                  Book Free Consultation <ArrowRight size={18} />
-                </a>
-                <a 
-                  href="https://wa.me/923196902479" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn btn-whatsapp" 
-                  style={{ 
-                    padding: "16px 30px", 
-                    display: "inline-flex", 
-                    alignItems: "center", 
-                    gap: "10px"
-                  }}
-                >
-                  <MessageSquare size={18} /> Chat on WhatsApp Now
-                </a>
-              </div>
-
-              {/* Trust signals — hero-anim-4 */}
-              <div className="hero-anim-4" style={{ display: "flex", gap: "30px", marginTop: "40px", flexWrap: "wrap" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                  <ShieldCheck size={28} className="text-primary" />
-                  <div>
-                    <strong style={{ display: "block", fontSize: "1rem" }}>Certified SEO Expert</strong>
-                    <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Google &amp; Semrush Accredited</span>
-                  </div>
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                  <TrendingUp size={28} className="text-primary" />
-                  <div>
-                    <strong style={{ display: "block", fontSize: "1rem" }}>200%+ Organic Growth</strong>
-                    <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Average Client Result</span>
-                  </div>
-                </div>
-              </div>
+    <main className="cnx">
+      <section className="hero" id="home">
+        <div className="wrap hero-grid">
+          <div>
+            <div className="eyebrow"><Award size={15} style={{verticalAlign:"-2px"}} /> Certified Google SEO Expert in Multan</div>
+            <h1>Local SEO Expert in Multan – Dominate Your Market with <em>Precision SEO</em></h1>
+            <p className="lead">Double your organic leads and traffic. I help local businesses in Multan and across Pakistan rank on the first page of Google through professional Local SEO services and Google Business Profile optimization.</p>
+            <div style={{display:"flex",gap:14,flexWrap:"wrap",marginTop:32}}>
+              <a href="#contact" className="btn-gold">Book Free Consultation <ArrowRight size={18} /></a>
+              <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line" style={{color:"#fff",borderColor:"rgba(255,255,255,.5)"}}><MessageSquare size={18} /> Chat on WhatsApp Now</a>
             </div>
-
-            {/* Visual Graphic — floating animation */}
-            <div className="hero-image" style={{ display: "flex", justifyContent: "center", alignItems: "center" }}>
-              <div 
-                className="hero-graphic-float"
-                style={{ 
-                  position: "relative",
-                  width: "100%",
-                  maxWidth: "420px",
-                  aspectRatio: "1/1",
-                  borderRadius: "30px",
-                  background: "linear-gradient(135deg, var(--dark) 0%, var(--dark-alt) 100%)",
-                  padding: "40px",
-                  boxShadow: "0 30px 60px rgba(0, 48, 96, 0.15)",
-                  border: "2px solid rgba(16, 96, 208, 0.2)"
-                }}
-              >
-                {/* Ranking Chart Header */}
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "30px" }}>
-                  <div>
-                    <span style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.8rem", textTransform: "uppercase", letterSpacing: "1px" }}>Google Rank Performance</span>
-                    <h3 style={{ color: "white", fontSize: "1.4rem", margin: "5px 0 0" }}>Local Rank Tracker</h3>
-                  </div>
-                  <span style={{ background: "rgba(16, 96, 208, 0.15)", color: "var(--primary)", padding: "5px 12px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: "700" }}>Multan, PK</span>
-                </div>
-
-                {/* Simulated Chart */}
-                <div style={{ display: "flex", alignItems: "flex-end", height: "180px", gap: "18px", borderBottom: "1px solid rgba(255,255,255,0.1)", paddingBottom: "15px", position: "relative" }}>
-                  <div style={{ position: "absolute", left: 0, right: 0, top: "25%", borderTop: "1px dashed rgba(255,255,255,0.05)" }}></div>
-                  <div style={{ position: "absolute", left: 0, right: 0, top: "50%", borderTop: "1px dashed rgba(255,255,255,0.05)" }}></div>
-                  <div style={{ position: "absolute", left: 0, right: 0, top: "75%", borderTop: "1px dashed rgba(255,255,255,0.05)" }}></div>
-
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: 1 }}>
-                    <div style={{ height: "35px", width: "100%", background: "rgba(255,255,255,0.05)", borderRadius: "6px" }}></div>
-                    <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.7rem", marginTop: "8px" }}>Month 1</span>
-                  </div>
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: 1 }}>
-                    <div style={{ height: "65px", width: "100%", background: "rgba(255,255,255,0.1)", borderRadius: "6px" }}></div>
-                    <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.7rem", marginTop: "8px" }}>Month 2</span>
-                  </div>
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: 1 }}>
-                    <div style={{ height: "110px", width: "100%", background: "rgba(16, 96, 208, 0.4)", borderRadius: "6px" }}></div>
-                    <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.7rem", marginTop: "8px" }}>Month 3</span>
-                  </div>
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flex: 1 }}>
-                    <div style={{ height: "155px", width: "100%", background: "var(--primary)", borderRadius: "6px", boxShadow: "0 0 15px var(--primary)" }}></div>
-                    <span style={{ color: "var(--primary)", fontSize: "0.7rem", fontWeight: "700", marginTop: "8px" }}>Month 4</span>
-                  </div>
-                </div>
-
-                {/* Floating Keywords */}
-                <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "20px" }}>
-                  <span style={{ fontSize: "0.75rem", background: "rgba(255,255,255,0.05)", color: "white", padding: "6px 12px", borderRadius: "100px", border: "1px solid rgba(255,255,255,0.1)" }}>
-                    SEO Expert in Multan <strong style={{ color: "var(--primary)" }}>#1</strong>
-                  </span>
-                  <span style={{ fontSize: "0.75rem", background: "rgba(255,255,255,0.05)", color: "white", padding: "6px 12px", borderRadius: "100px", border: "1px solid rgba(255,255,255,0.1)" }}>
-                    Local SEO Pakistan <strong style={{ color: "var(--primary)" }}>#1</strong>
-                  </span>
-                </div>
-              </div>
+            <div style={{display:"flex",gap:34,marginTop:42,flexWrap:"wrap"}}>
+              <div style={{display:"flex",gap:10,alignItems:"center"}}><ShieldCheck size={28} color="#9cc8ff" /><div><strong style={{display:"block",color:"#fff"}}>Certified SEO Expert</strong><span style={{fontSize:".85rem",color:"rgba(255,255,255,.75)"}}>Google &amp; Semrush Accredited</span></div></div>
+              <div style={{display:"flex",gap:10,alignItems:"center"}}><TrendingUp size={28} color="#9cc8ff" /><div><strong style={{display:"block",color:"#fff"}}>200%+ Organic Growth</strong><span style={{fontSize:".85rem",color:"rgba(255,255,255,.75)"}}>Average Client Result</span></div></div>
+            </div>
+          </div>
+          <div className="panel">
+            <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:24}}>
+              <div><span style={{fontSize:".75rem",textTransform:"uppercase",letterSpacing:1,color:"rgba(255,255,255,.6)"}}>Google Rank Performance</span><h3 style={{color:"#fff",margin:"4px 0 0",fontSize:"1.4rem"}}>Local Rank Tracker</h3></div>
+              <span style={{background:"rgba(16,96,208,.2)",color:"#9cc8ff",padding:"5px 12px",borderRadius:8,fontSize:".8rem",fontWeight:700}}>Multan, PK</span>
+            </div>
+            <div className="bars">{[35,65,110,155].map((h,i)=>(<div key={i} className={i===3?"bar hot":"bar"} style={{height:h}} />))}</div>
+            <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:20}}>
+              <span style={{border:"1px solid rgba(255,255,255,.3)",borderRadius:100,padding:"6px 12px",fontSize:".78rem"}}>SEO Expert in Multan <strong style={{color:"#9cc8ff"}}>#1</strong></span>
+              <span style={{border:"1px solid rgba(255,255,255,.3)",borderRadius:100,padding:"6px 12px",fontSize:".78rem"}}>Local SEO Pakistan <strong style={{color:"#9cc8ff"}}>#1</strong></span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Location Targeting Row ───────────────────────────────── */}
-      <section style={{ background: "var(--dark)", padding: "30px 0", color: "white" }}>
-        <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "20px" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <MapPin size={24} className="text-primary" />
-            <span>Targeting Customers in <strong>Multan, Punjab, Pakistan</strong> &amp; Globally</span>
-          </div>
-          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <Globe size={24} className="text-primary" />
-            <span>High-Performing <strong>Local SEO Services in Pakistan</strong></span>
-          </div>
-        </div>
-      </section>
-
-
-      <JourneySection />
-      <FounderSection />
-
-      {/* ── Services Section ─────────────────────────────────────── */}
-      <section className="section-padding" id="services">
-        <div className="container">
-          <FadeUp className="text-center">
-            <div className="badge">Our SEO Expertise</div>
-            <h2 className="section-title">Result-Oriented Local SEO Services</h2>
-            <p className="section-subtitle">
-              Rank higher, drive organic store visits, and capture ready-to-buy search queries in Multan.
-            </p>
-          </FadeUp>
-
-          <div className="services-grid">
-            {services.map((svc, idx) => (
-              <FadeUp key={idx} delay={Math.min(idx * 0.1, 0.4)} tag="article" className="service-card" style={{ display: "flex", flexDirection: "column", height: "100%" }}>
-                <div className="service-icon" style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
-                  <Search size={28} />
-                </div>
-                <h3>{svc.title}</h3>
-                <p style={{ flexGrow: 1 }}>{svc.desc}</p>
-                <ul className="service-included" style={{ marginBottom: "25px" }}>
-                  {svc.points.map((pt, pIdx) => (
-                    <li key={pIdx} style={{ fontSize: "0.85rem", display: "flex", alignItems: "center", gap: "8px", color: "var(--text-muted)" }}>
-                      <span className="check-icon" style={{ width: "16px", height: "16px", background: "var(--primary-glow)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                        <Check size={8} style={{ color: "var(--primary)", strokeWidth: "4px" }} />
-                      </span>
-                      {pt}
-                    </li>
-                  ))}
-                </ul>
-                <Link href={svc.path} className="service-cta">
-                  Learn More <ArrowRight size={16} />
-                </Link>
-              </FadeUp>
-            ))}
-          </div>
-
-          <div style={{ textAlign: "center", marginTop: "50px" }}>
-            <Link href="/services" className="btn btn-primary" style={{ padding: "16px 36px" }}>
-              Explore All 22 Services & 51 Capabilities <ArrowRight size={18} />
-            </Link>
+      <section id="services">
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">Our SEO Expertise</div>
+          <h2>Our Proficiency in Local SEO &amp; Online Marketing</h2>
+          <p className="lead">Ahmad Local SEO Expert brings together SEO expertise, data-driven strategy and technical execution — helping businesses in Multan and across Pakistan grow online and turn visibility into measurable revenue.</p></div>
+          <div className="grid3">
+            {services.map((s,i)=>(
+              <div className="card" key={i}>
+                <div className="icon">{i%2? <Code size={24}/> : <Search size={24}/>}</div>
+                <h3>{s.title}</h3><p>{s.desc}</p>
+                <ul className="tick">{s.points.map((pt,j)=>(<li key={j}><Check size={16} color="#1060D0" />{pt}</li>))}</ul>
+                <Link href={s.path} style={{color:"#1060D0",fontWeight:700,textDecoration:"none"}}>Learn More <ArrowRight size={15} style={{verticalAlign:"-2px"}} /></Link>
+              </div>))}
           </div>
         </div>
       </section>
 
-      <ValuesSection />
+      <section className="dark">
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">The Problem</div>
+          <h2>We Solve Your Biggest Local SEO Challenges</h2>
+          <p className="lead">Every business struggles with different online challenges. Here is how we address the most common roadblocks our clients face before partnering with us.</p></div>
+          <div className="grid3">{challenges.map((c,i)=>(<div className="card" key={i}><h3>{c.q}</h3><p>{c.a}</p></div>))}</div>
+        </div>
+      </section>
 
-      {/* ── Stats Section ────────────────────────────────────────── */}
-      <section className="stats" style={{ padding: "80px 0", background: "var(--light)" }}>
-        <div className="container">
-          <div className="text-center"><div className="badge">By The Numbers</div><h2 className="section-title">Our Achievements in Numbers</h2></div>
-          <div className="stats-grid">
-            {stats.map((stat, idx) => (
-              <FadeUp key={idx} delay={idx * 0.1} className="stat-item">
-                <span className="stat-number">
-                  <CountUp value={stat.value} duration={1800} />
-                </span>
-                <span className="stat-label">{stat.label}</span>
-              </FadeUp>
-            ))}
+      <section className="white">
+        <div className="wrap">
+          <div className="eyebrow">Premium SEO Agency</div>
+          <h2>Pakistan&apos;s Growth-Focused Local SEO Agency</h2>
+          <p className="lead"><em>Where Brands Meet Growth.</em> Ahmad Local SEO Expert is headquartered in Multan, Pakistan, with global delivery capabilities — over 51 integrated service specializations spanning SEO, design, development &amp; paid ads.</p>
+          <p className="lead" style={{marginTop:16}}>Direct client communication via Zoom, WhatsApp and transparent dashboard tracking, with a proven track record ranking #1 in high-density competitive metropolitan markets.</p>
+          <div className="grid4">
+            {stats.map((s,i)=>(<div key={i} style={{textAlign:"center"}}><div className="num"><CountUp value={s.value} duration={1800} /></div><p style={{color:"var(--muted)",fontWeight:600}}>{s.label}</p></div>))}
           </div>
         </div>
       </section>
 
-      <ProcessSection />
+      <section>
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">What We Do</div>
+          <h2>Local SEO Services That Drive Real Business Results</h2>
+          <p className="lead">Every service we offer is tied to one outcome: growth — more rankings, more calls, more enquiries.</p></div>
+          {services.slice(0,5).map((s,i)=>(
+            <div className={i%2? "alt rev":"alt"} key={i}>
+              <div className="visual">{String(i+1).padStart(2,"0")}</div>
+              <div><h3 style={{fontSize:"1.7rem",margin:"0 0 12px"}}>{s.title}</h3><p className="lead">{s.desc}</p>
+              <ul className="tick">{s.points.map((pt,j)=>(<li key={j}><Check size={16} color="#1060D0" />{pt}</li>))}</ul>
+              <Link href={s.path} className="btn-line">Explore Service <ArrowRight size={16} /></Link></div>
+            </div>))}
+        </div>
+      </section>
 
-      {/* ── Case Studies / Results Section ──────────────────────── */}
-      <section className="section-padding" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <FadeUp className="text-center">
-            <div className="badge">Proven SEO Results</div>
-            <h2 className="section-title">Client Success Stories & Case Studies</h2>
-            <p className="section-subtitle">
-              See how we optimize local and international businesses to capture top Google rankings.
-            </p>
-          </FadeUp>
+      <section className="white">
+        <div className="wrap grid2" style={{marginTop:0}}>
+          <div><div className="eyebrow">Who We Work With</div><h2>Built for Businesses That Depend on Local Customers</h2>
+            <ul className="tick">{audiences.map((a,i)=>(<li key={i}><Check size={18} color="#1060D0" />{a}</li>))}</ul></div>
+          <div><div className="eyebrow">Why Choose Us</div><h2>Why Businesses in Pakistan Choose Ahmad Local SEO Expert</h2>
+            <ul className="tick">{why.map((a,i)=>(<li key={i}><Star size={18} color="#1060D0" />{a}</li>))}</ul></div>
+        </div>
+      </section>
 
-          <div className="case-grid">
-            {caseStudies.map((cs, idx) => (
-              <FadeUp key={idx} delay={idx * 0.15} className="case-card" style={{ background: "white", borderRadius: "24px", overflow: "hidden", border: "1px solid rgba(0, 48, 96, 0.12)" }}>
-                <div style={{ background: "var(--dark)", padding: "30px", color: "white" }}>
-                  <span className="case-tag" style={{ background: "var(--primary-glow)", color: "var(--primary)", marginBottom: "15px" }}>{cs.niche}</span>
-                  <h3 style={{ fontSize: "1.8rem", color: "white", margin: 0 }}>{cs.growth}</h3>
-                </div>
-                <div className="case-content" style={{ padding: "40px" }}>
-                  <p style={{ color: "var(--text-muted)", marginBottom: "25px", fontSize: "0.95rem" }}>{cs.description}</p>
-                  
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px", marginBottom: "30px", background: "var(--light)", padding: "20px", borderRadius: "16px" }}>
-                    <div>
-                      <span style={{ fontSize: "0.8rem", color: "var(--text-muted)", display: "block" }}>BEFORE</span>
-                      <strong style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>{cs.before}</strong>
-                    </div>
-                    <div>
-                      <span style={{ fontSize: "0.8rem", color: "var(--text-muted)", display: "block" }}>AFTER</span>
-                      <strong style={{ fontSize: "0.9rem", color: "var(--primary)" }}>{cs.after}</strong>
-                    </div>
-                  </div>
+      <section>
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">The Comparison</div>
+          <h2>Premium SEO Agency vs. Managing SEO In-House</h2></div>
+          <table><thead><tr><th>Factor</th><th>Ahmad Local SEO Expert</th><th>In-House / DIY</th></tr></thead>
+          <tbody>{compare.map((r,i)=>(<tr key={i}><td><strong>{r[0]}</strong></td><td className="check"><Check size={17} style={{verticalAlign:"-3px"}} /> Yes</td><td className="cross"><X size={17} style={{verticalAlign:"-3px"}} /> No</td></tr>))}</tbody></table>
+        </div>
+      </section>
 
-                  <div style={{ marginBottom: "30px" }}>
-                    <span style={{ fontSize: "0.85rem", fontWeight: "700", display: "block", marginBottom: "10px" }}>Top Ranking Keywords:</span>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-                      {cs.keywords.map((kw, kwIdx) => (
-                        <span key={kwIdx} style={{ background: "var(--primary-glow)", color: "var(--primary)", fontSize: "0.8rem", padding: "6px 12px", borderRadius: "100px", fontWeight: "600" }}>
-                          {kw}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
-                  <Link href="/case-studies" className="btn btn-outline" style={{ width: "100%", justifyContent: "center" }}>
-                    View Full Case Study
-                  </Link>
-                </div>
-              </FadeUp>
-            ))}
-          </div>
-
-          <div style={{ textAlign: "center", marginTop: "40px" }}>
-            <Link href="/case-studies" className="btn btn-outline" style={{ padding: "14px 32px" }}>
-              View All Case Studies & Results <ArrowRight size={16} />
-            </Link>
+      <section className="dark">
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">How We Work</div><h2>Our Working Process</h2>
+          <p className="lead">A proven 5-step framework to take your Multan business from invisible to #1 on Google.</p></div>
+          <div className="grid3" style={{gridTemplateColumns:"repeat(auto-fit,minmax(200px,1fr))"}}>
+            {process.map((s,i)=>(<div className="card" key={i}><div className="num">{String(i+1).padStart(2,"0")}</div><h3>{s[0]}</h3><p>{s[1]}</p></div>))}
           </div>
         </div>
       </section>
 
-      {/* ── Google Business Profile Reviews Section ────────────── */}
+      <section className="white">
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">Proven SEO Results</div>
+          <h2>Client Success Stories &amp; Case Studies</h2>
+          <p className="lead">See how we optimize local and international businesses to capture top Google rankings.</p></div>
+          <div className="grid2">
+            {caseStudies.map((c,i)=>(<div className="card" key={i}>
+              <div className="eyebrow">{c.niche}</div><h3 style={{fontSize:"1.8rem"}}>{c.growth}</h3><p>{c.description}</p>
+              <p style={{marginTop:14}}><strong>Before:</strong> {c.before}<br/><strong>After:</strong> {c.after}</p>
+              <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:14}}>{c.keywords.map((k,j)=>(<span key={j} style={{background:"rgba(16,96,208,.08)",borderRadius:100,padding:"5px 12px",fontSize:".78rem"}}>{k}</span>))}</div>
+            </div>))}
+          </div>
+          <div className="center" style={{marginTop:36}}><Link href="/case-studies" className="btn-line">View All Case Studies &amp; Results <ArrowRight size={16} /></Link></div>
+        </div>
+      </section>
+
       <GoogleReviews isDark={true} />
 
-      {/* ── Blog Preview Section ─────────────────────────────────── */}
-      <section className="section-padding" id="blog">
-        <div className="container">
-          <FadeUp className="text-center">
-            <div className="badge">SEO Resources</div>
-            <h2 className="section-title">Latest Local SEO Insights</h2>
-            <p className="section-subtitle">
-              Read free SEO tutorials and guides on how to optimize your Multan or Pakistan-based business website.
-            </p>
-          </FadeUp>
-
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "30px", marginTop: "20px" }}>
-            {blogPosts.map((post, idx) => (
-              <FadeUp key={idx} delay={idx * 0.1} tag="article" className="blog-card-article" style={{ background: "white", border: "1px solid rgba(0, 48, 96, 0.12)", borderRadius: "20px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
-                <div style={{ padding: "30px", flexGrow: 1, display: "flex", flexDirection: "column" }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.8rem", color: "var(--text-muted)", marginBottom: "15px" }}>
-                    <span>{post.date}</span>
-                    <span>{post.readTime}</span>
-                  </div>
-                  <h3 style={{ fontSize: "1.25rem", marginBottom: "12px", color: "var(--dark)" }}>
-                    <Link href={post.path} style={{ color: "inherit", textDecoration: "none" }}>{post.title}</Link>
-                  </h3>
-                  <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", lineHeight: "1.6", flexGrow: 1, marginBottom: "25px" }}>{post.desc}</p>
-                  
-                  <Link href={post.path} className="read-more-link">
-                    Read Full Article <BookOpen size={16} />
-                  </Link>
-                </div>
-              </FadeUp>
-            ))}
-          </div>
+      <section>
+        <div className="wrap">
+          <div className="center"><div className="eyebrow">SEO Resources</div><h2>Latest Local SEO Insights</h2></div>
+          <div className="grid3">{blogPosts.map((b,i)=>(<div className="card" key={i}>
+            <div style={{fontSize:".8rem",color:"var(--muted)"}}>{b.date} · {b.readTime}</div>
+            <h3>{b.title}</h3><p>{b.desc}</p>
+            <Link href={b.path} style={{color:"#1060D0",fontWeight:700,textDecoration:"none"}}><BookOpen size={15} style={{verticalAlign:"-2px"}} /> Read Full Article</Link>
+          </div>))}</div>
         </div>
       </section>
 
-      {/* ── Strong CTA Section ───────────────────────────────────── */}
-      <FadeUp tag="section" style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
-        <div className="container">
-          <h2 style={{ fontSize: "2.8rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Ready to Scale Your Business?</h2>
-          <p style={{ fontSize: "1.2rem", maxWidth: "650px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)", lineHeight: "1.7" }}>
-            Get ranked on Google, generate more customer enquiries, and dominate local search in Multan, Pakistan. Let&apos;s start today.
-          </p>
-          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "20px" }}>
-            <a href="tel:+923196902479" className="btn btn-call-white" style={{ padding: "16px 36px" }} aria-label="Call Now: 03196902479">
-              <Phone size={18} /> Call Now: 03196902479
-            </a>
-            <a 
-              href="https://wa.me/923196902479" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="btn btn-whatsapp" 
-              style={{ 
-                padding: "16px 36px",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "10px"
-              }}
-            >
-              <MessageSquare size={18} /> Chat on WhatsApp Now
-            </a>
+      <section className="dark" id="contact">
+        <div className="wrap grid2" style={{marginTop:0,alignItems:"start"}}>
+          <div><div className="eyebrow">Get In Touch</div>
+            <h2>Claim Your Free SEO Audit Consultation</h2>
+            <p className="lead">Fill out the form with details of your Multan-based website. I will manually review your site speed, keyword rankings, and GMB listing setup to provide a free actionable growth roadmap.</p>
+            <ul className="tick" style={{color:"rgba(255,255,255,.85)"}}>
+              <li><Phone size={18} color="#9cc8ff" /><a href="tel:+923196902479" style={{color:"#fff"}}>+92 319 6902479</a></li>
+              <li><MapPin size={18} color="#9cc8ff" />Multan, Punjab, Pakistan &amp; Globally</li>
+              <li><Globe size={18} color="#9cc8ff" />High-Performing Local SEO Services in Pakistan</li>
+            </ul>
           </div>
-        </div>
-      </FadeUp>
-
-      {/* ── Contact Form Section ─────────────────────────────────── */}
-      <section className="section-padding" id="contact" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <div className="contact-grid">
-            <FadeUp delay={0}>
-              <div className="badge">Get In Touch</div>
-              <h2 className="section-title" style={{ textAlign: "left", marginBottom: "20px" }}>
-                Claim Your Free SEO Audit Consultation
-              </h2>
-              <p style={{ marginBottom: "40px", color: "var(--text-muted)", lineHeight: "1.7" }}>
-                Fill out the form with details of your Multan-based website. I will manually review your site speed, keyword rankings, and GMB listing setup to provide a free actionable growth roadmap.
-              </p>
-              
-              <div style={{ display: "flex", gap: "20px", marginBottom: "20px" }}>
-                <a href="tel:+923196902479" className="btn btn-call-outline" aria-label="Call Now: 03196902479">
-                  <Phone size={16} /> Call Now
-                </a>
-                <a 
-                  href="https://wa.me/923196902479" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn btn-whatsapp"
-                >
-                  WhatsApp Us
-                </a>
-              </div>
-            </FadeUp>
-            
-            <FadeUp delay={0.15} className="contact-card">
-              <form className="contact-form" onSubmit={handleSubmit}>
-                <div className="form-group">
-                  <input
-                    type="text"
-                    placeholder="Name"
-                    required
-                    value={formState.name}
-                    onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                  />
-                </div>
-                <div className="form-group">
-                  <input
-                    type="email"
-                    placeholder="Email"
-                    required
-                    value={formState.email}
-                    onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                  />
-                </div>
-                <div className="form-group">
-                  <textarea
-                    rows={4}
-                    placeholder="Describe your business and website URL"
-                    value={formState.message}
-                    onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                  ></textarea>
-                </div>
-                <button
-                  type="submit"
-                  className="btn btn-primary"
-                  style={{ width: "100%", justifyContent: "center" }}
-                  disabled={isSubmitting || submitSuccess}
-                >
-                  {isSubmitting ? (
-                    "Sending Request..."
-                  ) : submitSuccess ? (
-                    <span style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                      Success! We will contact you soon. <CheckCircle size={18} />
-                    </span>
-                  ) : (
-                    "Send Message"
-                  )}
-                </button>
-              </form>
-            </FadeUp>
-          </div>
+          <form className="form" onSubmit={handleSubmit}>
+            {submitSuccess ? <p style={{color:"#1060D0",fontWeight:700}}>Thank you! Your request has been received. We will contact you shortly.</p> : (<>
+            <input required placeholder="Name" value={formState.name} onChange={(e)=>setFormState({...formState,name:e.target.value})} />
+            <input required type="email" placeholder="Email" value={formState.email} onChange={(e)=>setFormState({...formState,email:e.target.value})} />
+            <textarea required rows={4} placeholder="Describe your business and website URL" value={formState.message} onChange={(e)=>setFormState({...formState,message:e.target.value})} />
+            <button type="submit" className="btn-gold" style={{width:"100%",justifyContent:"center",cursor:"pointer"}} disabled={isSubmitting}>{isSubmitting? "Sending..." : "Send Message"}</button></>)}
+          </form>
         </div>
       </section>
     </main>
