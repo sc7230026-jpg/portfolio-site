@@ -30,12 +30,17 @@ export default function RootLayout({ children }) {
     "url": "https://ahmad-local-seo-expert.vercel.app/",
     "logo": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
     "telephone": "+92 319 6902479",
+    "email": "musk01615@gmail.com",
+    "priceRange": "$149-$499",
     "sameAs": [
-      "https://www.facebook.com/profile.php?id=61596952538275"
+      "https://www.facebook.com/profile.php?id=61596952538275",
+      "https://share.google/dky0iUJ80iS5IvN25"
     ],
+    "hasMap": "https://share.google/dky0iUJ80iS5IvN25",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Multan",
+      "addressRegion": "Punjab",
       "postalCode": "60000",
       "addressCountry": "Pakistan"
     },

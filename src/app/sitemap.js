@@ -19,14 +19,12 @@ export default function sitemap() {
     { url: `${baseUrl}/seo-audit`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/packages`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${baseUrl}/results`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${baseUrl}/gmb-optimization`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/privacy-policy`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/terms-and-conditions`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
   ];
 
   // 2. 22 Dedicated Service Pages
-  const serviceRoutes = getAllServiceSlugs().map((slug) => ({
+  const serviceRoutes = getAllServiceSlugs().filter((slug) => slug !== "seo-audit").map((slug) => ({
     url: `${baseUrl}/services/${slug}`,
     lastModified: currentDate,
     changeFrequency: "weekly",

@@ -130,6 +130,10 @@ export default function Footer() {
                 <span className="footer-contact-icon"><MapPin size={16} /></span>
                 <span>Multan, Pakistan</span>
               </li>
+              <li>
+                <span className="footer-contact-icon"><MapPin size={16} /></span>
+                <a href="https://share.google/dky0iUJ80iS5IvN25" target="_blank" rel="noopener noreferrer">Find us on Google</a>
+              </li>
             </ul>
             <Link href="/seo-audit" className="footer-cta">
               Get Your Free SEO Audit

@@ -251,7 +251,7 @@ export default function ServicesPage() {
                 </div>
 
                 <Link
-                  href={`/services/${service.slug}`}
+                  href={service.slug === "seo-audit" ? "/seo-audit" : `/services/${service.slug}`}
                   className="btn btn-outline"
                   style={{ width: "100%", justifyContent: "center" }}
                 >
@@ -295,7 +295,7 @@ export default function ServicesPage() {
                   {cat.services.map((s) => (
                     <li key={s.slug}>
                       <Link 
-                        href={`/services/${s.slug}`}
+                        href={s.slug === "seo-audit" ? "/seo-audit" : `/services/${s.slug}`}
                         style={{ 
                           textDecoration: "none", 
                           color: "var(--text-main)", 

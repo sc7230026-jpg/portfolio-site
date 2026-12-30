@@ -11,54 +11,69 @@ export const metadata = {
 export default function Packages() {
   const plans = [
     {
-      name: "Starter Package",
-      price: "$299",
-      description: "Perfect for local businesses looking to establish their initial Google Maps and search presence.",
+      name: "Basic Package",
+      price: "$149",
+      description: "For a business that wants a properly optimized Google presence and steady local visibility.",
       features: [
-        "Google Business Profile Setup & Optimization",
-        "Local Citations & Directory Submissions (30+)",
-        "On-Page SEO Audit & Basic Optimization",
-        "5 Keywords Tracking & Weekly Updates",
-        "Monthly Performance & Ranking Report",
+        "Google Business Profile Optimization",
+        "4 Google Posts per Month",
+        "5 Keywords Tracking",
+        "20 Local Citations",
+        "Monthly Performance Report",
+        "No Setup Fee",
       ],
-      ctaText: "Select Starter",
+      ctaText: "Select Basic",
       highlight: false,
     },
     {
-      name: "Growth Package",
-      price: "$499",
-      description: "Our most popular package designed for expanding regional businesses wanting to dominate their local market.",
+      name: "Standard Package",
+      price: "$299",
+      description: "Our most popular package for growing businesses that want more keywords, reviews and local rankings.",
       features: [
-        "Full GMB Optimization & Weekly Postings",
-        "Local Citations & Competitor Link Building",
-        "Technical SEO & Speed Optimization",
-        "15 Keywords Tracking & Content Optimization",
-        "Monthly Strategy & In-depth Reporting",
-        "Review & Reputation Management Assistance",
+        "10 Keywords Tracking",
+        "8 Google Posts per Month",
+        "Review Generation System",
+        "40 Local Citations",
+        "On-Page Local SEO",
+        "Geo-Grid Rank Tracking",
+        "No Setup Fee",
       ],
-      ctaText: "Select Growth",
+      ctaText: "Select Standard",
       highlight: true,
     },
     {
-      name: "Dominator Package",
-      price: "$899",
-      description: "A comprehensive digital dominate plan for high-competition markets looking for maximum coverage.",
+      name: "Premium Package",
+      price: "$499",
+      description: "A complete local SEO programme for businesses in competitive markets.",
       features: [
-        "Everything in Growth Package",
-        "Unlimited GMB Optimization & Postings",
-        "Premium Guest Post & Backlink Campaigns",
-        "30+ Keywords Tracking & Competitor Analysis",
-        "Custom Content Strategy & 2 Blog Posts/mo",
-        "Bi-weekly Strategy Calls & Direct WhatsApp Support",
-        "Advanced Schema & Structured Data Setup",
+        "20 Keywords Tracking",
+        "Technical SEO",
+        "Schema Markup Setup",
+        "Local Link Building",
+        "Monthly Strategy Call",
+        "No Setup Fee",
       ],
-      ctaText: "Select Dominator",
+      ctaText: "Select Premium",
       highlight: false,
     },
   ];
 
+  const pricingSchema = {
+    "@context": "https://schema.org",
+    "@type": "OfferCatalog",
+    name: "Local SEO Packages",
+    itemListElement: plans.map((plan) => ({
+      "@type": "Offer",
+      name: plan.name,
+      price: plan.price.replace("$", ""),
+      priceCurrency: "USD",
+      description: plan.description,
+    })),
+  };
+
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSchema) }} />
       {/* Packages Hero */}
       <section className="section-padding" style={{ background: "var(--light)" }}>
         <div className="container text-center">

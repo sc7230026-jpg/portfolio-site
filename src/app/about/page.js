@@ -5,7 +5,7 @@ import { portfolioProjects } from "@/data/portfolioData";
 import "../cnx.css";
 
 export const metadata = {
-  title: "About Ahmad Local SEO Expert | Global Remote SEO & Digital Marketing",
+  title: "About Ahmad Local SEO Expert | Global SEO Agency",
   description: "Learn about Ahmad Local SEO Expert. Based in Multan, Pakistan, delivering high-impact SEO, web design, and digital marketing services to clients in USA, UK, Canada, Australia, and worldwide.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/about" },
 };

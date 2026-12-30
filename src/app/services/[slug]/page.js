@@ -50,6 +50,7 @@ export async function generateMetadata({ params }) {
       description: service.metaDescription,
       url: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
       type: "website",
+      images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
     },
   };
 }
@@ -64,7 +65,7 @@ export default async function ServiceDetailPage({ params }) {
 
   // Find related services from other categories or within same category
   const relatedServices = allServices
-    .filter((s) => s.slug !== service.slug)
+    .filter((s) => s.slug !== service.slug && s.slug !== "seo-audit")
     .slice(0, 4);
 
   // FAQ Schema JSON-LD for rich snippets

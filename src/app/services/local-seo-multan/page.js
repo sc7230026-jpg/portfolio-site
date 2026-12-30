@@ -4,7 +4,7 @@ import GoogleReviews from "@/components/GoogleReviews";
 import "../../cnx.css";
 
 export const metadata = {
-  title: "Local SEO Expert in Multan | Rank #1 on Google Maps | Ahmad Local SEO Expert",
+  title: "Local SEO Expert in Multan | Google Maps Ranking",
   description: "Professional Local SEO services in Multan, Pakistan. Google Business Profile optimization, Google Maps ranking and local keyword strategies for businesses across Multan.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/services/local-seo-multan" },
 };

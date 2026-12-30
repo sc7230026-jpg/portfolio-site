@@ -15,6 +15,12 @@ import {
 } from "lucide-react";
 import { getPostBySlug, getAllPostSlugs, getRelatedPosts } from "@/data/blogData";
 
+// "August 20, 2026" -> "2026-08-20" for schema/OG (ISO format Google expects)
+function toISODate(dateStr) {
+  const d = new Date(dateStr);
+  return isNaN(d) ? dateStr : d.toISOString().split("T")[0];
+}
+
 // Statically generate routes for all blog posts
 export async function generateStaticParams() {
   const slugs = getAllPostSlugs();
@@ -47,7 +53,7 @@ export async function generateMetadata({ params }) {
       description: post.metaDescription || post.excerpt,
       url: canonicalUrl,
       type: "article",
-      publishedTime: post.date,
+      publishedTime: toISODate(post.date),
       authors: [post.author],
       siteName: "Ahmad Local SEO Expert",
       images: [{ url: `${siteUrl}${post.image}`, width: 1200, height: 630, alt: post.title }],
@@ -59,6 +65,18 @@ export async function generateMetadata({ params }) {
       images: [`${siteUrl}${post.image}`],
     },
   };
+}
+
+
+// Render **bold** and [text](/internal-path) inline markup
+function renderInline(text) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (m) return <Link key={i} href={m[2]} style={{ color: "#EA580C", fontWeight: 600 }}>{m[1]}</Link>;
+    return part;
+  });
 }
 
 // Helper component to render formatted article content
@@ -75,7 +93,7 @@ function ArticleContent({ content }) {
         <ul key={`ul-${elements.length}`} style={{ paddingLeft: "24px", margin: "20px 0", lineHeight: "1.8" }}>
           {currentList.map((item, idx) => (
             <li key={idx} style={{ marginBottom: "10px", color: "var(--dark)" }}>
-              {item}
+              {renderInline(item)}
             </li>
           ))}
         </ul>
@@ -180,7 +198,7 @@ function ArticleContent({ content }) {
     flushList();
     elements.push(
       <p key={`p-${index}`} style={{ fontSize: "1.08rem", lineHeight: "1.85", color: "var(--dark-navy)", marginBottom: "22px" }}>
-        {trimmed}
+        {renderInline(trimmed)}
       </p>
     );
   });
@@ -231,8 +249,8 @@ export default async function BlogPostPage({ params }) {
       },
     },
     image: `https://ahmad-local-seo-expert.vercel.app${post.image}`,
-    datePublished: post.date,
-    dateModified: post.date,
+    datePublished: toISODate(post.date),
+    dateModified: toISODate(post.date),
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,

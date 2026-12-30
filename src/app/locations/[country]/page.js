@@ -40,6 +40,7 @@ export async function generateMetadata({ params }) {
       title: location.metaTitle,
       description: location.metaDescription,
       url: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}`,
+      images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
     },
   };
 }

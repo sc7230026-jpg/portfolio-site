@@ -5,7 +5,7 @@ import GoogleReviews from "@/components/GoogleReviews";
 import StructureTail from "@/components/StructureSections";
 
 export const metadata = {
-  title: "Case Studies & Measurable SEO Results | Ahmad Local SEO Expert",
+  title: "SEO Case Studies & Results | Ahmad Local SEO Expert",
   description: "Explore real-world case studies and documented growth results achieved for clients across USA, UK, Canada, and Pakistan by Ahmad Local SEO Expert.",
   alternates: {
     canonical: "https://ahmad-local-seo-expert.vercel.app/case-studies",
