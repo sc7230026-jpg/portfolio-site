@@ -132,12 +132,12 @@ export default function Navbar() {
                         top: "100%",
                         left: "-180px",
                         width: "680px",
-                        background: "rgba(0, 48, 96, 0.98)",
+                        background: "rgba(255,255,255,0.98)",
                         backdropFilter: "blur(20px)",
-                        border: "1px solid rgba(255,255,255,0.12)",
+                        border: "1px solid var(--border)",
                         borderRadius: "16px",
                         padding: "24px",
-                        boxShadow: "0 20px 50px rgba(0,0,0,0.3)",
+                        boxShadow: "0 20px 50px rgba(0,48,96,0.15)",
                         display: "grid",
                         gridTemplateColumns: "1fr 1fr",
                         gap: "20px",
@@ -145,8 +145,8 @@ export default function Navbar() {
                       }}
                     >
                       {serviceCategoriesMenu.map((cat, cIdx) => (
-                        <div key={cIdx} style={{ background: "rgba(255,255,255,0.03)", padding: "14px", borderRadius: "10px" }}>
-                          <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "10px", color: "white", fontWeight: "700", fontSize: "0.95rem" }}>
+                        <div key={cIdx} style={{ background: "var(--light)", padding: "14px", borderRadius: "10px" }}>
+                          <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "10px", color: "var(--dark-navy)", fontWeight: "700", fontSize: "0.95rem" }}>
                             {cat.icon}
                             <span>{cat.title}</span>
                           </div>
@@ -157,14 +157,14 @@ export default function Navbar() {
                                 href={sub.path}
                                 onClick={closeMenu}
                                 style={{
-                                  color: "rgba(255,255,255,0.75)",
+                                  color: "var(--text-muted)",
                                   textDecoration: "none",
                                   fontSize: "0.85rem",
                                   transition: "0.2s",
                                   padding: "4px 0",
                                 }}
                                 onMouseEnter={(e) => (e.target.style.color = "var(--primary)")}
-                                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.75)")}
+                                onMouseLeave={(e) => (e.target.style.color = "var(--text-muted)")}
                               >
                                 • {sub.name}
                               </Link>
@@ -172,7 +172,7 @@ export default function Navbar() {
                           </div>
                         </div>
                       ))}
-                      <div style={{ gridColumn: "1 / -1", textAlign: "center", borderTop: "1px solid rgba(255,255,255,0.1)", paddingTop: "12px" }}>
+                      <div style={{ gridColumn: "1 / -1", textAlign: "center", borderTop: "1px solid var(--border)", paddingTop: "12px" }}>
                         <Link
                           href="/services"
                           onClick={closeMenu}
@@ -202,10 +202,10 @@ export default function Navbar() {
 
         {/* CTA buttons */}
         <div className="nav-cta">
-          <a href="tel:+923196902479" className="btn btn-call-nav" style={{ padding: "12px 24px" }} aria-label="Call Now: 03196902479">
+          <a href="tel:+923196902479" className="btn btn-call-nav" style={{ padding: "12px 24px" }} aria-label="Call Now: +92 319 6902479">
             <Phone size={16} /> Call Now
           </a>
-          <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "12px 24px" }}>
+          <Link href="/seo-audit" className="btn btn-cta-orange" style={{ padding: "12px 24px" }}>
             Free SEO Audit
           </Link>
           <button className="mobile-menu-btn" onClick={toggleMenu} aria-label="Toggle Menu">
@@ -227,10 +227,10 @@ export default function Navbar() {
             width: "100%",
             maxHeight: "calc(100vh - 90px)",
             overflowY: "auto",
-            background: "rgba(0, 48, 96, 0.98)",
+            background: "rgba(255,255,255,0.98)",
             backdropFilter: "blur(15px)",
             padding: "30px 20px",
-            borderBottom: "1px solid rgba(255,255,255,0.1)",
+            borderBottom: "1px solid var(--border)",
             textAlign: "center",
             gap: "20px",
             zIndex: "999",
@@ -243,7 +243,7 @@ export default function Navbar() {
               onClick={closeMenu}
               style={{
                 textDecoration: "none",
-                color: pathname === link.path ? "var(--primary)" : "rgba(255,255,255,0.85)",
+                color: pathname === link.path ? "var(--primary)" : "var(--dark-navy)",
                 fontSize: "1.15rem",
                 fontWeight: "600",
                 transition: "0.3s",
@@ -258,7 +258,7 @@ export default function Navbar() {
               className="btn btn-call-nav"
               style={{ justifyContent: "center" }}
               onClick={closeMenu}
-              aria-label="Call Now: 03196902479"
+              aria-label="Call Now: +92 319 6902479"
             >
               <Phone size={16} /> Call Now: +92 319 6902479
             </a>

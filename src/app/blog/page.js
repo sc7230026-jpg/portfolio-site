@@ -68,8 +68,8 @@ export default function BlogPage() {
             </div>
             <div
               style={{
-                background: "var(--dark)",
-                color: "white",
+                background: "white",
+                color: "var(--dark-navy)",
                 borderRadius: "28px",
                 overflow: "hidden",
                 display: "grid",
@@ -94,20 +94,20 @@ export default function BlogPage() {
                   >
                     {featuredPost.category}
                   </span>
-                  <span style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.85rem", display: "flex", alignItems: "center", gap: "6px" }}>
+                  <span style={{ color: "var(--text-muted)", fontSize: "0.85rem", display: "flex", alignItems: "center", gap: "6px" }}>
                     <Clock size={14} /> {featuredPost.readTime}
                   </span>
                 </div>
-                <h2 style={{ fontSize: "2.2rem", color: "white", marginBottom: "18px", lineHeight: "1.25" }}>
+                <h2 style={{ fontSize: "2.2rem", color: "var(--dark-navy)", marginBottom: "18px", lineHeight: "1.25" }}>
                   <Link href={`/blog/${featuredPost.slug}`} style={{ color: "inherit", textDecoration: "none" }}>
                     {featuredPost.title}
                   </Link>
                 </h2>
-                <p style={{ color: "rgba(255,255,255,0.75)", fontSize: "1.05rem", lineHeight: "1.7", marginBottom: "30px" }}>
+                <p style={{ color: "var(--text-muted)", fontSize: "1.05rem", lineHeight: "1.7", marginBottom: "30px" }}>
                   {featuredPost.excerpt}
                 </p>
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "rgba(255,255,255,0.6)", fontSize: "0.85rem" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "20px", paddingTop: "20px", borderTop: "1px solid var(--border)" }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "var(--text-muted)", fontSize: "0.85rem" }}>
                     <Calendar size={14} /> {featuredPost.date}
                   </div>
                   <Link href={`/blog/${featuredPost.slug}`} className="btn btn-primary" style={{ padding: "12px 28px" }}>
@@ -249,7 +249,7 @@ export default function BlogPage() {
       <StructureTail skip={["contact"]} />
 
       {/* High-Converting CTA Banner */}
-      <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
+      <section style={{ background: "var(--dark-navy)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
           <h2 style={{ fontSize: "2.6rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>
             Ready to Dominate Your Local Search Results?
@@ -267,9 +267,9 @@ export default function BlogPage() {
               style={{
                 padding: "16px 36px",
               }}
-              aria-label="Call Now: 03196902479"
+              aria-label="Call Now: +92 319 6902479"
             >
-              <Phone size={18} /> Call Now: 03196902479
+              <Phone size={18} /> Call Now: +92 319 6902479
             </a>
             <a
               href="https://wa.me/923196902479"

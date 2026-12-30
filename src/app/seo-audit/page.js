@@ -131,14 +131,14 @@ export default function SeoAudit() {
       <StructureTail skip={["contact"]} />
 
       {/* CTA */}
-      <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
+      <section style={{ background: "var(--dark-navy)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
           <h2 style={{ fontSize: "2.5rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Don&apos;t Guess — Know Exactly Where You Stand</h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "600px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)" }}>
             Get your free, expert-level SEO audit and discover the fastest path to page 1 rankings in Multan.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
-            <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: 03196902479"><Phone size={18} /> Call: 03196902479</a>
+            <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: +92 319 6902479"><Phone size={18} /> Call: +92 319 6902479</a>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp"><MessageSquare size={18} /> WhatsApp Now</a>
           </div>
         </div>

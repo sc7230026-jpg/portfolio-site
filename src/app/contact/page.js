@@ -55,7 +55,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <strong style={{ display: "block" }}>Phone / Call</strong>
-                    <span style={{ color: "var(--text-muted)", fontSize: "0.9rem" }}>03196902479</span>
+                    <span style={{ color: "var(--text-muted)", fontSize: "0.9rem" }}>+92 319 6902479</span>
                   </div>
                 </a>
 

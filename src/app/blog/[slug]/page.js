@@ -409,7 +409,7 @@ export default async function BlogPostPage({ params }) {
               <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "14px 28px" }}>
                 Book Free Consultation
               </Link>
-              <a href="tel:+923196902479" className="btn btn-call-outline" style={{ padding: "14px 28px" }} aria-label="Call Now: 03196902479">
+              <a href="tel:+923196902479" className="btn btn-call-outline" style={{ padding: "14px 28px" }} aria-label="Call Now: +92 319 6902479">
                 <Phone size={16} /> Call Now
               </a>
               <a
@@ -480,7 +480,7 @@ export default async function BlogPostPage({ params }) {
       )}
 
       {/* Final Conversion CTA Section */}
-      <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
+      <section style={{ background: "var(--dark-navy)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
           <h2 style={{ fontSize: "2.6rem", fontWeight: "800", marginBottom: "18px", color: "white" }}>
             Ready to Scale Your Online Revenue?
@@ -498,9 +498,9 @@ export default async function BlogPostPage({ params }) {
               style={{
                 padding: "16px 36px",
               }}
-              aria-label="Call Now: 03196902479"
+              aria-label="Call Now: +92 319 6902479"
             >
-              <Phone size={18} /> Call Now: 03196902479
+              <Phone size={18} /> Call Now: +92 319 6902479
             </a>
           </div>
         </div>

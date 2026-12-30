@@ -62,8 +62,8 @@ export default function AboutPage() {
             <div className="hero-badge"><i /><span>About Ahmad Local SEO Expert</span></div>
             <h1>Bridging Local Precision with <em>Global Authority</em></h1>
             <p className="hero-desc">Ahmad Local SEO Expert is an international digital agency headquartered in Multan, Pakistan. When customers in your city search for your services, your business needs to appear at the top — in Google Maps, the Local Pack, and organic results. Our local SEO gets you there.</p>
-            <ul className="tick" style={{ color: "rgba(255,255,255,.85)", margin: "0 0 28px" }}>
-              {["Certified SEO Expert — Google & Semrush Accredited", "Headquartered in Multan, serving Pakistan & worldwide", "Transparent reporting, measurable outcomes", "Direct communication — WhatsApp, Zoom, dashboards"].map((t) => <li key={t}><Check size={17} color="#9cc8ff" />{t}</li>)}
+            <ul className="tick" style={{ margin: "0 0 28px" }}>
+              {["Certified SEO Expert — Google & Semrush Accredited", "Headquartered in Multan, serving Pakistan & worldwide", "Transparent reporting, measurable outcomes", "Direct communication — WhatsApp, Zoom, dashboards"].map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
             </ul>
             <div className="hero-buttons">
               <Link href="/seo-audit" className="btn-white btn">Get Free Audit <ArrowRight size={16} /></Link>
@@ -75,7 +75,7 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="partner-strip"><div className="partner-inner">
-          {heroStats.map(([v, l]) => <span className="partner-item" key={l}><strong style={{ color: "#fff" }}>{v}</strong> {l}</span>)}
+          {heroStats.map(([v, l]) => <span className="partner-item" key={l}><strong style={{ color: "var(--navy)" }}>{v}</strong> {l}</span>)}
         </div></div>
       </section>
 
@@ -97,9 +97,9 @@ export default function AboutPage() {
               {servicePills.map((s) => <span className="tag" key={s} style={{ fontSize: 13, padding: "8px 16px" }}>{s}</span>)}
             </div>
             <ul className="tick">
-              <li><Phone size={17} color="#1060D0" /><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></li>
-              <li><Mail size={17} color="#1060D0" />musk01615@gmail.com</li>
-              <li><MapPin size={17} color="#1060D0" />Multan, Punjab, Pakistan &amp; Globally</li>
+              <li><Phone size={17} color="#EA580C" /><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></li>
+              <li><Mail size={17} color="#EA580C" />musk01615@gmail.com</li>
+              <li><MapPin size={17} color="#EA580C" />Multan, Punjab, Pakistan &amp; Globally</li>
             </ul>
           </div>
         </div>
@@ -130,9 +130,9 @@ export default function AboutPage() {
               <img src="/about-ahmad-office-front.svg" alt="Ahmad Local SEO Expert office sign in Multan" />
             </div>
             <div className="founder-panel" style={{ minHeight: 0, padding: "26px 34px", marginTop: 20 }}>
-              <h3 style={{ color: "#fff", fontSize: 28, margin: "0 0 6px" }}>Rana Ahmad</h3>
-              <p style={{ color: "rgba(255,255,255,.7)", margin: 0 }}>Founder, Ahmad Local SEO Expert</p>
-              <p style={{ color: "#9cc8ff", fontSize: 12, letterSpacing: 2, textTransform: "uppercase", marginTop: 12 }}>Certified Google SEO Expert</p>
+              <h3 style={{ color: "#003060", fontSize: 28, margin: "0 0 6px" }}>Rana Ahmad</h3>
+              <p style={{ color: "#52677D", margin: 0 }}>Founder, Ahmad Local SEO Expert</p>
+              <p style={{ color: "#EA580C", fontSize: 12, letterSpacing: 2, textTransform: "uppercase", marginTop: 12 }}>Certified Google SEO Expert</p>
             </div>
           </div>
           <div>
@@ -175,7 +175,7 @@ export default function AboutPage() {
           {process.map(([t, d], i) => (
             <div className="step" key={t}><h3 style={{ marginTop: 0 }}>{t}</h3><p>{d}</p><div className="num" style={{ fontSize: 28, marginTop: 18 }}>{String(i + 1).padStart(2, "0")}</div></div>))}
         </div>
-        <p className="lead" style={{ marginTop: 30 }}><Award size={17} color="#1060D0" style={{ verticalAlign: "-3px" }} /> Trusted by businesses across Pakistan, USA, UK, Canada and Australia.</p>
+        <p className="lead" style={{ marginTop: 30 }}><Award size={17} color="#EA580C" style={{ verticalAlign: "-3px" }} /> Trusted by businesses across Pakistan, USA, UK, Canada and Australia.</p>
       </div></section>
 
       {/* PORTFOLIO */}
@@ -188,7 +188,7 @@ export default function AboutPage() {
               <div className="case-body">
                 <div className="eyebrow" style={{ marginBottom: 0 }}>{p.category}</div>
                 <h3>{p.title}</h3><p>{p.description}</p>
-                <p style={{ color: "#1060D0", fontWeight: 700, marginTop: 14 }}>{p.results}</p>
+                <p style={{ color: "#EA580C", fontWeight: 700, marginTop: 14 }}>{p.results}</p>
               </div>
             </article>))}
         </div>

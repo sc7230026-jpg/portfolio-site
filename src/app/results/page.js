@@ -5,6 +5,7 @@ import StructureTail from "@/components/StructureSections";
 export const metadata = {
   title: "SEO Results & Case Studies | Ahmad Local SEO Expert",
   description: "Explore our track record of ranking businesses at the top of Google search results with proven SEO results and case studies.",
+  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/results" },
 };
 
 export default function Results() {
@@ -32,13 +33,13 @@ export default function Results() {
   return (
     <main>
       {/* Results Hero */}
-      <section className="section-padding" style={{ background: "var(--dark)", color: "white" }}>
+      <section className="section-padding" style={{ background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", color: "var(--dark-navy)" }}>
         <div className="container text-center">
           <div className="badge">Proof of Performance</div>
           <h1 style={{ fontSize: "3.5rem", marginBottom: "20px" }}>
             Data That Speaks For <span className="text-primary">Itself</span>
           </h1>
-          <p style={{ maxWidth: "800px", margin: "0 auto", fontSize: "1.2rem", opacity: 0.8 }}>
+          <p style={{ maxWidth: "800px", margin: "0 auto", fontSize: "1.2rem", color: "var(--text-muted)" }}>
             We don&apos;t just promise results; we deliver them. Explore our track record of ranking businesses at the top of search results.
           </p>
         </div>
@@ -82,7 +83,7 @@ export default function Results() {
       </section>
 
       {/* Verified Client Reviews */}
-      <GoogleReviews isDark={true} />
+      <GoogleReviews isDark={false} />
       <StructureTail skip={["portfolio"]} />
 
     </main>

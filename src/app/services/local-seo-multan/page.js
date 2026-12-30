@@ -47,22 +47,22 @@ export default function LocalSeoMultan() {
             <p className="lead">I help Multan businesses get found on Google Search and Google Maps. Professional Local SEO, Google Business Profile optimization and data-driven strategy from Ahmad Local SEO Expert, based in Multan, Punjab.</p>
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginTop: 32 }}>
               <Link href="/seo-audit" className="btn-gold">Get Your Free SEO Audit <ArrowRight size={18} /></Link>
-              <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line" style={{ color: "#fff", borderColor: "rgba(255,255,255,.5)" }}><MessageSquare size={18} /> Chat on WhatsApp</a>
+              <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line"><MessageSquare size={18} /> Chat on WhatsApp</a>
             </div>
             <div style={{ display: "flex", gap: 34, marginTop: 42, flexWrap: "wrap" }}>
-              <div style={{ display: "flex", gap: 10, alignItems: "center" }}><ShieldCheck size={28} color="#9cc8ff" /><div><strong style={{ display: "block", color: "#fff" }}>Certified SEO Expert</strong><span style={{ fontSize: ".85rem", color: "rgba(255,255,255,.75)" }}>Google &amp; Semrush Accredited</span></div></div>
-              <div style={{ display: "flex", gap: 10, alignItems: "center" }}><TrendingUp size={28} color="#9cc8ff" /><div><strong style={{ display: "block", color: "#fff" }}>200%+ Organic Growth</strong><span style={{ fontSize: ".85rem", color: "rgba(255,255,255,.75)" }}>Average Client Result</span></div></div>
+              <div style={{ display: "flex", gap: 10, alignItems: "center" }}><ShieldCheck size={28} color="#EA580C" /><div><strong style={{ display: "block", color: "#003060" }}>Certified SEO Expert</strong><span style={{ fontSize: ".85rem", color: "#52677D" }}>Google &amp; Semrush Accredited</span></div></div>
+              <div style={{ display: "flex", gap: 10, alignItems: "center" }}><TrendingUp size={28} color="#EA580C" /><div><strong style={{ display: "block", color: "#003060" }}>200%+ Organic Growth</strong><span style={{ fontSize: ".85rem", color: "#52677D" }}>Average Client Result</span></div></div>
             </div>
           </div>
           <div className="panel">
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 24 }}>
-              <div><span style={{ fontSize: ".75rem", textTransform: "uppercase", letterSpacing: 1, color: "rgba(255,255,255,.6)" }}>Google Rank Performance</span><h3 style={{ color: "#fff", margin: "4px 0 0", fontSize: "1.4rem" }}>Multan Local Rank Tracker</h3></div>
-              <span style={{ background: "rgba(16,96,208,.2)", color: "#9cc8ff", padding: "5px 12px", borderRadius: 8, fontSize: ".8rem", fontWeight: 700 }}>Multan, PK</span>
+              <div><span style={{ fontSize: ".75rem", textTransform: "uppercase", letterSpacing: 1, color: "#52677D" }}>Google Rank Performance</span><h3 style={{ color: "#003060", margin: "4px 0 0", fontSize: "1.4rem" }}>Multan Local Rank Tracker</h3></div>
+              <span style={{ background: "#FFF4E8", color: "#EA580C", padding: "5px 12px", borderRadius: 8, fontSize: ".8rem", fontWeight: 700 }}>Multan, PK</span>
             </div>
             <div className="bars">{[35, 65, 110, 155].map((h, i) => (<div key={i} className={i === 3 ? "bar hot" : "bar"} style={{ height: h }} />))}</div>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 20 }}>
-              <span style={{ border: "1px solid rgba(255,255,255,.3)", borderRadius: 100, padding: "6px 12px", fontSize: ".78rem", color: "#fff" }}>SEO Expert in Multan <strong style={{ color: "#9cc8ff" }}>#1</strong></span>
-              <span style={{ border: "1px solid rgba(255,255,255,.3)", borderRadius: 100, padding: "6px 12px", fontSize: ".78rem", color: "#fff" }}>Local SEO Multan <strong style={{ color: "#9cc8ff" }}>#1</strong></span>
+              <span style={{ border: "1px solid var(--border)", borderRadius: 100, padding: "6px 12px", fontSize: ".78rem", color: "#003060" }}>SEO Expert in Multan <strong style={{ color: "#EA580C" }}>#1</strong></span>
+              <span style={{ border: "1px solid var(--border)", borderRadius: 100, padding: "6px 12px", fontSize: ".78rem", color: "#003060" }}>Local SEO Multan <strong style={{ color: "#EA580C" }}>#1</strong></span>
             </div>
           </div>
         </div>
@@ -89,7 +89,7 @@ export default function LocalSeoMultan() {
             <h2>Areas We Serve in Multan</h2>
             <p className="lead">Local SEO and Google Business Profile services for businesses across Multan — wherever your customers are searching from, we help them find you on Google and Google Maps.</p></div>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap", justifyContent: "center", marginTop: 40 }}>
-            {areas.map((area, i) => (<span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 9, background: "#fff", border: "1px solid rgba(16,96,208,.25)", borderRadius: 100, padding: "13px 24px", fontWeight: 700, color: "#003060", boxShadow: "0 8px 24px rgba(0,48,96,.06)" }}><MapPin size={17} color="#1060D0" />{area}</span>))}
+            {areas.map((area, i) => (<span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 9, background: "#fff", border: "1px solid rgba(234, 88, 12,.25)", borderRadius: 100, padding: "13px 24px", fontWeight: 700, color: "#003060", boxShadow: "0 8px 24px rgba(0,48,96,.06)" }}><MapPin size={17} color="#EA580C" />{area}</span>))}
           </div>
           <p className="lead" style={{ textAlign: "center", margin: "30px auto 0" }}>Serving businesses in every part of Multan and across Pakistan, with direct communication on WhatsApp.</p>
         </div>
@@ -104,13 +104,13 @@ export default function LocalSeoMultan() {
           <div><div className="eyebrow">Why Choose Us</div>
             <h2>Why Multan Businesses Choose Ahmad</h2>
             <ul className="tick">
-              {["Certified SEO Expert — Google & Semrush Accredited", "200%+ organic growth as the average client result", "Local SEO, Google Business Profile and technical SEO under one roof", "Direct communication on WhatsApp and transparent reporting", "Headquartered in Multan, Pakistan, with global delivery"].map((a, i) => (<li key={i}><Star size={18} color="#1060D0" />{a}</li>))}
+              {["Certified SEO Expert — Google & Semrush Accredited", "200%+ organic growth as the average client result", "Local SEO, Google Business Profile and technical SEO under one roof", "Direct communication on WhatsApp and transparent reporting", "Headquartered in Multan, Pakistan, with global delivery"].map((a, i) => (<li key={i}><Star size={18} color="#EA580C" />{a}</li>))}
             </ul>
             <Link href="/case-studies" className="btn-line">View Case Studies &amp; Results <ArrowRight size={16} /></Link></div>
         </div>
       </section>
 
-      <section className="dark">
+      <section className="tint">
         <div className="wrap">
           <div className="center"><div className="eyebrow">How We Work</div>
             <h2>Our Local SEO Process in Multan</h2>
@@ -121,7 +121,7 @@ export default function LocalSeoMultan() {
         </div>
       </section>
 
-      <GoogleReviews isDark={true} />
+      <GoogleReviews isDark={false} />
 
       <section className="white">
         <div className="wrap">
@@ -139,9 +139,9 @@ export default function LocalSeoMultan() {
 
       <section style={{ padding: "70px 0" }}>
         <div className="wrap">
-          <div style={{ background: "linear-gradient(135deg,#003060,#1060D0)", borderRadius: 26, padding: "48px 44px", display: "flex", gap: 30, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", boxShadow: "0 20px 50px rgba(0,48,96,.18)" }}>
+          <div style={{ background: "#003060", borderRadius: 26, padding: "48px 44px", display: "flex", gap: 30, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", boxShadow: "0 20px 50px rgba(0,48,96,.18)" }}>
             <div style={{ maxWidth: 640 }}>
-              <div className="eyebrow" style={{ color: "#9cc8ff" }}>Start Free</div>
+              <div className="eyebrow" style={{ color: "#FDBA74" }}>Start Free</div>
               <h2 style={{ color: "#fff", margin: "0 0 12px" }}>Ready to Grow Your Multan Business on Google?</h2>
               <p style={{ color: "rgba(255,255,255,.85)", lineHeight: 1.75, margin: 0 }}>Get a free Local SEO audit first — see exactly what is holding your rankings back before you pay anything.</p>
             </div>
@@ -152,7 +152,7 @@ export default function LocalSeoMultan() {
             </div>
           </div>
           <ul className="tick" style={{ marginTop: 34 }}>
-            <li><Check size={18} color="#1060D0" />Based in Multan, Punjab, Pakistan — serving Multan and businesses across Pakistan</li>
+            <li><Check size={18} color="#EA580C" />Based in Multan, Punjab, Pakistan — serving Multan and businesses across Pakistan</li>
           </ul>
         </div>
       </section>

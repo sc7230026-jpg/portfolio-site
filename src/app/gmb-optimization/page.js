@@ -5,6 +5,7 @@ import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/St
 export const metadata = {
   title: "Google My Business (GMB) Optimization | Rank in Google Maps | Ahmad Local SEO Expert",
   description: "Professional Google Business Profile optimization services in Multan. Get ranked in Google Maps Local 3-Pack, generate more calls, and dominate local search results.",
+  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/gmb-optimization" },
 };
 
 export default function GmbOptimization() {
@@ -48,13 +49,13 @@ export default function GmbOptimization() {
       </section>
 
       {/* Results Bar */}
-      <section style={{ background: "var(--dark)", padding: "50px 0", color: "white" }}>
+      <section style={{ background: "var(--light)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)", padding: "50px 0", color: "var(--dark-navy)" }}>
         <div className="container">
           <div className="stats-grid" style={{ textAlign: "center" }}>
             {results.map((r, i) => (
               <div key={i} className="stat-item">
-                <span className="stat-number" style={{ color: "var(--primary)", fontSize: "2.5rem" }}>{r.metric}</span>
-                <span className="stat-label" style={{ color: "rgba(255,255,255,0.7)" }}>{r.label}</span>
+                <span className="stat-number" style={{ fontSize: "2.5rem" }}>{r.metric}</span>
+                <span className="stat-label">{r.label}</span>
               </div>
             ))}
           </div>
@@ -114,14 +115,14 @@ export default function GmbOptimization() {
       <PortfolioSection />
 
       {/* CTA */}
-      <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>
+      <section style={{ background: "var(--dark-navy)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
           <h2 style={{ fontSize: "2.5rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Get Your GMB Profile Optimized Today</h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "600px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)" }}>
             Stop losing customers to competitors. Let us optimize your Google Business Profile and start generating more leads from Google Maps.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
-            <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: 03196902479"><Phone size={18} /> Call: 03196902479</a>
+            <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: +92 319 6902479"><Phone size={18} /> Call: +92 319 6902479</a>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp"><MessageSquare size={18} /> WhatsApp Now</a>
           </div>
         </div>

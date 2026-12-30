@@ -15,15 +15,15 @@ export default function TermsAndConditionsPage() {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 60px" 
       }}>
         <div className="container" style={{ maxWidth: "900px" }}>
-          <h1 style={{ fontSize: "clamp(2.2rem, 4vw, 3.2rem)", color: "white", marginBottom: "15px", fontWeight: "800" }}>
+          <h1 style={{ fontSize: "clamp(2.2rem, 4vw, 3.2rem)", color: "var(--dark-navy)", marginBottom: "15px", fontWeight: "800" }}>
             Terms and Conditions
           </h1>
-          <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.05rem" }}>
+          <p style={{ color: "#52677D", fontSize: "1.05rem" }}>
             Last Updated: November 2026 • Ahmad Local SEO Expert
           </p>
         </div>

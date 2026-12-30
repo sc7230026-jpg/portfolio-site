@@ -17,8 +17,8 @@ export default function PortfolioPage() {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 80px", 
         position: "relative" 
       }}>
@@ -27,28 +27,28 @@ export default function PortfolioPage() {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
             fontWeight: "600",
             marginBottom: "24px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <Layers size={16} /> Verified Production Projects
           </div>
-          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "white", marginBottom: "20px", fontWeight: "800" }}>
+          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
             Our Work & <span style={{ color: "var(--primary)" }}>Project Portfolio</span>
           </h1>
-          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "rgba(255,255,255,0.85)", marginBottom: "35px" }}>
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
             A selection of modern web platforms, local SEO campaigns, and digital growth systems delivered for businesses worldwide.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/services" className="btn btn-primary">
               View All Services <ArrowRight size={18} />
             </Link>
-            <Link href="/contact" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
+            <Link href="/contact" className="btn btn-outline" >
               Start a Project
             </Link>
           </div>
@@ -77,7 +77,7 @@ export default function PortfolioPage() {
                 <div>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "15px" }}>
                     <span style={{ 
-                      background: "var(--light-blue)", 
+                      background: "var(--light-orange)", 
                       color: "var(--primary)", 
                       padding: "4px 12px", 
                       borderRadius: "50px", 
@@ -100,7 +100,7 @@ export default function PortfolioPage() {
                   </p>
 
                   <div style={{ 
-                    background: "rgba(16, 96, 208, 0.05)", 
+                    background: "rgba(234, 88, 12, 0.05)", 
                     padding: "16px 20px", 
                     borderRadius: "12px", 
                     borderLeft: "3px solid var(--primary)",
@@ -151,7 +151,7 @@ export default function PortfolioPage() {
 
       {/* ── CTA ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        background: "var(--dark-navy)", 
         color: "white", 
         padding: "90px 0", 
         textAlign: "center" 

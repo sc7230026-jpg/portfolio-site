@@ -159,9 +159,9 @@ export default function Home() {
               <h3>Local Rank Tracker</h3>
               <p>Google Maps · Multan, PK</p>
             </div></div>
-            <div className="float-chip" style={{ top: 36, left: 6 }}><TrendingUp size={18} color="#1060D0" /><span>200%+ Growth<small>Average Client Result</small></span></div>
-            <div className="float-chip" style={{ bottom: 52, right: 0, animationDelay: "1.2s" }}><Star size={18} color="#1060D0" /><span>SEO Expert in Multan<small>Ranking #1</small></span></div>
-            <div className="float-chip" style={{ bottom: 8, left: 40, animationDelay: "2s" }}><ShieldCheck size={18} color="#1060D0" /><span>Certified SEO Expert<small>Google &amp; Semrush Accredited</small></span></div>
+            <div className="float-chip" style={{ top: 36, left: 6 }}><TrendingUp size={18} color="#EA580C" /><span>200%+ Growth<small>Average Client Result</small></span></div>
+            <div className="float-chip" style={{ bottom: 52, right: 0, animationDelay: "1.2s" }}><Star size={18} color="#EA580C" /><span>SEO Expert in Multan<small>Ranking #1</small></span></div>
+            <div className="float-chip" style={{ bottom: 8, left: 40, animationDelay: "2s" }}><ShieldCheck size={18} color="#EA580C" /><span>Certified SEO Expert<small>Google &amp; Semrush Accredited</small></span></div>
           </div>
         </div>
         <div className="partner-strip"><div className="partner-inner">
@@ -216,7 +216,7 @@ export default function Home() {
           <div className="panel">
             <h3 style={{ fontSize: 22, margin: "0 0 6px" }}>What you get with Ahmad Local SEO Expert:</h3>
             <ul className="tick">
-              {["Free SEO audit before you pay anything", "Custom local SEO roadmap for your market", "Transparent monthly reporting", "Direct WhatsApp & Zoom communication", "Local SEO, GBP and technical SEO under one roof"].map((t) => <li key={t}><Check size={17} color="#1060D0" />{t}</li>)}
+              {["Free SEO audit before you pay anything", "Custom local SEO roadmap for your market", "Transparent monthly reporting", "Direct WhatsApp & Zoom communication", "Local SEO, GBP and technical SEO under one roof"].map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
             </ul>
             <Link href="/seo-audit" className="btn">Get Free Audit Now <ArrowRight size={16} /></Link>
           </div>
@@ -261,14 +261,14 @@ export default function Home() {
           {awards.map(([t, d]) => (<div className="card" key={t}><div className="icon"><Award size={24} /></div><h3>{t}</h3><p>{d}</p></div>))}
         </div>
       </div></section>
-      <GoogleReviews isDark={true} />
+      <GoogleReviews isDark={false} />
 
       {/* 7 START */}
       <section><div className="wrap">
         <Head n="7" eyebrow="Start Your Project" title="Why Choose Ahmad Local SEO Expert for Your Next Project?"
           lead="Whether you are launching a new business, scaling an existing brand, or fixing a broken Google listing — here is what makes us the preferred local SEO partner in Multan." />
         <ul className="tick" style={{ gridTemplateColumns: "1fr 1fr", display: "grid" }}>
-          {whyList.map((t) => <li key={t}><Check size={17} color="#1060D0" />{t}</li>)}
+          {whyList.map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
         </ul>
         <h3 style={{ fontSize: 26, margin: "44px 0 0" }}>How we get started — 3 simple steps</h3>
         <div className="steps3" style={{ marginTop: 26 }}>
@@ -318,9 +318,9 @@ export default function Home() {
       <section className="tint"><div className="wrap">
         <div className="split" style={{ alignItems: "start" }}>
           <div><Head eyebrow="Who We Work With" title="Built for Businesses That Depend on Local Customers" />
-            <ul className="tick">{audiences.map((a) => <li key={a}><Check size={17} color="#1060D0" />{a}</li>)}</ul></div>
+            <ul className="tick">{audiences.map((a) => <li key={a}><Check size={17} color="#EA580C" />{a}</li>)}</ul></div>
           <div><Head eyebrow="Why Choose Us" title="Why Businesses in Pakistan Choose Ahmad Local SEO Expert" />
-            <ul className="tick">{whyList.map((a) => <li key={a}><Star size={17} color="#1060D0" />{a}</li>)}</ul></div>
+            <ul className="tick">{whyList.map((a) => <li key={a}><Star size={17} color="#EA580C" />{a}</li>)}</ul></div>
         </div>
         <h3 style={{ fontSize: 28, margin: "56px 0 0" }}>Premium SEO Agency vs. Managing SEO In-House</h3>
         <table><thead><tr><th>Factor</th><th>Ahmad Local SEO Expert</th><th>In-House / DIY</th></tr></thead>
@@ -378,7 +378,7 @@ export default function Home() {
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line"><MessageSquare size={16} /> Chat on WhatsApp Now</a>
           </div>
           <form className="form" onSubmit={handleSubmit}>
-            {submitSuccess ? <p style={{ color: "#1060D0", fontWeight: 700 }}>Thank you! Your request has been received. We will contact you shortly.</p> : (<>
+            {submitSuccess ? <p style={{ color: "#EA580C", fontWeight: 700 }}>Thank you! Your request has been received. We will contact you shortly.</p> : (<>
               <div className="form-grid">
                 <div><label>Your Name</label><input required placeholder="Name" value={formState.name} onChange={(e) => setFormState({ ...formState, name: e.target.value })} /></div>
                 <div><label>Email Address</label><input required type="email" placeholder="Email" value={formState.email} onChange={(e) => setFormState({ ...formState, email: e.target.value })} /></div>

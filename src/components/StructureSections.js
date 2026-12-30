@@ -56,7 +56,8 @@ export function JourneySection() {
             >
               <div
                 style={{
-                  background: "linear-gradient(135deg, var(--dark) 0%, var(--dark-alt) 100%)",
+                  background: "var(--light)",
+                  border: "1px solid var(--border)",
                   borderRadius: "24px",
                   padding: "50px 40px",
                   textAlign: "center",
@@ -85,15 +86,16 @@ export function FounderSection() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "60px", alignItems: "center", maxWidth: "1000px", margin: "0 auto" }}>
           <div
             style={{
-              background: "linear-gradient(135deg, var(--dark) 0%, var(--dark-alt) 100%)",
+              background: "var(--light)",
+              border: "1px solid var(--border)",
               borderRadius: "24px",
               padding: "60px 40px",
               textAlign: "center",
-              color: "white",
+              color: "var(--dark-navy)",
             }}
           >
             <div style={{ fontSize: "2rem", fontWeight: "800", marginBottom: "10px" }}>Rana Ahmad</div>
-            <div style={{ color: "rgba(255,255,255,0.75)" }}>Founded by Rana Ahmad</div>
+            <div style={{ color: "var(--text-muted)" }}>Founded by Rana Ahmad</div>
           </div>
           <div>
             <div className="badge">Message from the Founder</div>
@@ -161,7 +163,7 @@ export function ValuesSection() {
                   style={{
                     width: "56px",
                     height: "56px",
-                    background: "var(--light-blue)",
+                    background: "var(--light-orange)",
                     borderRadius: "14px",
                     display: "flex",
                     alignItems: "center",
@@ -272,11 +274,11 @@ export function PortfolioSection() {
               key={project.id}
               style={{ background: "white", borderRadius: "24px", overflow: "hidden", border: "1px solid rgba(0, 48, 96, 0.12)" }}
             >
-              <div style={{ background: "var(--dark)", padding: "30px", color: "white" }}>
+              <div style={{ background: "var(--light)", borderBottom: "1px solid var(--border)", padding: "30px", color: "var(--dark-navy)" }}>
                 <span className="case-tag" style={{ background: "var(--primary-glow)", color: "var(--primary)", marginBottom: "15px" }}>
                   {project.category}
                 </span>
-                <h3 style={{ fontSize: "1.5rem", color: "white", margin: 0 }}>{project.title}</h3>
+                <h3 style={{ fontSize: "1.5rem", color: "var(--dark-navy)", margin: 0 }}>{project.title}</h3>
               </div>
               <div style={{ padding: "32px" }}>
                 <p style={{ color: "var(--text-muted)", marginBottom: "18px", fontSize: "0.95rem", lineHeight: "1.7" }}>
@@ -301,7 +303,7 @@ export function ContactCtaSection() {
   return (
     <section
       style={{
-        background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)",
+        background: "var(--dark-navy)",
         padding: "80px 0",
         color: "white",
         textAlign: "center",
@@ -316,8 +318,8 @@ export function ContactCtaSection() {
           Get ranked on Google, generate more customer enquiries, and dominate local search in Multan, Pakistan. Let&apos;s start today.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "20px" }}>
-          <a href="tel:+923196902479" className="btn btn-call-white" style={{ padding: "16px 36px" }} aria-label="Call Now: 03196902479">
-            <Phone size={18} /> Call Now: 03196902479
+          <a href="tel:+923196902479" className="btn btn-call-white" style={{ padding: "16px 36px" }} aria-label="Call Now: +92 319 6902479">
+            <Phone size={18} /> Call Now: +92 319 6902479
           </a>
           <a
             href="https://wa.me/923196902479"

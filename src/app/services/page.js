@@ -36,8 +36,8 @@ export default function ServicesPage() {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero Section ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 80px", 
         position: "relative" 
       }}>
@@ -46,28 +46,28 @@ export default function ServicesPage() {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
             fontWeight: "600",
             marginBottom: "24px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <Layers size={16} /> 51 Integrated Digital Solutions Across 4 Domains
           </div>
-          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "white", marginBottom: "20px", fontWeight: "800" }}>
+          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
             Comprehensive Digital Growth & <span style={{ color: "var(--primary)" }}>SEO Services</span>
           </h1>
-          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "rgba(255,255,255,0.85)", marginBottom: "35px" }}>
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
             From Google Maps 3-Pack domination and forensic technical audits to custom full-stack web development and high-ROAS paid media funnels, we provide the complete growth architecture for modern brands.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary">
               Claim Free SEO Audit <ArrowRight size={18} />
             </Link>
-            <a href="tel:+923196902479" className="btn btn-call-nav" aria-label="Call Now: 03196902479">
+            <a href="tel:+923196902479" className="btn btn-call-nav" aria-label="Call Now: +92 319 6902479">
               <Phone size={16} /> +92 319 6902479
             </a>
             <Link href="/services/local-seo-multan" className="btn btn-outline">
@@ -100,7 +100,7 @@ export default function ServicesPage() {
                   width: "50px", 
                   height: "50px", 
                   borderRadius: "14px", 
-                  background: selectedCategory === cat.id ? "var(--primary)" : "var(--light-blue)", 
+                  background: selectedCategory === cat.id ? "var(--primary)" : "var(--light-orange)", 
                   color: selectedCategory === cat.id ? "white" : "var(--primary)",
                   display: "flex", 
                   alignItems: "center", 
@@ -218,7 +218,7 @@ export default function ServicesPage() {
                 <div>
                   <div style={{ 
                     display: "inline-block", 
-                    background: "var(--light-blue)", 
+                    background: "var(--light-orange)", 
                     color: "var(--primary)", 
                     padding: "4px 12px", 
                     borderRadius: "50px", 
@@ -325,7 +325,7 @@ export default function ServicesPage() {
 
       {/* ── Consultation CTA ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        background: "var(--dark-navy)", 
         color: "white", 
         padding: "90px 0", 
         textAlign: "center" 

@@ -196,7 +196,7 @@ export default function GoogleReviews({ isDark = false }) {
                         {rev.status && (
                           <span
                             style={{
-                              background: "#1060D0",
+                              background: "#EA580C",
                               color: "#FFFFFF",
                               fontSize: "0.68rem",
                               fontWeight: "700",
@@ -290,13 +290,13 @@ export default function GoogleReviews({ isDark = false }) {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: "5px",
-                    color: isDark ? "#FFFFFF" : "#1060D0",
+                    color: isDark ? "#FFFFFF" : "#EA580C",
                     fontSize: "0.8rem",
                     fontWeight: "600",
                     textDecoration: "none",
                   }}
                 >
-                  View on Google <ExternalLink size={12} style={{ color: "#1060D0" }} />
+                  View on Google <ExternalLink size={12} style={{ color: "#EA580C" }} />
                 </a>
               </div>
             </div>

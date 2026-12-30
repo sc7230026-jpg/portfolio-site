@@ -114,17 +114,17 @@ export default async function ServiceDetailPage({ params }) {
 
       {/* ── Hero Section ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "135px 0 75px", 
         position: "relative" 
       }}>
         <div className="container" style={{ maxWidth: "1000px" }}>
           {/* Breadcrumb */}
-          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "rgba(255,255,255,0.7)" }}>
-            <Link href="/" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Home</Link>
+          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "#52677D" }}>
+            <Link href="/" style={{ color: "#52677D", textDecoration: "none" }}>Home</Link>
             {" / "}
-            <Link href="/services" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Services</Link>
+            <Link href="/services" style={{ color: "#52677D", textDecoration: "none" }}>Services</Link>
             {" / "}
             <span style={{ color: "var(--primary)", fontWeight: "600" }}>{service.title}</span>
           </nav>
@@ -133,23 +133,23 @@ export default async function ServiceDetailPage({ params }) {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
             fontWeight: "600",
             marginBottom: "20px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <Award size={16} /> {service.heroBadge}
           </div>
 
-          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "white", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
+          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
             {service.headline}
           </h1>
 
-          <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "rgba(255,255,255,0.85)", marginBottom: "35px", maxWidth: "880px" }}>
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "var(--text-muted)", marginBottom: "35px", maxWidth: "880px" }}>
             {service.subheadline}
           </p>
 
@@ -161,7 +161,7 @@ export default async function ServiceDetailPage({ params }) {
               href="tel:+923196902479" 
               className="btn btn-call-nav" 
               style={{ padding: "16px 28px" }}
-              aria-label="Call Now: 03196902479"
+              aria-label="Call Now: +92 319 6902479"
             >
               <Phone size={18} /> +92 319 6902479
             </a>
@@ -170,7 +170,7 @@ export default async function ServiceDetailPage({ params }) {
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn btn-outline" 
-              style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)", padding: "16px 28px" }}
+              style={{ background: "transparent", color: "var(--dark-navy)", borderColor: "rgba(0,48,96,0.35)", padding: "16px 28px" }}
             >
               WhatsApp Us
             </a>
@@ -263,7 +263,7 @@ export default async function ServiceDetailPage({ params }) {
                   width: "42px", 
                   height: "42px", 
                   borderRadius: "12px", 
-                  background: "var(--light-blue)", 
+                  background: "var(--light-orange)", 
                   display: "flex", 
                   alignItems: "center", 
                   justifyContent: "center", 
@@ -418,7 +418,7 @@ export default async function ServiceDetailPage({ params }) {
 
       {/* ── Consultation & Audit CTA ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        background: "var(--dark-navy)", 
         color: "white", 
         padding: "90px 0", 
         textAlign: "center" 

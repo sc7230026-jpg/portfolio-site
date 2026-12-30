@@ -56,17 +56,17 @@ export default async function RegionalLocationPage({ params }) {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 80px", 
         position: "relative" 
       }}>
         <div className="container" style={{ maxWidth: "950px" }}>
           {/* Breadcrumb */}
-          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "rgba(255,255,255,0.7)" }}>
-            <Link href="/" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Home</Link>
+          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "#52677D" }}>
+            <Link href="/" style={{ color: "#52677D", textDecoration: "none" }}>Home</Link>
             {" / "}
-            <Link href="/services" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Locations</Link>
+            <Link href="/services" style={{ color: "#52677D", textDecoration: "none" }}>Locations</Link>
             {" / "}
             <span style={{ color: "var(--primary)", fontWeight: "600" }}>{location.country}</span>
           </nav>
@@ -75,23 +75,23 @@ export default async function RegionalLocationPage({ params }) {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.95rem",
             fontWeight: "600",
             marginBottom: "20px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <span>{location.flag}</span> International Remote Delivery Model
           </div>
 
-          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "white", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
+          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
             {location.headline}
           </h1>
 
-          <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "rgba(255,255,255,0.85)", marginBottom: "35px" }}>
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "var(--text-muted)", marginBottom: "35px" }}>
             {location.subheadline}
           </p>
 
@@ -102,7 +102,7 @@ export default async function RegionalLocationPage({ params }) {
             <a 
               href="tel:+923196902479" 
               className="btn btn-call-nav"
-              aria-label="Call Now: 03196902479"
+              aria-label="Call Now: +92 319 6902479"
             >
               <Phone size={18} /> +92 319 6902479
             </a>
@@ -111,7 +111,7 @@ export default async function RegionalLocationPage({ params }) {
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn btn-outline" 
-              style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}
+              
             >
               WhatsApp Direct
             </a>
@@ -259,7 +259,7 @@ export default async function RegionalLocationPage({ params }) {
 
       {/* ── CTA ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        background: "var(--dark-navy)", 
         color: "white", 
         padding: "90px 0", 
         textAlign: "center" 

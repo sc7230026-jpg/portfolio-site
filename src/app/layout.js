@@ -9,6 +9,7 @@ export const metadata = {
   title: "Ahmad Local SEO Expert | Premium SEO Agency",
   description: "Ahmad Local SEO Expert - Premium SEO services to help your business dominate local search results and drive more leads.",
   icons: { icon: "/logo-icon.svg" },
+  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/" },
   openGraph: {
     title: "Ahmad Local SEO Expert | Premium SEO Agency",
     description: "Ahmad Local SEO Expert - Premium SEO services to help your business dominate local search results and drive more leads.",

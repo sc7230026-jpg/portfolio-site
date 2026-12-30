@@ -208,7 +208,7 @@ export default function Tools() {
                   color: "white",
                   padding: "15px 25px",
                   borderRadius: "15px",
-                  boxShadow: "0 10px 20px rgba(16, 96, 208, 0.2)",
+                  boxShadow: "0 10px 20px rgba(234, 88, 12, 0.2)",
                   zIndex: 3,
                 }}
               >

@@ -13,9 +13,9 @@ export default function Logo({ variant = "header", onClick }) {
         style={{
           display: "inline-flex",
           background: "#FFFFFF",
-          borderRadius: isFooter ? "16px" : "12px",
-          padding: isFooter ? "14px 18px" : "5px 10px",
-          boxShadow: "0 4px 18px rgba(0,0,0,0.25)",
+          borderRadius: isFooter ? "16px" : "0",
+          padding: isFooter ? "14px 18px" : "0",
+          boxShadow: isFooter ? "0 4px 18px rgba(0,0,0,0.25)" : "none",
           lineHeight: 0,
         }}
       >

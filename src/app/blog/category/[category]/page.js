@@ -47,17 +47,17 @@ export default async function BlogCategoryPage({ params }) {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 80px", 
         position: "relative" 
       }}>
         <div className="container" style={{ maxWidth: "900px", textAlign: "center" }}>
           {/* Breadcrumb */}
-          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "rgba(255,255,255,0.7)" }}>
-            <Link href="/" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Home</Link>
+          <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "#52677D" }}>
+            <Link href="/" style={{ color: "#52677D", textDecoration: "none" }}>Home</Link>
             {" / "}
-            <Link href="/blog" style={{ color: "rgba(255,255,255,0.8)", textDecoration: "none" }}>Blog</Link>
+            <Link href="/blog" style={{ color: "#52677D", textDecoration: "none" }}>Blog</Link>
             {" / "}
             <span style={{ color: "var(--primary)", fontWeight: "600" }}>{originalCat}</span>
           </nav>
@@ -66,23 +66,23 @@ export default async function BlogCategoryPage({ params }) {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
             fontWeight: "600",
             marginBottom: "20px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <Tag size={16} /> Category Archive
           </div>
 
-          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.4rem)", color: "white", marginBottom: "15px", fontWeight: "800" }}>
+          <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.4rem)", color: "var(--dark-navy)", marginBottom: "15px", fontWeight: "800" }}>
             {originalCat} <span style={{ color: "var(--primary)" }}>Articles & Guides</span>
           </h1>
 
-          <p style={{ fontSize: "1.15rem", lineHeight: "1.7", color: "rgba(255,255,255,0.85)", maxWidth: "750px", margin: "0 auto" }}>
+          <p style={{ fontSize: "1.15rem", lineHeight: "1.7", color: "var(--text-muted)", maxWidth: "750px", margin: "0 auto" }}>
             In-depth guides, ranking strategies, and industry best practices focused on {originalCat}.
           </p>
         </div>
@@ -116,7 +116,7 @@ export default async function BlogCategoryPage({ params }) {
                       style={{ width: "100%", height: "auto", aspectRatio: "1200 / 630", objectFit: "contain", background: "white", borderRadius: "14px", display: "block", marginBottom: "20px" }}
                     />
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "15px", fontSize: "0.85rem", color: "var(--text-muted)" }}>
-                      <span style={{ background: "var(--light-blue)", color: "var(--primary)", padding: "4px 10px", borderRadius: "50px", fontWeight: "600" }}>
+                      <span style={{ background: "var(--light-orange)", color: "var(--primary)", padding: "4px 10px", borderRadius: "50px", fontWeight: "600" }}>
                         {post.category}
                       </span>
                       <span style={{ display: "flex", alignItems: "center", gap: "6px" }}>

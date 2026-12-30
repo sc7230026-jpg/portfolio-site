@@ -17,8 +17,8 @@ export default function CaseStudiesPage() {
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* ── Hero ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
-        color: "white", 
+        background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
+        color: "var(--dark-navy)", 
         padding: "140px 0 80px", 
         position: "relative" 
       }}>
@@ -27,28 +27,28 @@ export default function CaseStudiesPage() {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            background: "rgba(16, 96, 208, 0.25)",
-            border: "1px solid rgba(16, 96, 208, 0.45)",
+            background: "#FFF4E8",
+            border: "1px solid rgba(234, 88, 12, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
             fontWeight: "600",
             marginBottom: "24px",
-            color: "#60a5fa"
+            color: "#EA580C"
           }}>
             <Award size={16} /> Documented Growth & Measurable ROI
           </div>
-          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "white", marginBottom: "20px", fontWeight: "800" }}>
+          <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
             Client Success Stories & <span style={{ color: "var(--primary)" }}>SEO Case Studies</span>
           </h1>
-          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "rgba(255,255,255,0.85)", marginBottom: "35px" }}>
+          <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
             Discover how we engineer high-converting digital strategies that take businesses from obscurity to the top of Google search results and Google Maps 3-Pack.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary">
               Get Your Free Audit <ArrowRight size={18} />
             </Link>
-            <Link href="/contact" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
+            <Link href="/contact" className="btn btn-outline" >
               Discuss Your Project
             </Link>
           </div>
@@ -72,7 +72,7 @@ export default function CaseStudiesPage() {
               >
                 {/* Header Bar */}
                 <div style={{ 
-                  background: "linear-gradient(135deg, rgba(0, 48, 96, 0.04) 0%, rgba(16, 96, 208, 0.08) 100%)", 
+                  background: "linear-gradient(135deg, rgba(0, 48, 96, 0.04) 0%, rgba(234, 88, 12, 0.08) 100%)", 
                   padding: "30px 40px", 
                   borderBottom: "1px solid var(--border)",
                   display: "flex",
@@ -117,7 +117,7 @@ export default function CaseStudiesPage() {
                   <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "25px" }}>
                     <span style={{ fontSize: "0.8rem", fontWeight: "800", letterSpacing: "1px", textTransform: "uppercase", color: "var(--text-muted)", alignSelf: "center" }}>Services:</span>
                     {study.servicesProvided.map((service, sIdx) => (
-                      <span key={sIdx} style={{ background: "rgba(16, 96, 208, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
+                      <span key={sIdx} style={{ background: "rgba(234, 88, 12, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
                     ))}
                   </div>
 
@@ -166,7 +166,7 @@ export default function CaseStudiesPage() {
 
                   {/* Client Testimonial */}
                   <div style={{ 
-                    background: "rgba(16, 96, 208, 0.04)", 
+                    background: "rgba(234, 88, 12, 0.04)", 
                     padding: "25px 30px", 
                     borderRadius: "16px", 
                     borderLeft: "4px solid var(--primary)",
@@ -200,7 +200,7 @@ export default function CaseStudiesPage() {
 
       {/* ── CTA ── */}
       <section style={{ 
-        background: "linear-gradient(135deg, var(--dark-navy) 0%, #001f40 100%)", 
+        background: "var(--dark-navy)", 
         color: "white", 
         padding: "90px 0", 
         textAlign: "center" 
