@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://ahmad-local-seo-expert.vercel.app/sitemap.xml
