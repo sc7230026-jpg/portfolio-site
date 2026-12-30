@@ -1,29 +1,29 @@
 // Lead delivery for the contact, free-audit and homepage forms.
 //
-// Route chosen: FormSubmit AJAX (https://formsubmit.co/ajax/<email>).
-// It is free, needs no account/API key, and works from a static/Vercel
-// Next.js page because the browser posts JSON cross-origin and the lead
-// arrives in the owner's inbox. A mailto: form was rejected as the main
-// route: it only opens the visitor's mail app and the lead is lost unless
-// the visitor presses send there too. mailto is kept as the error-state
-// fallback (see mailtoFallback below).
+// Route: Web3Forms (https://api.web3forms.com/submit), free plan
+// (250 submissions/month, no card). FormSubmit was tried first on
+// 30 Dec 2026: the live AJAX test returned an error and no activation
+// email arrived; FormSubmit's domain was reported offline that day, so
+// it is not a reliable route.
 //
-// One-time activation: the first real submission makes FormSubmit email
-// OWNER_EMAIL an activation link. Until the owner clicks it, FormSubmit
-// holds submissions (its docs say it retains them for 30 days) and sends
-// another activation email per submission. After activation FormSubmit
-// also sends a random-string alias that can replace the email in
-// LEAD_ENDPOINT if the address ever needs hiding from page source; the
-// address is already shown publicly across this site, so it is not hidden
-// here.
+// Web3Forms needs a free access key tied to the owner's inbox:
+// owner goes to web3forms.com, chooses "Create Access Key", enters
+// musk01615@gmail.com, and Web3Forms emails the key. The key is public
+// by design (an alias for the inbox; it can only send submissions to
+// the owner, never read them), so it is safe in client code. Paste it
+// into WEB3FORMS_ACCESS_KEY below (or set NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
+// in Vercel) and redeploy. Until a key is set, submitLead throws and the
+// forms show their honest error state with mailto/WhatsApp fallback —
+// no fake success.
 //
-// _captcha is "false" because an AJAX form cannot present FormSubmit's
-// reCAPTCHA challenge; spam defence here is the _honey honeypot plus the
-// validation below. Trade-off: more bot spam may reach the inbox than
-// with reCAPTCHA on a classic (non-AJAX) form post.
+// Spam defence: honeypot (botcheck) plus validation below. hCaptcha can
+// be switched on later in the Web3Forms dashboard if spam appears.
 
 export const OWNER_EMAIL = "musk01615@gmail.com";
-export const LEAD_ENDPOINT = `https://formsubmit.co/ajax/${OWNER_EMAIL}`;
+export const WEB3FORMS_ACCESS_KEY =
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ||
+  "19bb499c-9592-4f42-9738-071d9ea3ad6d";
+export const LEAD_ENDPOINT = "https://api.web3forms.com/submit";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const PHONE_RE = /^[+()\-.\s\d]{7,25}$/;
@@ -106,23 +106,26 @@ export function validateAuditForm(input = {}) {
   return { errors, values, isValid: Object.keys(errors).length === 0 };
 }
 
-// Posts one lead to FormSubmit. A filled honeypot means a bot: report
-// success to the caller but send nothing (FormSubmit would silently
-// ignore it anyway). Throws on network failure, timeout or a non-success
-// response so the form can show its error state with the mailto fallback.
+// Posts one lead to Web3Forms. A filled honeypot means a bot: report
+// success to the caller but send nothing. Throws when no access key is
+// configured, on network failure, timeout or a non-success response so
+// the form can show its error state with the mailto fallback.
 export async function submitLead({ subject, fields, honeypot = "", fetchImpl, timeoutMs = 15000 }) {
   if (clean(honeypot)) {
     return { ok: true, spam: true };
   }
+  if (!WEB3FORMS_ACCESS_KEY) {
+    throw new Error("Lead form access key is not configured yet.");
+  }
   const payload = {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject,
+    from_name: "Ahmad Local SEO Expert website",
+    botcheck: "",
     ...fields,
-    _subject: subject,
-    _template: "table",
-    _captcha: "false",
-    _honey: "",
   };
   if (fields && fields.Email) {
-    payload._replyto = fields.Email;
+    payload.replyto = fields.Email;
   }
   const doFetch = fetchImpl || globalThis.fetch;
   const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
@@ -140,9 +143,9 @@ export async function submitLead({ subject, fields, honeypot = "", fetchImpl, ti
     } catch {
       data = null;
     }
-    const succeeded = response.ok && data && (data.success === true || data.success === "true");
+    const succeeded = response.ok && data && data.success === true;
     if (!succeeded) {
-      throw new Error(`FormSubmit rejected the submission (HTTP ${response.status}).`);
+      throw new Error(`Web3Forms rejected the submission (HTTP ${response.status}).`);
     }
     return { ok: true, spam: false };
   } finally {
