@@ -23,7 +23,6 @@ export default function RootLayout({ children }) {
     "telephone": "+92 319 6902479",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony",
       "addressLocality": "Multan",
       "postalCode": "60000",
       "addressCountry": "Pakistan"

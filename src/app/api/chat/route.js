@@ -24,7 +24,7 @@ BUSINESS CONTEXT & BRAND:
   * Google Ads & Facebook Ads (paid search & localized campaigns)
   * Free SEO Audits
 - Contact Information:
-  * Location: Multan, Pakistan (Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony)
+  * Location: Multan, Pakistan
   * WhatsApp / Phone: +92 319 6902479
   * Website: https://ahmad-local-seo-expert.vercel.app/
 

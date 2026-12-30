@@ -95,7 +95,6 @@ export default function PrivacyPolicyPage() {
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.95rem" }}>
                 <div><strong>Business:</strong> Ahmad Local SEO Expert</div>
-                <div><strong>Address:</strong> Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony, Multan, 60000, Pakistan</div>
                 <div><strong>Phone / WhatsApp:</strong> +92 319 6902479</div>
                 <div><strong>Email:</strong> musk01615@gmail.com</div>
               </div>

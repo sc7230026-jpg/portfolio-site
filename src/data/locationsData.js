@@ -144,7 +144,7 @@ export const targetLocations = [
       { slug: "lead-generation", title: "WhatsApp & Call Lead Generation for Pakistani Businesses" }
     ],
     faqs: [
-      { q: "Can I visit your office in Multan?", a: "Yes! Our office is located at Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony, Multan, Pakistan. You can schedule an in-person meeting or call us directly at +92 319 6902479." }
+      { q: "Can I visit your office in Multan?", a: "Yes! We are based in Multan, Pakistan. You can schedule an in-person meeting or call us directly at +92 319 6902479." }
     ]
   }
 ];

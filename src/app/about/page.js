@@ -116,15 +116,6 @@ export default function AboutPage() {
                 We believe in 100% honesty about who we are and where we operate. We never use fake overseas addresses or pretend to have storefronts we do not own.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "16px", background: "white", padding: "24px", borderRadius: "16px", border: "1px solid var(--border)", marginBottom: "20px" }}>
-                <div style={{ display: "flex", gap: "12px", alignItems: "flex-start" }}>
-                  <MapPin size={20} className="text-primary" style={{ flexShrink: 0, marginTop: "2px" }} />
-                  <div>
-                    <div style={{ fontWeight: "700", fontSize: "0.9rem" }}>Office Address:</div>
-                    <div style={{ color: "var(--text-muted)", fontSize: "0.85rem" }}>
-                      Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony, Multan, 60000, Pakistan
-                    </div>
-                  </div>
-                </div>
                 <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
                   <Phone size={20} className="text-primary" style={{ flexShrink: 0 }} />
                   <div>

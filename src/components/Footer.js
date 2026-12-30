@@ -142,10 +142,6 @@ export default function Footer() {
                 <Mail size={16} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
                 <span>musk01615@gmail.com</span>
               </li>
-              <li style={{ marginBottom: "12px", color: "rgba(255,255,255,0.7)", display: "flex", gap: "10px", alignItems: "flex-start", lineHeight: "1.5", fontSize: "0.88rem" }}>
-                <MapPin size={16} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
-                <span>Shop #8, Pracha Street, Chowk B.C.G., Gulzaib Colony, Multan, 60000, Pakistan</span>
-              </li>
             </ul>
           </div>
         </div>
