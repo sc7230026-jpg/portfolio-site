@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Search, ArrowRight, CheckCircle, Shield, Zap, Globe, Phone, MessageSquare } from "lucide-react";
+import StructureTail from "@/components/StructureSections";
 
 export default function SeoAudit() {
   const [step, setStep] = useState(1);
@@ -126,6 +127,8 @@ export default function SeoAudit() {
           </div>
         </div>
       </section>
+
+      <StructureTail skip={["contact"]} />
 
       {/* CTA */}
       <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>

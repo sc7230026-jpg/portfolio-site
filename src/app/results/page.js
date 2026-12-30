@@ -1,5 +1,6 @@
 import { Award, ShieldAlert, BarChart3, Globe, ThumbsUp } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail from "@/components/StructureSections";
 
 export const metadata = {
   title: "SEO Results & Case Studies | Ahmad Local SEO Expert",
@@ -82,6 +83,8 @@ export default function Results() {
 
       {/* Verified Client Reviews */}
       <GoogleReviews isDark={true} />
+      <StructureTail skip={["portfolio"]} />
+
     </main>
   );
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MapPin, Check, ArrowRight, TrendingUp, Search, Globe, Star, Phone, MessageSquare } from "lucide-react";
+import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/StructureSections";
 
 export const metadata = {
   title: "Local SEO Expert in Multan | Rank #1 on Google Maps | Ahmad Local SEO Expert",
@@ -90,6 +91,32 @@ export default function LocalSeoMultan() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <section className="section-padding">
+        <div className="container">
+          <div className="text-center">
+            <h2 className="section-title">Frequently Asked Questions</h2>
+            <p className="section-subtitle">Common questions about Local SEO services in Multan.</p>
+          </div>
+          <div style={{ maxWidth: "750px", margin: "0 auto" }}>
+            {[
+              { q: "How long does Local SEO take to show results in Multan?", a: "Most businesses in Multan start seeing measurable improvements within 60–90 days. Competitive niches like real estate or medical may take 3–6 months for top 3 rankings." },
+              { q: "Do I need a physical office in Multan for Local SEO?", a: "Yes, Google requires a verified physical business address. Service-area businesses can also rank without displaying their address publicly." },
+              { q: "How much does Local SEO cost in Multan?", a: "Our Local SEO packages start from PKR 25,000/month. The exact pricing depends on competition, number of keywords, and the scope of optimization needed." },
+              { q: "Will I rank on Google Maps in Multan?", a: "Yes! Google Maps ranking is a core focus of our Local SEO strategy. We optimize your Google Business Profile, build local citations, and generate reviews to help you rank in the Local 3-Pack." },
+            ].map((faq, i) => (
+              <div key={i} style={{ background: "white", padding: "30px", borderRadius: "16px", border: "1px solid rgba(0, 48, 96, 0.12)", marginBottom: "15px" }}>
+                <h3 style={{ fontSize: "1.1rem", marginBottom: "10px", color: "var(--dark)" }}>{faq.q}</h3>
+                <p style={{ color: "var(--text-muted)", lineHeight: "1.7", fontSize: "0.95rem", margin: 0 }}>{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ValuesSection />
+      <NumbersSection />
+
       {/* Process Section */}
       <section className="section-padding" style={{ background: "var(--light)" }}>
         <div className="container">
@@ -113,28 +140,7 @@ export default function LocalSeoMultan() {
         </div>
       </section>
 
-      {/* FAQ Section */}
-      <section className="section-padding">
-        <div className="container">
-          <div className="text-center">
-            <h2 className="section-title">Frequently Asked Questions</h2>
-            <p className="section-subtitle">Common questions about Local SEO services in Multan.</p>
-          </div>
-          <div style={{ maxWidth: "750px", margin: "0 auto" }}>
-            {[
-              { q: "How long does Local SEO take to show results in Multan?", a: "Most businesses in Multan start seeing measurable improvements within 60–90 days. Competitive niches like real estate or medical may take 3–6 months for top 3 rankings." },
-              { q: "Do I need a physical office in Multan for Local SEO?", a: "Yes, Google requires a verified physical business address. Service-area businesses can also rank without displaying their address publicly." },
-              { q: "How much does Local SEO cost in Multan?", a: "Our Local SEO packages start from PKR 25,000/month. The exact pricing depends on competition, number of keywords, and the scope of optimization needed." },
-              { q: "Will I rank on Google Maps in Multan?", a: "Yes! Google Maps ranking is a core focus of our Local SEO strategy. We optimize your Google Business Profile, build local citations, and generate reviews to help you rank in the Local 3-Pack." },
-            ].map((faq, i) => (
-              <div key={i} style={{ background: "white", padding: "30px", borderRadius: "16px", border: "1px solid rgba(0, 48, 96, 0.12)", marginBottom: "15px" }}>
-                <h3 style={{ fontSize: "1.1rem", marginBottom: "10px", color: "var(--dark)" }}>{faq.q}</h3>
-                <p style={{ color: "var(--text-muted)", lineHeight: "1.7", fontSize: "0.95rem", margin: 0 }}>{faq.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PortfolioSection />
 
       {/* CTA */}
       <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>

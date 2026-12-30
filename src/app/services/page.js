@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { allServices, serviceCategories } from "@/data/servicesData";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail from "@/components/StructureSections";
 
 export default function ServicesPage() {
   const [selectedCategory, setSelectedCategory] = useState("all");
@@ -315,6 +316,8 @@ export default function ServicesPage() {
       </section>
 
       {/* ── Client Reviews ── */}
+      <StructureTail skip={["contact"]} />
+
       <GoogleReviews />
 
       {/* ── Consultation CTA ── */}

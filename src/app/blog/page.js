@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { BookOpen, ArrowRight, Clock, Calendar, User, Search, Phone, MessageSquare } from "lucide-react";
 import { blogPosts, blogCategories, getFeaturedPost } from "@/data/blogData";
+import StructureTail from "@/components/StructureSections";
 
 export default function BlogPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -289,6 +290,8 @@ export default function BlogPage() {
           </div>
         </div>
       </section>
+
+      <StructureTail skip={["contact"]} />
 
       {/* High-Converting CTA Banner */}
       <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>

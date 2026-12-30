@@ -14,6 +14,7 @@ import {
   Award
 } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail from "@/components/StructureSections";
 
 export async function generateStaticParams() {
   return targetLocations.map((loc) => ({
@@ -221,6 +222,8 @@ export default async function RegionalLocationPage({ params }) {
       </section>
 
       {/* ── Client Reviews ── */}
+      <StructureTail skip={["contact"]} />
+
       <GoogleReviews />
 
       {/* ── FAQs ── */}

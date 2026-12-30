@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ShieldCheck, Mail, Phone, MapPin } from "lucide-react";
+import StructureTail, { ContactCtaSection } from "@/components/StructureSections";
 
 export const metadata = {
   title: "Privacy Policy | Ahmad Local SEO Expert",
@@ -102,6 +103,8 @@ export default function PrivacyPolicyPage() {
           </div>
         </div>
       </section>
+      <ContactCtaSection />
+
     </main>
   );
 }

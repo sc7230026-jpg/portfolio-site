@@ -2,6 +2,7 @@ import Link from "next/link";
 import { caseStudies } from "@/data/caseStudiesData";
 import { TrendingUp, ArrowRight, CheckCircle, Award, Star } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail from "@/components/StructureSections";
 
 export const metadata = {
   title: "Case Studies & Measurable SEO Results | Ahmad Local SEO Expert",
@@ -184,6 +185,8 @@ export default function CaseStudiesPage() {
       </section>
 
       {/* ── Client Reviews ── */}
+      <StructureTail skip={["portfolio", "contact"]} />
+
       <GoogleReviews />
 
       {/* ── CTA ── */}

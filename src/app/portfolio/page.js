@@ -2,6 +2,7 @@ import Link from "next/link";
 import { portfolioProjects } from "@/data/portfolioData";
 import { ArrowRight, Layers, CheckCircle } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail from "@/components/StructureSections";
 
 export const metadata = {
   title: "Portfolio & Recent Work | Ahmad Local SEO Expert",
@@ -144,6 +145,8 @@ export default function PortfolioPage() {
       </section>
 
       {/* ── Client Reviews ── */}
+      <StructureTail skip={["portfolio", "contact"]} />
+
       <GoogleReviews />
 
       {/* ── CTA ── */}

@@ -20,6 +20,7 @@ import {
 import { useInView } from "@/hooks/useInView";
 import CountUp from "@/components/CountUp";
 import GoogleReviews from "@/components/GoogleReviews";
+import { JourneySection, FounderSection, ValuesSection, ProcessSection } from "@/components/StructureSections";
 
 /* ─── Small helper: applies anim-fade-up + visible class + stagger delay ─── */
 function FadeUp({ children, delay = 0, className = "", style = {}, tag: Tag = "div" }) {
@@ -285,21 +286,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Stats Section ────────────────────────────────────────── */}
-      <section className="stats" style={{ padding: "80px 0", background: "var(--light)" }}>
-        <div className="container">
-          <div className="stats-grid">
-            {stats.map((stat, idx) => (
-              <FadeUp key={idx} delay={idx * 0.1} className="stat-item">
-                <span className="stat-number">
-                  <CountUp value={stat.value} duration={1800} />
-                </span>
-                <span className="stat-label">{stat.label}</span>
-              </FadeUp>
-            ))}
-          </div>
-        </div>
-      </section>
+
+      <JourneySection />
+      <FounderSection />
 
       {/* ── Services Section ─────────────────────────────────────── */}
       <section className="section-padding" id="services">
@@ -344,6 +333,27 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <ValuesSection />
+
+      {/* ── Stats Section ────────────────────────────────────────── */}
+      <section className="stats" style={{ padding: "80px 0", background: "var(--light)" }}>
+        <div className="container">
+          <div className="text-center"><div className="badge">By The Numbers</div><h2 className="section-title">Our Achievements in Numbers</h2></div>
+          <div className="stats-grid">
+            {stats.map((stat, idx) => (
+              <FadeUp key={idx} delay={idx * 0.1} className="stat-item">
+                <span className="stat-number">
+                  <CountUp value={stat.value} duration={1800} />
+                </span>
+                <span className="stat-label">{stat.label}</span>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ProcessSection />
 
       {/* ── Case Studies / Results Section ──────────────────────── */}
       <section className="section-padding" style={{ background: "var(--light)" }}>

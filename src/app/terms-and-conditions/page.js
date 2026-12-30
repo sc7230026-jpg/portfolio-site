@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ShieldCheck, Mail, Phone, MapPin } from "lucide-react";
+import StructureTail, { ContactCtaSection } from "@/components/StructureSections";
 
 export const metadata = {
   title: "Terms and Conditions | Ahmad Local SEO Expert",
@@ -89,6 +90,8 @@ export default function TermsAndConditionsPage() {
           </div>
         </div>
       </section>
+      <ContactCtaSection />
+
     </main>
   );
 }

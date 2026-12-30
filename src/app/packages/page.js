@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import Link from "next/link";
+import StructureTail from "@/components/StructureSections";
 
 export const metadata = {
   title: "SEO Packages & Pricing | Ahmad Local SEO Expert",
@@ -156,6 +157,8 @@ export default function Packages() {
           </div>
         </div>
       </section>
+      <StructureTail />
+
     </main>
   );
 }

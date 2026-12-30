@@ -15,6 +15,7 @@ import {
   ArrowRight
 } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import StructureTail, { JourneySection, FounderSection } from "@/components/StructureSections";
 
 export const metadata = {
   title: "About Ahmad Local SEO Expert | Global Remote SEO & Digital Marketing",
@@ -96,56 +97,12 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── Stats Strip ── */}
-      <section style={{ background: "var(--white)", borderBottom: "1px solid var(--border)", padding: "40px 0" }}>
-        <div className="container">
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "30px", textAlign: "center" }}>
-            {milestones.map((m, idx) => (
-              <div key={idx} style={{ padding: "15px" }}>
-                <div style={{ fontSize: "2.8rem", fontWeight: "800", color: "var(--primary)", fontFamily: "Outfit, sans-serif" }}>
-                  {m.number}
-                </div>
-                <div style={{ color: "var(--text-muted)", fontSize: "0.95rem", fontWeight: "600", marginTop: "5px" }}>
-                  {m.label}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* ── Story & Positioning ── */}
-      <section className="section-padding">
-        <div className="container">
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "60px", alignItems: "center" }}>
-            <div>
-              <div style={{ display: "inline-block", color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
-                Our Story & Philosophy
-              </div>
-              <h2 style={{ fontSize: "2.4rem", marginBottom: "20px" }}>
-                Built on Real Rankings, Measurable ROI, and Radical Transparency
-              </h2>
-              <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginBottom: "20px" }}>
-                Founded by Rana Ahmad, Ahmad Local SEO Expert was created with a straightforward mission: eliminate the empty promises, vanity metrics, and bloated retainers that plague the digital marketing industry.
-              </p>
-              <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginBottom: "25px" }}>
-                Operating from our office in Multan, Pakistan, we combine international technical SEO standards with hyper-targeted localized optimization. Today, we manage search visibility, custom web development, and paid customer acquisition campaigns for clients across the United States, United Kingdom, Canada, Australia, and Pakistan.
-              </p>
-              <div style={{ display: "flex", flexDirection: "column", gap: "12px", marginBottom: "30px" }}>
-                {[
-                  "Headquartered in Multan, Pakistan with global delivery capabilities",
-                  "Over 51 integrated service specializations spanning SEO, Design, Development & Paid Ads",
-                  "Direct client communication via Zoom, WhatsApp, and transparent dashboard tracking",
-                  "Proven track record ranking #1 in high-density competitive metropolitan markets"
-                ].map((item, i) => (
-                  <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: "12px" }}>
-                    <CheckCircle size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
-                    <span style={{ fontSize: "0.95rem", fontWeight: "500" }}>{item}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
+      <JourneySection />
+      <FounderSection />
 
+      <section className="section-padding" style={{ paddingTop: 0 }}>
+        <div className="container" style={{ maxWidth: "760px" }}>
             <div style={{ 
               background: "linear-gradient(135deg, rgba(0, 48, 96, 0.03) 0%, rgba(16, 96, 208, 0.06) 100%)", 
               borderRadius: "24px", 
@@ -196,7 +153,6 @@ export default function AboutPage() {
                 Schedule a Consultation
               </Link>
             </div>
-          </div>
         </div>
       </section>
 
@@ -242,6 +198,27 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* ── Stats Strip ── */}
+      <section style={{ background: "var(--white)", borderBottom: "1px solid var(--border)", padding: "40px 0" }}>
+        <div className="container">
+          <div className="text-center"><div className="badge">By The Numbers</div><h2 className="section-title">Our Achievements in Numbers</h2></div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "30px", textAlign: "center" }}>
+            {milestones.map((m, idx) => (
+              <div key={idx} style={{ padding: "15px" }}>
+                <div style={{ fontSize: "2.8rem", fontWeight: "800", color: "var(--primary)", fontFamily: "Outfit, sans-serif" }}>
+                  {m.number}
+                </div>
+                <div style={{ color: "var(--text-muted)", fontSize: "0.95rem", fontWeight: "600", marginTop: "5px" }}>
+                  {m.label}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <StructureTail skip={["values", "numbers", "contact"]} />
 
       {/* ── Client Reviews ── */}
       <GoogleReviews />

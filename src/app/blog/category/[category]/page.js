@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { blogCategories, blogPosts } from "@/data/blogData";
 import { BookOpen, Calendar, Clock, ArrowRight, Layers, Tag } from "lucide-react";
+import StructureTail, { ContactCtaSection } from "@/components/StructureSections";
 
 function slugify(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
@@ -154,6 +155,8 @@ export default async function BlogCategoryPage({ params }) {
           )}
         </div>
       </section>
+      <ContactCtaSection />
+
     </main>
   );
 }

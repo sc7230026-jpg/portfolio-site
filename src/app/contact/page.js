@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Phone, Mail, MapPin, MessageSquare, Clock, CheckCircle } from "lucide-react";
+import StructureTail from "@/components/StructureSections";
 
 export default function Contact() {
   const [formState, setFormState] = useState({ name: "", email: "", phone: "", message: "" });
@@ -33,6 +34,8 @@ export default function Contact() {
           </p>
         </div>
       </section>
+
+      <StructureTail skip={["contact"]} />
 
       {/* Contact Grid */}
       <section className="section-padding" style={{ paddingTop: "60px" }}>

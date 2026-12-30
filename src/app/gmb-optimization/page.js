@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MapPin, Check, ArrowRight, Star, Phone, MessageSquare, TrendingUp, Search, Shield } from "lucide-react";
+import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/StructureSections";
 
 export const metadata = {
   title: "Google My Business (GMB) Optimization | Rank in Google Maps | Ahmad Local SEO Expert",
@@ -79,6 +80,9 @@ export default function GmbOptimization() {
         </div>
       </section>
 
+      <ValuesSection />
+      <NumbersSection />
+
       {/* How It Works */}
       <section className="section-padding" style={{ background: "var(--light)" }}>
         <div className="container">
@@ -106,6 +110,8 @@ export default function GmbOptimization() {
           </div>
         </div>
       </section>
+
+      <PortfolioSection />
 
       {/* CTA */}
       <section style={{ background: "linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%)", padding: "80px 0", color: "white", textAlign: "center" }}>

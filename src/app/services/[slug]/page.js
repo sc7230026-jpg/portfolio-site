@@ -19,6 +19,7 @@ import {
   Award 
 } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/StructureSections";
 
 // Generate static params for all 22 dedicated service pages
 export async function generateStaticParams() {
@@ -281,6 +282,48 @@ export default async function ServiceDetailPage({ params }) {
         </div>
       </section>
 
+      {/* ── Frequently Asked Questions ── */}
+      <section className="section-padding">
+        <div className="container" style={{ maxWidth: "900px" }}>
+          <div style={{ textAlign: "center", marginBottom: "45px" }}>
+            <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
+              Direct Answers
+            </div>
+            <h2 style={{ fontSize: "2.3rem", marginBottom: "15px" }}>Frequently Asked Questions</h2>
+            <p style={{ color: "var(--text-muted)" }}>
+              Clear, honest explanations regarding our {service.title}.
+            </p>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+            {service.faqs.map((faq, i) => (
+              <div 
+                key={i}
+                style={{ 
+                  background: "white", 
+                  borderRadius: "16px", 
+                  padding: "28px 30px", 
+                  border: "1px solid var(--border)",
+                  boxShadow: "var(--shadow)"
+                }}
+              >
+                <h3 style={{ fontSize: "1.15rem", marginBottom: "12px", display: "flex", alignItems: "flex-start", gap: "10px", color: "var(--dark-navy)" }}>
+                  <HelpCircle size={20} className="text-primary" style={{ flexShrink: 0, marginTop: "2px" }} />
+                  {faq.q}
+                </h3>
+                <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: "1.7", paddingLeft: "30px" }}>
+                  {faq.a}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Client Reviews ── */}
+      <ValuesSection />
+      <NumbersSection />
+
       {/* ── 4-Step Strategic Execution Process ── */}
       <section style={{ background: "rgba(0, 48, 96, 0.02)", padding: "90px 0", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
         <div className="container" style={{ maxWidth: "1100px" }}>
@@ -325,45 +368,8 @@ export default async function ServiceDetailPage({ params }) {
         </div>
       </section>
 
-      {/* ── Frequently Asked Questions ── */}
-      <section className="section-padding">
-        <div className="container" style={{ maxWidth: "900px" }}>
-          <div style={{ textAlign: "center", marginBottom: "45px" }}>
-            <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
-              Direct Answers
-            </div>
-            <h2 style={{ fontSize: "2.3rem", marginBottom: "15px" }}>Frequently Asked Questions</h2>
-            <p style={{ color: "var(--text-muted)" }}>
-              Clear, honest explanations regarding our {service.title}.
-            </p>
-          </div>
+      <PortfolioSection />
 
-          <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
-            {service.faqs.map((faq, i) => (
-              <div 
-                key={i}
-                style={{ 
-                  background: "white", 
-                  borderRadius: "16px", 
-                  padding: "28px 30px", 
-                  border: "1px solid var(--border)",
-                  boxShadow: "var(--shadow)"
-                }}
-              >
-                <h3 style={{ fontSize: "1.15rem", marginBottom: "12px", display: "flex", alignItems: "flex-start", gap: "10px", color: "var(--dark-navy)" }}>
-                  <HelpCircle size={20} className="text-primary" style={{ flexShrink: 0, marginTop: "2px" }} />
-                  {faq.q}
-                </h3>
-                <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: "1.7", paddingLeft: "30px" }}>
-                  {faq.a}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Client Reviews ── */}
       <GoogleReviews />
 
       {/* ── Related Services (Internal Linking) ── */}

@@ -21,6 +21,7 @@ import {
   Brain,
   CheckCircle,
 } from "lucide-react";
+import StructureTail from "@/components/StructureSections";
 
 export default function Tools() {
   const [activeTool, setActiveTool] = useState(null);
@@ -424,6 +425,8 @@ export default function Tools() {
           </div>
         </div>
       </section>
+      <StructureTail />
+
     </main>
   );
 }
