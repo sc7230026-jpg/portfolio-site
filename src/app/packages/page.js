@@ -91,7 +91,7 @@ export default function Packages() {
                   border: plan.highlight ? "3px solid var(--primary)" : "1px solid rgba(0, 48, 96, 0.12)",
                   position: "relative",
                   transform: plan.highlight ? "scale(1.03)" : "none",
-                  boxShadow: plan.highlight ? "0 20px 40px rgba(234, 88, 12, 0.15)" : "var(--shadow)",
+                  boxShadow: plan.highlight ? "0 20px 40px rgba(254, 120, 4, 0.15)" : "var(--shadow)",
                 }}
               >
                 {plan.highlight && (
@@ -102,9 +102,9 @@ export default function Packages() {
                       top: "-20px",
                       left: "50%",
                       transform: "translateX(-50%)",
-                      background: "var(--primary)",
+                      background: "var(--btn-orange)",
                       color: "white",
-                      boxShadow: "0 10px 20px rgba(234, 88, 12, 0.25)",
+                      boxShadow: "0 10px 20px rgba(254, 120, 4, 0.25)",
                     }}
                   >
                     Most Popular

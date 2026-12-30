@@ -47,7 +47,7 @@ export default function ServicesPage() {
             alignItems: "center",
             gap: "8px",
             background: "#FFF4E8",
-            border: "1px solid rgba(234, 88, 12, 0.25)",
+            border: "1px solid rgba(254, 120, 4, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
@@ -100,7 +100,7 @@ export default function ServicesPage() {
                   width: "50px", 
                   height: "50px", 
                   borderRadius: "14px", 
-                  background: selectedCategory === cat.id ? "var(--primary)" : "var(--light-orange)", 
+                  background: selectedCategory === cat.id ? "var(--btn-orange)" : "var(--light-orange)", 
                   color: selectedCategory === cat.id ? "white" : "var(--primary)",
                   display: "flex", 
                   alignItems: "center", 
@@ -144,7 +144,7 @@ export default function ServicesPage() {
                   padding: "10px 20px",
                   borderRadius: "50px",
                   border: selectedCategory === "all" ? "2px solid var(--primary)" : "1px solid var(--border)",
-                  background: selectedCategory === "all" ? "var(--primary)" : "white",
+                  background: selectedCategory === "all" ? "var(--btn-orange)" : "white",
                   color: selectedCategory === "all" ? "white" : "var(--text-main)",
                   fontWeight: "600",
                   cursor: "pointer",
@@ -162,9 +162,9 @@ export default function ServicesPage() {
                     padding: "10px 20px",
                     borderRadius: "50px",
                     border: selectedCategory === c.id ? "2px solid var(--primary)" : "1px solid var(--border)",
-                    background: selectedCategory === c.id ? "var(--primary)" : "white",
+                    background: selectedCategory === c.id ? "var(--btn-orange)" : "white",
                     color: selectedCategory === c.id ? "white" : "var(--text-main)",
-                    fontWeight: "600",
+                    fontWeight: "700",
                     cursor: "pointer",
                     fontSize: "0.9rem",
                     transition: "var(--transition)"
@@ -306,7 +306,7 @@ export default function ServicesPage() {
                           transition: "var(--transition)"
                         }}
                       >
-                        <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--primary)" }} />
+                        <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--btn-orange)" }} />
                         <span style={{ fontWeight: "500" }}>{s.title}</span>
                       </Link>
                     </li>

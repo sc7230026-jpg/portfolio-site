@@ -67,7 +67,7 @@ export default async function BlogCategoryPage({ params }) {
             alignItems: "center",
             gap: "8px",
             background: "#FFF4E8",
-            border: "1px solid rgba(234, 88, 12, 0.25)",
+            border: "1px solid rgba(254, 120, 4, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",

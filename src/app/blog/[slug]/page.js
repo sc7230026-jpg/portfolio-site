@@ -319,7 +319,7 @@ export default async function BlogPostPage({ params }) {
           {/* Author & Meta bar */}
           <div style={{ display: "flex", alignItems: "center", gap: "25px", paddingTop: "20px", borderTop: "1px solid rgba(0, 48, 96, 0.12)", color: "var(--text-muted)", fontSize: "0.9rem", flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <div style={{ width: "32px", height: "32px", borderRadius: "50%", background: "var(--primary)", color: "white", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "700", fontSize: "0.85rem" }}>
+              <div style={{ width: "32px", height: "32px", borderRadius: "50%", background: "var(--btn-orange)", color: "white", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "700", fontSize: "0.85rem" }}>
                 AL
               </div>
               <span style={{ fontWeight: "600", color: "var(--dark)" }}>{post.author}</span>

@@ -196,7 +196,7 @@ export default function GoogleReviews({ isDark = false }) {
                         {rev.status && (
                           <span
                             style={{
-                              background: "#EA580C",
+                              background: "var(--btn-orange)",
                               color: "#FFFFFF",
                               fontSize: "0.68rem",
                               fontWeight: "700",

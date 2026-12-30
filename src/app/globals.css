@@ -4,19 +4,23 @@
     Ahmad Local SEO Expert - Premium SEO Brand Color System
     1. White:         #FFFFFF (Main content backgrounds, cards, inputs, text on dark)
     2. Dark Navy:     #003060 (Header, footer, dark sections, headings, text)
-    3. Orange:        #EA580C (Primary CTA buttons, links, icons, highlights, active states)
+    3. Logo Orange:   #FE7804 (sampled from logo; CTA buttons, chips, underlines, icons)
+    4. Orange Text:   #EA580C (small orange text/links only, for readability on white)
 */
 
 :root {
     --color-navy: #003060;
-    --color-orange: #EA580C;
+    --color-orange: #FE7804;
+    --btn-orange: #FE7804;
+    --btn-orange-hover: #E06A04;
+    --orange-text: #EA580C;
     --color-white: #FFFFFF;
     --dark-navy: #003060;
     --navy: #003060;
     --primary: #EA580C;
-    --primary-bright: #EA580C;
-    --primary-glow: rgba(234, 88, 12, 0.10);
-    --primary-glow-subtle: rgba(234, 88, 12, 0.05);
+    --primary-bright: #FE7804;
+    --primary-glow: rgba(254, 120, 4, 0.10);
+    --primary-glow-subtle: rgba(254, 120, 4, 0.05);
     --dark: #003060;
     --dark-alt: #003060;
     --white: #FFFFFF;
@@ -24,7 +28,7 @@
     --text-muted: #52677D;
     --border: rgba(0, 48, 96, 0.12);
     --light: #FFFBF5;
-    --light-orange: rgba(234, 88, 12, 0.08);
+    --light-orange: rgba(254, 120, 4, 0.08);
     --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     --shadow: 0 10px 30px rgba(0, 48, 96, 0.06);
     --shadow-hover: 0 20px 40px rgba(0, 48, 96, 0.12);
@@ -77,7 +81,7 @@ section {
     gap: 10px;
     padding: 16px 32px;
     border-radius: 100px;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     transition: var(--transition);
     cursor: pointer;
@@ -97,11 +101,11 @@ section {
 }
 
 .btn-primary:hover {
-    background: var(--primary);
-    border-color: var(--primary);
+    background: var(--btn-orange);
+    border-color: var(--btn-orange);
     color: var(--white) !important;
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(234, 88, 12, 0.25);
+    box-shadow: 0 10px 25px rgba(254, 120, 4, 0.25);
 }
 
 .btn-primary:active {
@@ -115,11 +119,11 @@ section {
 }
 
 .btn-outline:hover {
-    background: var(--dark-navy) !important;
+    background: var(--btn-orange) !important;
     color: var(--white) !important;
-    border-color: var(--dark-navy);
+    border-color: var(--btn-orange);
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(234, 88, 12, 0.2);
+    box-shadow: 0 10px 25px rgba(254, 120, 4, 0.2);
 }
 
 .btn-outline:active {
@@ -152,11 +156,11 @@ section {
 }
 
 .btn-call-outline:hover {
-    background: var(--primary) !important;
+    background: var(--btn-orange) !important;
     color: var(--white) !important;
-    border-color: var(--primary);
+    border-color: var(--btn-orange);
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(234, 88, 12, 0.2);
+    box-shadow: 0 10px 25px rgba(254, 120, 4, 0.2);
 }
 
 .btn-call-outline:active {
@@ -188,11 +192,11 @@ section {
 }
 
 .btn-call-dark:hover {
-    background: var(--primary) !important;
+    background: var(--btn-orange) !important;
     color: var(--white) !important;
-    border-color: var(--primary);
+    border-color: var(--btn-orange);
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(234, 88, 12, 0.3);
+    box-shadow: 0 10px 25px rgba(254, 120, 4, 0.3);
 }
 
 .btn-call-dark:active {
@@ -372,11 +376,11 @@ section {
 }
 
 .social-profile-item:hover {
-    background: var(--primary);
+    background: var(--btn-orange);
     color: var(--white);
-    border-color: var(--primary);
+    border-color: var(--btn-orange);
     transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(234, 88, 12, 0.25);
+    box-shadow: 0 10px 20px rgba(254, 120, 4, 0.25);
 }
 
 /* Trusted By */
@@ -450,7 +454,7 @@ section {
 }
 
 .service-card:hover .service-icon {
-    background: var(--primary);
+    background: var(--btn-orange);
 }
 
 .service-icon svg {
@@ -594,7 +598,7 @@ section {
 
 .chart-bar {
     width: 40px;
-    background: linear-gradient(to top, var(--primary), var(--primary-bright));
+    background: linear-gradient(to top, var(--btn-orange-hover), var(--btn-orange));
     border-radius: 10px 10px 0 0;
     animation: barGrow 2s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
     transition: transform 0.3s ease, filter 0.3s ease;
@@ -709,7 +713,7 @@ section {
     position: absolute;
     top: -10px;
     right: -10px;
-    background: var(--primary);
+    background: var(--btn-orange);
     color: var(--white);
     width: 28px;
     height: 28px;
@@ -822,8 +826,8 @@ input:focus, textarea:focus {
 }
 
 .footer-social:hover {
-    background: var(--primary);
-    border-color: var(--primary);
+    background: var(--btn-orange);
+    border-color: var(--btn-orange);
     color: var(--white);
     transform: translateY(-2px);
 }
@@ -845,7 +849,7 @@ input:focus, textarea:focus {
     width: 28px;
     height: 3px;
     border-radius: 2px;
-    background: var(--primary);
+    background: var(--btn-orange);
 }
 
 .footer-links {
@@ -908,9 +912,9 @@ input:focus, textarea:focus {
 
 .footer-cta {
     display: inline-block;
-    background: var(--primary);
+    background: var(--btn-orange);
     color: var(--white);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.92rem;
     text-decoration: none;
     padding: 12px 22px;
@@ -919,7 +923,7 @@ input:focus, textarea:focus {
 }
 
 .footer-cta:hover {
-    background: var(--dark-navy);
+    background: var(--btn-orange-hover);
     color: var(--white);
 }
 
@@ -1073,17 +1077,17 @@ input:focus, textarea:focus {
 }
 .btn-tool {
     padding: 10px 20px;
-    background: var(--primary);
+    background: var(--btn-orange);
     color: white;
     border-radius: 8px;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 700;
     text-align: center;
     transition: 0.3s;
     font-size: 0.9rem;
 }
 .btn-tool:hover {
-    background: var(--navy);
+    background: var(--btn-orange-hover);
 }
 
 /* Stats section */
@@ -1137,7 +1141,7 @@ input:focus, textarea:focus {
     right: 24px;
     width: 46px;
     height: 46px;
-    background: var(--primary);
+    background: var(--btn-orange);
     color: white;
     border: none;
     border-radius: 50%;
@@ -1157,7 +1161,7 @@ input:focus, textarea:focus {
 }
 .scroll-top-btn:hover {
     transform: translateY(-4px);
-    background: var(--navy);
+    background: var(--btn-orange-hover);
 }
 /* WhatsApp Button - White background, Navy border/icon */
 .btn-whatsapp {
@@ -1292,7 +1296,7 @@ input:focus, textarea:focus {
     left: 0;
     width: 0;
     height: 2px;
-    background: var(--primary);
+    background: var(--btn-orange);
     border-radius: 2px;
     transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1318,7 +1322,7 @@ input:focus, textarea:focus {
 .testimonial-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 20px 40px rgba(0, 48, 96, 0.15);
-    border-color: rgba(234, 88, 12, 0.3);
+    border-color: rgba(254, 120, 4, 0.3);
 }
 
 /* --- Case card hover lift --- */
@@ -1522,7 +1526,7 @@ input:focus, textarea:focus {
 .status-dot {
     width: 7px;
     height: 7px;
-    background: #EA580C;
+    background: var(--btn-orange);
     border-radius: 50%;
     display: inline-block;
 }
@@ -1568,11 +1572,11 @@ input:focus, textarea:focus {
 }
 
 .chat-growth-cta {
-    background: #EA580C;
+    background: var(--btn-orange);
     color: #FFFFFF !important;
     text-decoration: none;
     font-size: 0.8rem;
-    font-weight: 600;
+    font-weight: 700;
     padding: 6px 12px;
     border-radius: 100px;
     display: inline-flex;
@@ -1582,7 +1586,7 @@ input:focus, textarea:focus {
 }
 
 .chat-growth-cta:hover {
-    background: rgba(234, 88, 12, 0.9);
+    background: var(--btn-orange-hover);
     transform: translateY(-1px);
 }
 
@@ -1776,13 +1780,13 @@ input:focus, textarea:focus {
 
 .chat-text-input:focus {
     border-color: #EA580C;
-    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.12);
+    box-shadow: 0 0 0 3px rgba(254, 120, 4, 0.12);
 }
 
 .chat-send-btn {
     width: 38px;
     height: 38px;
-    background: #EA580C;
+    background: var(--btn-orange);
     color: #FFFFFF;
     border: none;
     border-radius: 50%;
@@ -1795,7 +1799,7 @@ input:focus, textarea:focus {
 }
 
 .chat-send-btn:hover:not(:disabled) {
-    background: rgba(234, 88, 12, 0.9);
+    background: var(--btn-orange-hover);
     transform: scale(1.05);
 }
 
@@ -1833,8 +1837,15 @@ input:focus, textarea:focus {
     .ahmad-chat-launcher {
         bottom: 18px;
         right: 18px;
-        padding: 10px 16px 10px 12px;
-        font-size: 0.88rem;
+        width: 52px;
+        height: 52px;
+        padding: 0;
+        border-radius: 50%;
+        justify-content: center;
+    }
+
+    .launcher-text {
+        display: none;
     }
 
     .scroll-top-btn {
@@ -1866,8 +1877,8 @@ input:focus, textarea:focus {
 }
 
 /* v2 light scheme: single orange CTA in header */
-.btn-cta-orange{background:var(--primary)!important;color:#fff!important;border-color:var(--primary)!important}
-.btn-cta-orange:hover{background:var(--dark-navy)!important;border-color:var(--dark-navy)!important}
+.btn-cta-orange{background:var(--btn-orange)!important;color:#fff!important;border-color:var(--btn-orange)!important;font-weight:700}
+.btn-cta-orange:hover{background:var(--btn-orange-hover)!important;border-color:var(--btn-orange-hover)!important}
 
 /* v2: heading accent = navy word, orange underline (blog-image style) */
-h1 .text-primary,h2 .text-primary{color:var(--dark-navy)!important;text-decoration:underline;text-decoration-color:var(--primary);text-decoration-thickness:0.09em;text-underline-offset:0.14em}
+h1 .text-primary,h2 .text-primary{color:var(--dark-navy)!important;text-decoration:underline;text-decoration-color:var(--btn-orange);text-decoration-thickness:0.09em;text-underline-offset:0.14em}

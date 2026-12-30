@@ -13,7 +13,7 @@ export default function Logo({ variant = "header", onClick }) {
         src="/logo.svg"
         alt="Ahmad Local SEO Expert"
         width={640}
-        height={598}
+        height={554}
         style={
           isFooter
             ? { width: "150px", height: "auto", display: "block", imageRendering: "auto" }

@@ -99,7 +99,7 @@ export default function GmbOptimization() {
               { step: "4", title: "Ongoing Monitoring & Updates", desc: "We continuously monitor your listing, publish Google Posts, track rankings, and protect against spam and hijacking." },
             ].map((p, i) => (
               <div key={i} style={{ display: "flex", gap: "25px", marginBottom: "40px", alignItems: "flex-start" }}>
-                <div style={{ background: "var(--primary)", color: "white", width: "50px", height: "50px", borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "800", fontSize: "1.1rem", flexShrink: 0 }}>
+                <div style={{ background: "var(--btn-orange)", color: "white", width: "50px", height: "50px", borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "800", fontSize: "1.1rem", flexShrink: 0 }}>
                   {p.step}
                 </div>
                 <div>

@@ -179,7 +179,7 @@ export default function Tools() {
                 <div style={{ display: "flex", gap: "15px", marginBottom: "20px" }}>
                   <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "rgba(0, 48, 96, 0.25)" }}></div>
                   <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "rgba(0, 48, 96, 0.45)" }}></div>
-                  <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "var(--primary)" }}></div>
+                  <div style={{ width: "12px", height: "12px", borderRadius: "50%", background: "var(--btn-orange)" }}></div>
                 </div>
                 <div style={{ height: "10px", background: "rgba(0, 48, 96, 0.08)", borderRadius: "5px", width: "80%", marginBottom: "15px" }}></div>
                 <div style={{ height: "10px", background: "rgba(0, 48, 96, 0.08)", borderRadius: "5px", width: "60%", marginBottom: "15px" }}></div>
@@ -204,11 +204,11 @@ export default function Tools() {
                   position: "absolute",
                   top: "-20px",
                   left: "-20px",
-                  background: "var(--primary)",
+                  background: "var(--btn-orange)",
                   color: "white",
                   padding: "15px 25px",
                   borderRadius: "15px",
-                  boxShadow: "0 10px 20px rgba(234, 88, 12, 0.2)",
+                  boxShadow: "0 10px 20px rgba(254, 120, 4, 0.2)",
                   zIndex: 3,
                 }}
               >
@@ -246,7 +246,7 @@ export default function Tools() {
                     alignItems: "center",
                     gap: "15px",
                     padding: "20px",
-                    background: activeTool === t.id ? "var(--primary)" : "white",
+                    background: activeTool === t.id ? "var(--btn-orange)" : "white",
                     color: activeTool === t.id ? "white" : "var(--dark)",
                     border: "1px solid rgba(0, 48, 96, 0.12)",
                     borderRadius: "15px",

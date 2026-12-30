@@ -28,7 +28,7 @@ export default function CaseStudiesPage() {
             alignItems: "center",
             gap: "8px",
             background: "#FFF4E8",
-            border: "1px solid rgba(234, 88, 12, 0.25)",
+            border: "1px solid rgba(254, 120, 4, 0.25)",
             padding: "8px 18px",
             borderRadius: "50px",
             fontSize: "0.9rem",
@@ -72,7 +72,7 @@ export default function CaseStudiesPage() {
               >
                 {/* Header Bar */}
                 <div style={{ 
-                  background: "linear-gradient(135deg, rgba(0, 48, 96, 0.04) 0%, rgba(234, 88, 12, 0.08) 100%)", 
+                  background: "linear-gradient(135deg, rgba(0, 48, 96, 0.04) 0%, rgba(254, 120, 4, 0.08) 100%)", 
                   padding: "30px 40px", 
                   borderBottom: "1px solid var(--border)",
                   display: "flex",
@@ -96,7 +96,7 @@ export default function CaseStudiesPage() {
                     </h2>
                   </div>
                   <div style={{ 
-                    background: "var(--primary)", 
+                    background: "var(--btn-orange)", 
                     color: "white", 
                     padding: "6px 16px", 
                     borderRadius: "50px", 
@@ -117,7 +117,7 @@ export default function CaseStudiesPage() {
                   <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "25px" }}>
                     <span style={{ fontSize: "0.8rem", fontWeight: "800", letterSpacing: "1px", textTransform: "uppercase", color: "var(--text-muted)", alignSelf: "center" }}>Services:</span>
                     {study.servicesProvided.map((service, sIdx) => (
-                      <span key={sIdx} style={{ background: "rgba(234, 88, 12, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
+                      <span key={sIdx} style={{ background: "rgba(254, 120, 4, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
                     ))}
                   </div>
 
@@ -166,7 +166,7 @@ export default function CaseStudiesPage() {
 
                   {/* Client Testimonial */}
                   <div style={{ 
-                    background: "rgba(234, 88, 12, 0.04)", 
+                    background: "rgba(254, 120, 4, 0.04)", 
                     padding: "25px 30px", 
                     borderRadius: "16px", 
                     borderLeft: "4px solid var(--primary)",

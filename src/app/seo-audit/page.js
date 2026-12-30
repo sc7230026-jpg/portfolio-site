@@ -63,7 +63,7 @@ export default function SeoAudit() {
 
                   {/* Progress Bar */}
                   <div style={{ background: "rgba(0, 48, 96, 0.1)", height: "6px", borderRadius: "3px", marginBottom: "30px" }}>
-                    <div style={{ background: "var(--primary)", height: "100%", borderRadius: "3px", width: step === 1 ? "50%" : "100%", transition: "width 0.4s ease" }}></div>
+                    <div style={{ background: "var(--btn-orange)", height: "100%", borderRadius: "3px", width: step === 1 ? "50%" : "100%", transition: "width 0.4s ease" }}></div>
                   </div>
 
                   {step === 1 && (

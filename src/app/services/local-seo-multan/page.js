@@ -89,7 +89,7 @@ export default function LocalSeoMultan() {
             <h2>Areas We Serve in Multan</h2>
             <p className="lead">Local SEO and Google Business Profile services for businesses across Multan — wherever your customers are searching from, we help them find you on Google and Google Maps.</p></div>
           <div style={{ display: "flex", gap: 14, flexWrap: "wrap", justifyContent: "center", marginTop: 40 }}>
-            {areas.map((area, i) => (<span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 9, background: "#fff", border: "1px solid rgba(234, 88, 12,.25)", borderRadius: 100, padding: "13px 24px", fontWeight: 700, color: "#003060", boxShadow: "0 8px 24px rgba(0,48,96,.06)" }}><MapPin size={17} color="#EA580C" />{area}</span>))}
+            {areas.map((area, i) => (<span key={i} style={{ display: "inline-flex", alignItems: "center", gap: 9, background: "#fff", border: "1px solid rgba(254, 120, 4,.25)", borderRadius: 100, padding: "13px 24px", fontWeight: 700, color: "#003060", boxShadow: "0 8px 24px rgba(0,48,96,.06)" }}><MapPin size={17} color="#EA580C" />{area}</span>))}
           </div>
           <p className="lead" style={{ textAlign: "center", margin: "30px auto 0" }}>Serving businesses in every part of Multan and across Pakistan, with direct communication on WhatsApp.</p>
         </div>
