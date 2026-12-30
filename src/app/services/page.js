@@ -29,7 +29,7 @@ export default function ServicesPage() {
     ["How much do local SEO services cost?", <>Monthly local SEO packages start at $149 per month (Basic), with Standard at $299 per month and Premium at $499 per month, and no setup fee. See the <a href="/packages">Packages page</a> for full details.</>],
     ["How long does local SEO take to work?", "Google Business Profile improvements can show within weeks. Competitive organic rankings generally take three to six months of consistent work, with progress tracked and reported monthly."],
     ["Which service should I start with?", "Start with the free SEO audit. It shows whether your biggest gap is your Google Business Profile, citations, website or technical setup, and we recommend the service or package that matches that gap instead of selling every service."],
-    ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."]
+    ["Do you work with clients outside Pakistan?", "Yes. Based in Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."]
   ];
 
   const filteredServices = allServices.filter((service) => {

@@ -15,7 +15,7 @@ const services = [
   { title: "Technical SEO & Web Design", desc: "Fast, mobile-first websites and technical fixes — speed, indexation and structure — that support your local rankings.", path: "/services", img: "/blog/technical-seo-checklist.svg", tags: ["Site Speed", "Mobile-First", "Indexation"] },
 ];
 const stats = [
-  { value: "200+", label: "Multan GMB Listings Ranked" },
+  { value: "200+", label: "Google Business Listings Ranked" },
   { value: "98%", label: "Success Retention Rate" },
   { value: "5M+", label: "Organic Impressions Driven" },
   { value: "7+ Years", label: "Search Marketing Experience" },
@@ -53,7 +53,7 @@ const industries = [
 const awards = [
   ["Certified SEO Expert", "Google & Semrush Accredited — verified expertise you can trust."],
   ["5.0 Google Rating", "Rated 5.0 by clients on Google Business Profile reviews."],
-  ["200+ Listings Ranked", "Multan GMB listings ranked in competitive local markets."],
+  ["200+ Listings Ranked", "Google Business listings ranked in competitive local markets worldwide."],
   ["#1 Rankings", "Proven track record ranking #1 in high-density competitive markets."],
 ];
 const startSteps = [
@@ -62,8 +62,8 @@ const startSteps = [
   ["We Execute & Scale Together", "Execution with transparent reporting. As results compound, we scale what works and optimise continuously."],
 ];
 const caseStudies = [
-  { niche: "Real Estate Agency · Multan", title: "Real Estate Agency in Multan — 310% Increase in Leads", desc: "Deep local landing pages, schema setup and local directory listings to dominate local property searches.", img: "/blog/improve-google-maps-ranking.svg", metrics: [["310%", "Lead Growth"], ["#1", "Top Keyword"], ["Page 4 → #1", "Ranking Jump"]] },
-  { niche: "Private Dental Clinic · Multan", title: "Private Dental Clinic — 240% Growth in Calls", desc: "Optimized GMB profile structure, resolved duplicate listing issues, and executed a targeted review campaign.", img: "/blog/google-business-profile-optimization.svg", metrics: [["240%", "Call Growth"], ["Top 3", "Local Pack"], ["<15% → Top 3", "Maps Visibility"]] },
+  { niche: "Real Estate Agency", title: "Real Estate Agency — 310% Increase in Leads", desc: "Deep local landing pages, schema setup and local directory listings to dominate local property searches.", img: "/blog/improve-google-maps-ranking.svg", metrics: [["310%", "Lead Growth"], ["#1", "Top Keyword"], ["Page 4 → #1", "Ranking Jump"]] },
+  { niche: "Private Dental Clinic", title: "Private Dental Clinic — 240% Growth in Calls", desc: "Optimized GMB profile structure, resolved duplicate listing issues, and executed a targeted review campaign.", img: "/blog/google-business-profile-optimization.svg", metrics: [["240%", "Call Growth"], ["Top 3", "Local Pack"], ["<15% → Top 3", "Maps Visibility"]] },
 ];
 const detailed = [
   ["Local SEO & Google Maps Ranking", "When nearby customers search for your services, do they find you — or your competitors? Our local SEO covers Google Business Profile optimization, local keyword research, citations, reviews and location pages so you rank in the Google Maps 3-Pack and local search results. Not sure where you stand? Start with a free SEO audit."],
@@ -213,7 +213,7 @@ export default function Home() {
         </div>
         <div style={{ display: "flex", gap: 14, marginTop: 40, flexWrap: "wrap" }}>
           <Link href="/services" className="btn">View All Services <ArrowRight size={16} /></Link>
-          <Link href="/services/local-seo-multan" className="btn-line">Local SEO Expert in Multan <ArrowRight size={16} /></Link>
+          <Link href="/packages" className="btn-line">View Local SEO Packages <ArrowRight size={16} /></Link>
         </div>
       </div></section>
 
@@ -407,7 +407,7 @@ export default function Home() {
             <div style={{ marginTop: 28 }}>
               <div className="contact-card"><div className="icon"><Phone size={22} /></div><div><h3>Phone Number</h3><p><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></p></div></div>
               <div className="contact-card"><div className="icon"><Mail size={22} /></div><div><h3>Email Address</h3><p>musk01615@gmail.com</p></div></div>
-              <div className="contact-card"><div className="icon"><MapPin size={22} /></div><div><h3>Location</h3><p>Multan, Punjab, Pakistan &amp; Globally</p></div></div>
+              <div className="contact-card"><div className="icon"><MapPin size={22} /></div><div><h3>Location</h3><p>Serving clients worldwide</p></div></div>
             </div>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line"><MessageSquare size={16} /> Chat on WhatsApp Now</a>
           </div>

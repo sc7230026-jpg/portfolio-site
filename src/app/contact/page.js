@@ -25,7 +25,7 @@ export default function Contact() {
   const faqs = [
     ["How do I hire a local SEO expert?", <>Start with the <Link href="/seo-audit" style={{ color: "#EA580C", fontWeight: 700 }}>free local SEO audit</Link>. We review your rankings, Google Business Profile and competitors first, then recommend the package that fits. You can call or WhatsApp +92 319 6902479, email musk01615@gmail.com, or send the contact form on this page.</>],
     ["How much does local SEO cost?", <>Monthly packages start at $149 per month for Basic, $299 per month for Standard and $499 per month for Premium, with no setup fee. Full details are on the <Link href="/packages">local SEO packages page</Link>.</>],
-    ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."],
+    ["Do you work with clients outside Pakistan?", "Yes. Based in Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."],
     ["What are your working hours?", "We are open 24/7. You can call or WhatsApp +92 319 6902479 or send the contact form at any time, and we will respond as soon as possible."],
     ["Is the first consultation and audit free?", <>Yes. The <Link href="/seo-audit">first local SEO audit</Link> is free: we check your Google Business Profile, rankings, citations, reviews, website and competitors, share the findings within 24 hours and recommend a package only if it fits. You then decide whether to go ahead.</>]
   ];
@@ -62,7 +62,7 @@ export default function Contact() {
             Call or WhatsApp +92 319 6902479, email us, or send the form below for a <Link href="/seo-audit" style={{ color: "#EA580C", fontWeight: 700 }}>free local SEO audit</Link>. Packages start at $149/month with no setup fee — see <Link href="/packages" style={{ color: "#EA580C", fontWeight: 700 }}>local SEO packages and pricing</Link> or browse our <Link href="/services" style={{ color: "#EA580C", fontWeight: 700 }}>SEO services</Link>.
           </p>
           <p style={{ fontSize: "0.9rem", color: "var(--text-muted)", marginTop: "16px" }}>
-            Based in Multan, Pakistan, working online with clients worldwide. Open 24/7.
+            Based in Pakistan, working online with clients worldwide. Open 24/7.
           </p>
         </div>
       </section>
@@ -207,7 +207,7 @@ export default function Contact() {
             <MapPin size={40} style={{ color: "var(--primary)" }} />
             <div style={{ textAlign: "left" }}>
               <strong style={{ fontSize: "1.3rem", display: "block", color: "white" }}>Online, Worldwide</strong>
-              <span style={{ color: "rgba(255,255,255,0.6)" }}>Ahmad Local SEO Expert — based in Multan, Pakistan, available for remote consultations</span>
+              <span style={{ color: "rgba(255,255,255,0.6)" }}>Ahmad Local SEO Expert — based in Pakistan, available for remote consultations</span>
             </div>
           </div>
         </div>

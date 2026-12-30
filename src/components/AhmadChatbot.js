@@ -336,7 +336,7 @@ export default function AhmadChatbot() {
 
           {/* Footer Note */}
           <div className="chat-footer-note">
-            <span>Ahmad Local SEO Expert | Multan, Pakistan</span>
+            <span>Ahmad Local SEO Expert | Serving clients worldwide</span>
           </div>
         </div>
       )}

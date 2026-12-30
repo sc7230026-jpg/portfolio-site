@@ -4,7 +4,7 @@ import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/St
 
 export const metadata = {
   title: "Google My Business (GMB) Optimization | Rank in Google Maps | Ahmad Local SEO Expert",
-  description: "Professional Google Business Profile optimization services in Multan. Get ranked in Google Maps Local 3-Pack, generate more calls, and dominate local search results.",
+  description: "Professional Google Business Profile optimization services for businesses worldwide. Get ranked in Google Maps Local 3-Pack, generate more calls, and dominate local search results.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/gmb-optimization" },
 };
 
@@ -36,7 +36,7 @@ export default function GmbOptimization() {
               Google My Business Optimization for <span className="text-primary">Maximum Local Visibility</span>
             </h1>
             <p style={{ fontSize: "1.15rem", color: "var(--text-muted)", lineHeight: "1.7", marginBottom: "40px" }}>
-              Your Google Business Profile is the most powerful free tool for local lead generation. We optimize every element to help your Multan business rank in the Google Maps Local 3-Pack and generate more calls, visits, and enquiries.
+              Your Google Business Profile is the most powerful free tool for local lead generation. We optimize every element to help your business rank in the Google Maps Local 3-Pack and generate more calls, visits, and enquiries.
             </p>
             <div style={{ display: "flex", justifyContent: "center", gap: "15px", flexWrap: "wrap" }}>
               <Link href="/#contact" className="btn btn-primary">Get GMB Optimization <ArrowRight size={18} /></Link>
@@ -67,7 +67,7 @@ export default function GmbOptimization() {
         <div className="container">
           <div className="text-center">
             <h2 className="section-title">What&apos;s Included in Our GMB Optimization</h2>
-            <p className="section-subtitle">A comprehensive Google Business Profile optimization service designed to maximize your local search presence in Multan and Pakistan.</p>
+            <p className="section-subtitle">A comprehensive Google Business Profile optimization service designed to maximize your local search presence in your city and market.</p>
           </div>
           <div className="services-grid">
             {features.map((f, i) => (

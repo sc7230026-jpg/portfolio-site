@@ -107,7 +107,7 @@ export default async function RegionalLocationPage({ params }) {
             marginBottom: "20px",
             color: "#EA580C"
           }}>
-            <span>{location.flag}</span> {location.slug === "pakistan" ? "Based in Multan · Nationwide Delivery" : "International Remote Delivery Model"}
+            <span>{location.flag}</span> {location.slug === "pakistan" ? "Nationwide Delivery Across Pakistan" : "International Remote Delivery Model"}
           </div>
 
           <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>

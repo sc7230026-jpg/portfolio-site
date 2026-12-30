@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
     "@type": "MarketingAgency",
     "@id": "https://ahmad-local-seo-expert.vercel.app/#organization",
     "name": "Ahmad Local SEO Expert",
-    "description": "Local SEO agency based in Multan, Pakistan, specialising in Local SEO, Google Business Profile optimization and Google Maps ranking for businesses in Pakistan, the USA, UK, Canada and Australia.",
+    "description": "Global local SEO agency based in Pakistan, specialising in Local SEO, Google Business Profile optimization and Google Maps ranking for businesses in Pakistan, the USA, UK, Canada and Australia.",
     "url": "https://ahmad-local-seo-expert.vercel.app/",
     "logo": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
     "image": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",

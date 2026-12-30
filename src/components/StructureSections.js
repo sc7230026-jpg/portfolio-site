@@ -18,7 +18,7 @@ import { portfolioProjects } from "@/data/portfolioData";
  *  3 Founder      -> About page founding/mission text (Rana Ahmad)
  *  5 Core Values  -> About page core pillars
  *  6 Numbers      -> Homepage counting stats
- *  7 Process      -> Local SEO Multan 5-step process
+ *  7 Process      -> Local SEO 5-step process
  *  8 Portfolio    -> portfolioData featured projects
  *  9 Get In Touch -> Homepage CTA copy/buttons
  * Section 4 (Our Team) is deliberately absent: the site has no team content.
@@ -26,7 +26,7 @@ import { portfolioProjects } from "@/data/portfolioData";
  */
 
 const journeyItems = [
-  "Headquartered in Multan, Pakistan with global delivery capabilities",
+  "Based in Pakistan, serving clients worldwide with global delivery",
   "Over 51 integrated service specializations spanning SEO, Design, Development & Paid Ads",
   "Direct client communication via Zoom, WhatsApp, and transparent dashboard tracking",
   "Proven track record ranking #1 in high-density competitive metropolitan markets",
@@ -103,7 +103,7 @@ export function FounderSection() {
               Founded by Rana Ahmad, Ahmad Local SEO Expert was created with a straightforward mission: eliminate the empty promises, vanity metrics, and bloated retainers that plague the digital marketing industry.
             </p>
             <p style={{ color: "var(--text-muted)", lineHeight: "1.8", margin: 0 }}>
-              Operating from our office in Multan, Pakistan, we combine international technical SEO standards with hyper-targeted localized optimization. Today, we manage search visibility, custom web development, and paid customer acquisition campaigns for clients across the United States, United Kingdom, Canada, Australia, and Pakistan.
+              Working online with clients worldwide, we combine international technical SEO standards with hyper-targeted localized optimization. Today, we manage search visibility, custom web development, and paid customer acquisition campaigns for clients across the United States, United Kingdom, Canada, Australia, and Pakistan.
             </p>
           </div>
         </div>
@@ -185,7 +185,7 @@ export function ValuesSection() {
 }
 
 const stats = [
-  { value: "200+", label: "Multan GMB Listings Ranked" },
+  { value: "200+", label: "Google Business Listings Ranked" },
   { value: "98%", label: "Success Retention Rate" },
   { value: "5M+", label: "Organic Impressions Driven" },
   { value: "7+ Years", label: "Search Marketing Experience" },
@@ -215,8 +215,8 @@ export function NumbersSection() {
 }
 
 const processSteps = [
-  { step: "01", title: "Deep Local SEO Audit", desc: "We analyze your current rankings, citations, GMB profile, and competitor landscape in Multan." },
-  { step: "02", title: "Keyword & Market Research", desc: "Identify the highest-value local keywords your Multan customers are searching for." },
+  { step: "01", title: "Deep Local SEO Audit", desc: "We analyze your current rankings, citations, GMB profile, and competitor landscape in your market." },
+  { step: "02", title: "Keyword & Market Research", desc: "Identify the highest-value local keywords your customers are searching for." },
   { step: "03", title: "On-Page & Technical Optimization", desc: "Optimize your website structure, meta tags, and content for local search relevance." },
   { step: "04", title: "Citation & Link Building", desc: "Build authoritative local citations and earn backlinks from relevant Pakistani websites." },
   { step: "05", title: "Ongoing Monitoring & Reporting", desc: "Track rankings, traffic, and leads with transparent monthly reports and strategy adjustments." },
@@ -230,7 +230,7 @@ export function ProcessSection() {
           <div className="badge">How We Work</div>
           <h2 className="section-title">Our Local SEO Process</h2>
           <p className="section-subtitle">
-            A proven 5-step framework to take your Multan business from invisible to #1 on Google.
+            A proven 5-step framework to take your business from invisible to #1 on Google.
           </p>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "24px" }}>
@@ -315,7 +315,7 @@ export function ContactCtaSection() {
           Ready to Scale Your Business?
         </h2>
         <p style={{ fontSize: "1.2rem", maxWidth: "650px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)", lineHeight: "1.7" }}>
-          Get ranked on Google, generate more customer enquiries, and dominate local search in Multan, Pakistan. Let&apos;s start today.
+          Get ranked on Google, generate more customer enquiries, and grow local search visibility wherever your customers are. Let&apos;s start today.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "20px" }}>
           <a href="tel:+923196902479" className="btn btn-call-white" style={{ padding: "16px 36px" }} aria-label="Call Now: +92 319 6902479">

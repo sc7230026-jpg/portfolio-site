@@ -42,7 +42,7 @@ export default function Footer() {
           <div className="footer-brand">
             <Logo variant="footer" />
             <p className="footer-about">
-              Professional Local SEO &amp; Digital Growth Agency based in Multan, Pakistan.
+              Professional Local SEO &amp; Digital Growth Agency serving clients worldwide.
               Data-driven SEO and web engineering for local businesses that want more calls,
               more customers and real growth.
             </p>

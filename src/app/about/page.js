@@ -6,8 +6,8 @@ import { portfolioProjects } from "@/data/portfolioData";
 import "../cnx.css";
 
 export const metadata = {
-  title: "About Ahmad Local SEO Expert | Local SEO Agency Based in Multan",
-  description: "Meet Ahmad Local SEO Expert, founded by Rana Ahmad in Multan, Pakistan. Local SEO, Google Business Profile optimization and web design for small businesses in Pakistan, the USA, UK, Canada and Australia — with transparent monthly reporting.",
+  title: "About Ahmad Local SEO Expert | Global Local SEO Agency",
+  description: "Meet Ahmad Local SEO Expert, founded by Rana Ahmad. Local SEO, Google Business Profile optimization and web design for small businesses in Pakistan, the USA, UK, Canada and Australia — with transparent monthly reporting.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/about" },
 };
 
@@ -19,10 +19,10 @@ const heroStats = [
 ];
 const servicePills = ["Local SEO & Google Maps", "Google Business Profile", "Technical SEO", "Keyword Research", "Web Design & Development", "Content & Link Building"];
 const journey = [
-  { n: "01", year: "Multan", title: "Headquartered in Multan, Pakistan", body: "Ahmad Local SEO Expert operates from Multan with global delivery capabilities — built on one belief: local businesses deserve real, measurable growth from Google, not vanity metrics and empty promises.", tags: ["Multan-Based", "Global Delivery", "Mission-Led"], side: "Multan, Pakistan", sideSub: "Headquarters & operations — honest about who we are and where we operate" },
+  { n: "01", year: "Global", title: "Built for Global Delivery", body: "Ahmad Local SEO Expert operates online with global delivery capabilities — built on one belief: local businesses deserve real, measurable growth from Google, not vanity metrics and empty promises.", tags: ["Remote-First", "Global Delivery", "Mission-Led"], side: "Pakistan · Worldwide", sideSub: "Based in Pakistan, serving clients worldwide — honest about who we are and where we operate" },
   { n: "02", year: "Services", title: "SEO, Design, Development & Paid Ads", body: "Local SEO is the specialism, supported by technical SEO, web design, development and advertising services when a client needs them — coordinated under one roof.", tags: ["SEO", "Design", "Development", "Paid Ads"], side: "Supporting Services", sideSub: "SEO, design, development & paid ads under one roof" },
   { n: "03", year: "Direct", title: "Direct Communication, Transparent Tracking", body: "Direct client communication via Zoom, WhatsApp and transparent dashboard tracking. You always know exactly what we are doing, why we are doing it, and what it is producing.", tags: ["WhatsApp", "Zoom", "Transparent Reports"], side: "Direct Access", sideSub: "No handoffs — talk to the specialist doing the work" },
-  { n: "04", year: "#1", title: "Ranking #1 in Competitive Markets", body: "A proven track record ranking #1 in high-density competitive metropolitan markets — from Google Maps 3-Pack visibility in Multan to organic rankings for clients in the USA, UK, Canada and Australia.", tags: ["Maps 3-Pack", "#1 Rankings", "5 Countries"], side: "5.0 ★ Google Rating", sideSub: "USA · UK · Canada · Australia · Pakistan" },
+  { n: "04", year: "#1", title: "Ranking #1 in Competitive Markets", body: "A proven track record ranking #1 in high-density competitive metropolitan markets — from Google Maps 3-Pack visibility to organic rankings for clients in the USA, UK, Canada and Australia.", tags: ["Maps 3-Pack", "#1 Rankings", "5 Countries"], side: "5.0 ★ Google Rating", sideSub: "USA · UK · Canada · Australia · Pakistan" },
 ];
 const pillars = [
   ["Data-Driven Precision", "No guesswork or vanity metrics. Every SEO tactic, keyword map and ad spend is calibrated against actual revenue and conversion data."],
@@ -35,7 +35,7 @@ const milestones = [
   ["5.0 ★", "Google Review Rating"],
   ["300%+", "Average Traffic Growth"],
   ["5+", "Countries Served (USA, UK, CA, AU, PK)"],
-  ["200+", "Multan GMB Listings Ranked"],
+  ["200+", "Google Business Listings Ranked"],
 ];
 const process = [
   ["Deep Local SEO Audit", "We analyze your current rankings, citations, Google Business Profile and competitor landscape in your market."],
@@ -96,7 +96,7 @@ export default function AboutPage() {
             <h1>About Ahmad Local SEO Expert</h1>
             <p className="hero-desc">Ahmad Local SEO Expert is a local SEO agency founded by Rana Ahmad and based in Multan, Punjab, Pakistan. We help small businesses get found on Google and Google Maps through Google Business Profile optimization, citations, reviews and service pages, with local SEO packages from $149/month and no setup fee.</p>
             <ul className="tick" style={{ margin: "0 0 28px" }}>
-              {["Certified SEO Expert — Google & Semrush Accredited", "Headquartered in Multan, serving Pakistan & worldwide", "Transparent reporting, measurable outcomes", "Direct communication — WhatsApp, Zoom, dashboards"].map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
+              {["Certified SEO Expert — Google & Semrush Accredited", "Serving Pakistan, USA, UK, Canada, Australia & worldwide", "Transparent reporting, measurable outcomes", "Direct communication — WhatsApp, Zoom, dashboards"].map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
             </ul>
             <div className="hero-buttons">
               <Link href="/seo-audit" className="btn-white btn">Get Free Audit <ArrowRight size={16} /></Link>
@@ -104,7 +104,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="img-panel" style={{ position: "relative", zIndex: 1 }}>
-            <img src="/about-ahmad-office.svg" alt="Ahmad Local SEO Expert office in Multan" />
+            <img src="/about-ahmad-office.svg" alt="Ahmad Local SEO Expert office" />
           </div>
         </div>
         <div className="partner-strip"><div className="partner-inner">
@@ -132,7 +132,7 @@ export default function AboutPage() {
             <ul className="tick">
               <li><Phone size={17} color="#EA580C" /><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></li>
               <li><Mail size={17} color="#EA580C" />musk01615@gmail.com</li>
-              <li><MapPin size={17} color="#EA580C" />Multan, Punjab, Pakistan &amp; Globally</li>
+              <li><MapPin size={17} color="#EA580C" />Serving clients worldwide</li>
             </ul>
           </div>
         </div>
@@ -141,7 +141,7 @@ export default function AboutPage() {
       {/* JOURNEY */}
       <section className="tint"><div className="wrap">
         <Head eyebrow="Our Journey" title="The Ahmad Local SEO Expert Story"
-          lead="Built in Multan, serving clients across Pakistan and internationally — every milestone shaped how we work today." />
+          lead="Serving clients across Pakistan and internationally — every milestone shaped how we work today." />
         <div style={{ marginTop: 20 }}>
           {journey.map((j) => (
             <div className="journey-row" key={j.n}>
@@ -160,7 +160,7 @@ export default function AboutPage() {
         <div className="split" style={{ alignItems: "center" }}>
           <div>
             <div className="img-panel">
-              <img src="/about-ahmad-office-front.svg" alt="Ahmad Local SEO Expert office sign in Multan" />
+              <img src="/about-ahmad-office-front.svg" alt="Ahmad Local SEO Expert office sign" />
             </div>
             <div className="founder-panel" style={{ minHeight: 0, padding: "26px 34px", marginTop: 20 }}>
               <h3 style={{ color: "#003060", fontSize: 28, margin: "0 0 6px" }}>Rana Ahmad</h3>
@@ -172,10 +172,10 @@ export default function AboutPage() {
             <div className="eyebrow">Message from the Founder</div>
             <h2>Why We Built Ahmad Local SEO Expert</h2>
             <blockquote>&ldquo;Founded by Rana Ahmad, Ahmad Local SEO Expert was created with a straightforward mission: eliminate the empty promises, vanity metrics, and bloated retainers that plague the digital marketing industry.&rdquo;</blockquote>
-            <p className="lead">Operating from our office in Multan, Pakistan, we combine international technical SEO standards with hyper-targeted localized optimization for clients across the United States, United Kingdom, Canada, Australia, and Pakistan.</p>
+            <p className="lead">Working online with clients worldwide, we combine international technical SEO standards with hyper-targeted localized optimization for clients across the United States, United Kingdom, Canada, Australia, and Pakistan.</p>
             <p className="lead" style={{ marginTop: 14 }}>The client's business outcome is the only metric that matters — real rankings, real calls, real revenue, reported transparently every month.</p>
             <p style={{ marginTop: 24 }}><strong style={{ color: "#003060", fontFamily: "'Fraunces',serif", fontSize: 19 }}>Rana Ahmad</strong><br />
-            <span style={{ color: "var(--muted)", fontSize: 13 }}>Founder, Ahmad Local SEO Expert · Multan, Pakistan</span></p>
+            <span style={{ color: "var(--muted)", fontSize: 13 }}>Founder, Ahmad Local SEO Expert</span></p>
           </div>
         </div>
       </div></section>
@@ -239,11 +239,11 @@ export default function AboutPage() {
         <div className="split" style={{ marginTop: 44, alignItems: "start" }}>
           <div>
             <div className="img-panel" style={{ marginBottom: 24 }}>
-              <img src="/about-ahmad-sign.svg" alt="Ahmad Local SEO Expert gold sign in Multan office" />
+              <img src="/about-ahmad-sign.svg" alt="Ahmad Local SEO Expert gold office sign" />
             </div>
             <div className="contact-card"><div className="icon"><Mail size={22} /></div><div><h3>Email Address</h3><p>musk01615@gmail.com</p></div></div>
             <div className="contact-card"><div className="icon"><Phone size={22} /></div><div><h3>Phone Number</h3><p><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></p></div></div>
-            <div className="contact-card"><div className="icon"><MapPin size={22} /></div><div><h3>Location</h3><p>Multan, Punjab, Pakistan &amp; Globally</p></div></div>
+            <div className="contact-card"><div className="icon"><MapPin size={22} /></div><div><h3>Location</h3><p>Serving clients worldwide</p></div></div>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn"><MessageSquare size={16} /> Chat on WhatsApp</a>
           </div>
           <form className="form" action="/seo-audit">
