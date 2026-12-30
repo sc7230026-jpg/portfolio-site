@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Phone, Mail, MapPin, MessageSquare, Clock, CheckCircle } from "lucide-react";
 import StructureTail from "@/components/StructureSections";
+import FaqSection from "@/components/FaqSection";
 
 export default function Contact() {
   const [formState, setFormState] = useState({ name: "", email: "", phone: "", message: "" });
@@ -19,6 +20,12 @@ export default function Contact() {
       setTimeout(() => setSubmitSuccess(false), 5000);
     }, 1500);
   };
+
+  const faqs = [
+    ["How do I hire a local SEO expert?", "Start with the free SEO audit. We review your rankings, Google Business Profile and competitors first, then recommend the package that fits. You can call or WhatsApp +92 319 6902479, email musk01615@gmail.com, or send the contact form on this page."],
+    ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."],
+    ["How much does local SEO cost?", <>Monthly packages start at $149 per month for Basic, $299 per month for Standard and $499 per month for Premium, with no setup fee. Full details are on the <a href="/packages">Packages page</a>.</>]
+  ];
 
   return (
     <main>
@@ -129,6 +136,8 @@ export default function Contact() {
           </div>
         </div>
       </section>
+
+      <FaqSection faqs={faqs} title="Contact Questions, Answered" />
 
       {/* Map Section */}
       <section style={{ background: "var(--dark)", padding: "60px 0", color: "white", textAlign: "center" }}>

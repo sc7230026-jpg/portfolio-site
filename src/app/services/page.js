@@ -18,10 +18,18 @@ import {
 import { allServices, serviceCategories } from "@/data/servicesData";
 import GoogleReviews from "@/components/GoogleReviews";
 import StructureTail from "@/components/StructureSections";
+import FaqSection from "@/components/FaqSection";
 
 export default function ServicesPage() {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
+
+  const faqs = [
+    ["What is local SEO?", "Local SEO is search optimization for geographically targeted searches. It helps your business appear in Google Maps and the Local Pack when nearby customers search for your service, instead of only ranking web pages in standard search results."],
+    ["How much do local SEO services cost?", <>Monthly local SEO packages start at $149 per month (Basic), with Standard at $299 per month and Premium at $499 per month, and no setup fee. See the <a href="/packages">Packages page</a> for full details.</>],
+    ["How long does local SEO take to work?", "Google Business Profile improvements can show within weeks. Competitive organic rankings generally take three to six months of consistent work, with progress tracked and reported monthly."],
+    ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."]
+  ];
 
   const filteredServices = allServices.filter((service) => {
     const matchesCategory = selectedCategory === "all" || service.category === selectedCategory;
@@ -317,6 +325,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+      <FaqSection faqs={faqs} title="SEO Services Questions, Answered" />
 
       {/* ── Client Reviews ── */}
       <StructureTail skip={["contact"]} />

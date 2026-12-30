@@ -7,12 +7,12 @@ import GoogleReviews from "@/components/GoogleReviews";
 import "./cnx.css";
 
 const services = [
-  { title: "Local SEO Services", desc: "Dominate the Google Maps 3-Pack and regional searches in Multan and across Pakistan with localized optimization that turns searches into calls.", path: "/services/local-seo", img: "/blog/what-is-local-seo.svg", tags: ["Maps 3-Pack", "Local Schema", "Citations"] },
-  { title: "Google Business Profile Optimization", desc: "Complete audit and ongoing optimization of your Google Business Profile — categories, services, photos, posts and reviews — for higher Maps rankings.", path: "/services/google-business-profile", img: "/blog/google-business-profile-optimization.svg", tags: ["GMB Audit", "Reviews", "Spam Fighting"] },
-  { title: "Organic SEO Services", desc: "Comprehensive organic SEO to build long-term traffic and topical authority — keyword strategy, intent-based content and internal linking.", path: "/services/seo", img: "/blog/how-to-find-right-keywords.svg", tags: ["Keyword Research", "Content", "Link Building"] },
-  { title: "Technical SEO Audits & Fixes", desc: "Speed up your site, fix crawl and indexation errors, and improve Core Web Vitals so Google can crawl and rank every page.", path: "/services/technical-seo", img: "/blog/technical-seo-checklist.svg", tags: ["Site Speed", "Sitemap", "Indexation"] },
-  { title: "Custom Web Design & UI/UX", desc: "Modern, high-converting interfaces engineered for speed, mobile-first UX and aesthetic authority.", path: "/services/web-design", img: "/blog/seo-friendly-content.svg", tags: ["Mobile-First", "CRO", "Clean Layouts"] },
-  { title: "Custom Web Development", desc: "Scalable, secure Next.js and WordPress websites engineered for rapid performance and flawless SEO from day one.", path: "/services/web-development", img: "/blog/top-free-seo-tools.svg", tags: ["Next.js", "WordPress", "Fast Load"] },
+  { title: "Local SEO Services", desc: "Keyword research, on-page local SEO, location and service pages, and internal linking so your website ranks for the searches your customers actually make.", path: "/services/local-seo", img: "/blog/what-is-local-seo.svg", tags: ["Maps 3-Pack", "Local Schema", "Citations"] },
+  { title: "Google Business Profile Optimization & Management", desc: "Categories, services, photos, posts and review strategy, plus duplicate and spam listing cleanup, so your profile is complete, active and trusted.", path: "/services/google-business-profile", img: "/blog/google-business-profile-optimization.svg", tags: ["GBP Audit", "Reviews", "Spam Fighting"] },
+  { title: "Google Maps Ranking", desc: "The profile, citation and review work that improves your visibility in the Google Maps Local Pack. No honest agency can guarantee a #1 position — we show you the work and the movement every month.", path: "/services/local-seo", img: "/blog/improve-google-maps-ranking.svg", tags: ["Local Pack", "Maps Visibility", "Reporting"] },
+  { title: "Local Citations", desc: "Consistent business name, phone and details across directories, so Google trusts your business information.", path: "/services/local-citations", img: "/blog/what-are-backlinks.svg", tags: ["Directories", "NAP Consistency", "Trust"] },
+  { title: "Review Management", desc: "A simple system to request reviews and reply to them professionally. Real reviews only — never bought or fabricated.", path: "/services/google-business-profile", img: "/blog/seo-friendly-content.svg", tags: ["Review System", "Replies", "Real Reviews"] },
+  { title: "Technical SEO & Web Design", desc: "Fast, mobile-first websites and technical fixes — speed, indexation and structure — that support your local rankings.", path: "/services", img: "/blog/technical-seo-checklist.svg", tags: ["Site Speed", "Mobile-First", "Indexation"] },
 ];
 const stats = [
   { value: "200+", label: "Multan GMB Listings Ranked" },
@@ -20,28 +20,28 @@ const stats = [
   { value: "5M+", label: "Organic Impressions Driven" },
   { value: "7+ Years", label: "Search Marketing Experience" },
 ];
-const marquee = ["Local SEO Multan", "Google Maps Ranking", "Google Business Profile", "Technical SEO", "Keyword Research", "Web Development", "Content Writing", "Link Building"];
+const marquee = ["Local SEO Services", "Google Maps Ranking", "Google Business Profile", "Technical SEO", "Keyword Research", "Web Development", "Content Writing", "Link Building"];
 const whyCards = [
-  { icon: <Search size={24} />, title: "Diagnostic-First Methodology", desc: "We audit your rankings, Google Business Profile and competitors before recommending any strategy. Every action is backed by real data, not assumptions." },
-  { icon: <TrendingUp size={24} />, title: "ROI-Focused Strategies", desc: "Every campaign is tied to calls, leads and revenue — not vanity numbers that do not grow your business." },
-  { icon: <ShieldCheck size={24} />, title: "100% White-Hat Practices", desc: "Google-approved techniques only. No shortcuts and no black-hat risks — your rankings are built sustainably to last." },
-  { icon: <Users size={24} />, title: "Direct Expert Attention", desc: "You deal directly with the specialist doing the work — no handoffs, no junior staff confusion, just consistent expert attention." },
+  { icon: <Award size={24} />, title: "Certified, Data-Driven Work", desc: "Certified SEO Expert, Google & Semrush Accredited. Decisions come from search data, not generic templates." },
+  { icon: <Search size={24} />, title: "Diagnosis First", desc: "We audit your rankings, Google Business Profile and competitors before recommending anything. The free audit comes before you pay." },
+  { icon: <Users size={24} />, title: "Direct Expert Attention", desc: "You deal directly with the specialist doing the work, on WhatsApp and Zoom, with transparent monthly reporting." },
+  { icon: <ShieldCheck size={24} />, title: "Honest Expectations", desc: "We do not guarantee #1 rankings, because Google controls the results. We guarantee the work itself — and you can see it in every report." },
 ];
 const benefits = [
   { icon: <BarChart3 size={24} />, title: "Measurable Business Growth", desc: "Clear growth in rankings, calls, leads and revenue — tracked and reported, not just activity reports." },
   { icon: <Target size={24} />, title: "Competitive Market Advantage", desc: "Deep competitor analysis and positioning helps you outrank rivals in Google Maps and local search." },
   { icon: <Award size={24} />, title: "Certified, Data-Driven Decisions", desc: "Certified SEO Expert — Google & Semrush Accredited. Decisions come from search data, not generic templates." },
-  { icon: <Globe size={24} />, title: "Local & Global Expertise", desc: "Headquartered in Multan, serving Pakistan and clients in the USA, UK, Canada and Australia." },
+  { icon: <Globe size={24} />, title: "Global Delivery", desc: "Serving businesses in Pakistan, the USA, UK, Canada and Australia, fully online." },
   { icon: <ShieldCheck size={24} />, title: "Transparent Reporting", desc: "Transparent dashboard tracking and monthly reporting — you always know what is being done and why." },
   { icon: <TrendingUp size={24} />, title: "200%+ Organic Growth", desc: "200%+ organic growth as the average client result, built on local SEO, GBP and technical foundations." },
 ];
 const challenges = [
-  { q: "\u201CMy business does not show on Google Maps\u201D", a: "Customers in Multan search nearby, but your listing is buried below competitors in the Local Pack — bleeding potential customers every day." },
+  { q: "\u201CMy business does not show on Google Maps\u201D", a: "Customers search nearby, but your listing is buried below competitors in the Local Pack — losing potential customers every day." },
   { q: "\u201CMy website gets zero traffic from Google\u201D", a: "Your website is invisible in search results while competitors rank for your keywords and take the calls and enquiries." },
   { q: "\u201CI am spending on marketing but seeing no leads\u201D", a: "Budget goes out every month, but rankings, calls and revenue do not move. We diagnose first, then execute." },
 ];
 const industries = [
-  ["Real Estate", "Local landing pages and Maps visibility for property searches in Multan."],
+  ["Real Estate", "Local landing pages and Maps visibility for property searches in your area."],
   ["Healthcare & Clinics", "Patient acquisition through Google Maps ranking and review management."],
   ["Local Services", "Call-driven local SEO for businesses that live on nearby customers."],
   ["Ecommerce", "Technical SEO and product visibility that turns search into sales."],
@@ -66,14 +66,14 @@ const caseStudies = [
   { niche: "Private Dental Clinic · Multan", title: "Private Dental Clinic — 240% Growth in Calls", desc: "Optimized GMB profile structure, resolved duplicate listing issues, and executed a targeted review campaign.", img: "/blog/google-business-profile-optimization.svg", metrics: [["240%", "Call Growth"], ["Top 3", "Local Pack"], ["<15% → Top 3", "Maps Visibility"]] },
 ];
 const detailed = [
-  ["Local SEO & Google Maps Ranking", "When customers in Multan search for your services, do they find you — or your competitors? Our local SEO covers Google Business Profile optimization, local keyword research, citations, reviews and location pages so you dominate the Google Maps 3-Pack and local search results. Not sure where you stand? Start with a free SEO audit."],
+  ["Local SEO & Google Maps Ranking", "When nearby customers search for your services, do they find you — or your competitors? Our local SEO covers Google Business Profile optimization, local keyword research, citations, reviews and location pages so you rank in the Google Maps 3-Pack and local search results. Not sure where you stand? Start with a free SEO audit."],
   ["Google Business Profile Optimization", "Your Google Business Profile is your shop window on Maps. We fix categories, services, photos, posts and review strategy, fight listing spam and duplicates, and keep your profile complete and active so nearby customers call you first."],
   ["Technical SEO & Website Performance", "A slow, poorly structured website loses customers every day. We audit crawlability, indexation, sitemap and robots setup, Core Web Vitals and mobile responsiveness — then fix what actually holds your rankings back."],
   ["Web Design & Development", "Modern, fast, mobile-first websites built with SEO in mind from day one — Next.js and WordPress builds engineered for conversions, speed and search performance."],
   ["Content & Keyword Strategy", "Keyword research based on what your customers actually search, intent-based content and internal linking that builds topical authority and keeps you visible as search evolves."],
 ];
 const audiences = [
-  "Local service businesses in Multan that live on calls and walk-in customers",
+  "Local service businesses that live on calls and walk-in customers",
   "Clinics, real estate and professional services competing in the Google Maps 3-Pack",
   "Ecommerce and WordPress/Next.js websites that need technical SEO foundations",
   "Businesses across Pakistan, and clients in the USA, UK, Canada and Australia",
@@ -83,7 +83,7 @@ const whyList = [
   "200%+ organic growth as the average client result",
   "Local SEO, Google Business Profile and technical SEO under one roof",
   "Direct communication on WhatsApp, Zoom and transparent reporting",
-  "Headquartered in Multan, Pakistan, with global delivery",
+  "Global delivery across Pakistan, the USA, UK, Canada and Australia",
 ];
 const compare = [
   ["Local SEO & Google Maps expertise", "yes", "no"],
@@ -93,21 +93,21 @@ const compare = [
   ["Transparent monthly reporting", "yes", "sometimes"],
   ["No recruitment or training cost", "yes", "no"],
   ["Scales with your growth", "yes", "no"],
-  ["Multan market knowledge", "yes", "yes"],
+  ["Local market knowledge", "yes", "yes"],
 ];
 const processSteps = [
-  ["Step 1 — Deep Local SEO Audit", "We analyze your current rankings, citations, GMB profile and competitor landscape in Multan."],
-  ["Step 2 — Keyword & Market Research", "Identify the highest-value local keywords your Multan customers are searching for."],
-  ["Step 3 — On-Page & Technical Optimization", "Optimize website structure, meta tags and content for local search relevance."],
-  ["Step 4 — Citation & Link Building", "Build authoritative local citations and earn backlinks from relevant Pakistani websites."],
-  ["Step 5 — Monitoring & Reporting", "Track rankings, traffic and leads with transparent monthly reports and strategy adjustments."],
+  ["Step 1 — Free Local SEO Audit", "We review your Google Business Profile, rankings, website and competitors."],
+  ["Step 2 — Keyword & Market Research", "The local searches your customers make, and who currently wins them."],
+  ["Step 3 — Optimization", "Google Business Profile, on-page local SEO, citations and review system."],
+  ["Step 4 — Content & Authority", "Service and location pages and local links that build prominence."],
+  ["Step 5 — Reporting", "Monthly report on rankings, calls and actions, with next steps. No vanity numbers."],
 ];
 const faqs = [
-  ["How long does local SEO take to show results?", "Google Business Profile improvements can show within weeks. Competitive organic rankings generally take three to six months of consistent work. We track leading indicators from day one so you always know where things stand."],
-  ["Do you guarantee #1 ranking on Google Maps?", "No honest specialist can guarantee a permanent #1 position — rankings depend on relevance, distance and prominence. What we guarantee is proven methodology, transparent reporting and work built to last."],
-  ["What is included in the free SEO audit?", "A manual review of your keyword rankings, page speed, technical SEO health and Google Business Profile setup, with a clear, actionable growth roadmap."],
-  ["Do you work with businesses outside Multan?", "Yes. We are headquartered in Multan and serve businesses across Pakistan, plus clients in the USA, UK, Canada and Australia — everything runs online through WhatsApp, Zoom and shared reporting."],
-  ["Can you fix a suspended or duplicate Google Business Profile?", "Yes — profile audits, duplicate listing resolution and Maps spam fighting are part of our Google Business Profile optimization service."],
+  ["How much does local SEO cost?", "At Ahmad Local SEO Expert, packages are $149, $299 and $499 per month with no setup fee. International managed local SEO typically starts around $499–$725/month. See our local SEO packages page for full details."],
+  ["How long does local SEO take?", "Google Business Profile improvements can show within weeks. Competitive rankings generally take three to six months of consistent work. You get a monthly report so you can see movement from the start."],
+  ["Do you guarantee #1 rankings?", "No. No honest agency can guarantee Google rankings, because Google controls the results. What we guarantee is the work itself: an optimized profile, citations, posts, a review system and monthly reporting — all visible to you."],
+  ["Is local SEO worth it for a small business?", "Yes, if customers search for your service near them. Local SEO puts your business in Google Maps and the Local Pack, where nearby customers call and visit. Our Basic package at $149/month is built for small businesses."],
+  ["What is included in a local SEO package?", "Google Business Profile optimization and posts, local citations, review management, on-page local SEO and a monthly performance report. Higher packages add more keywords, geo-grid tracking, technical SEO and local link building."],
 ];
 const blogPosts = [
   { title: "What Is Local SEO? A Beginner's Guide to Ranking in Google Maps", desc: "Learn what local SEO is, how it works, and why every business needs Google Maps optimization to attract customers.", date: "August 20, 2026", readTime: "8 min read", path: "/blog/what-is-local-seo", image: "/blog/what-is-local-seo.svg" },
@@ -138,18 +138,18 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="hero-grid">
           <div>
-            <div className="hero-badge"><i /><span>Premium SEO Agency · Multan, Pakistan</span></div>
-            <h1>Local SEO Expert in Multan – Dominate Your Market with <em>Precision SEO</em></h1>
-            <p className="hero-desc">Double your organic leads and traffic. I help local businesses in Multan and across Pakistan rank on the first page of Google through professional Local SEO services and Google Business Profile optimization.</p>
+            <div className="hero-badge"><i /><span>Premium SEO Agency</span></div>
+            <h1>Local SEO Services That Turn Google Searches Into <em>Calls</em></h1>
+            <p className="hero-desc">Ahmad Local SEO Expert helps small businesses rank in Google Maps and local search — with Google Business Profile optimization, citations, reviews and clear monthly reporting. Packages start at $149/month with no setup fee.</p>
             <div className="hero-buttons">
               <Link href="/seo-audit" className="btn-white btn">Get Your Free SEO Audit <ArrowRight size={16} /></Link>
-              <Link href="/services" className="btn-ghost">Explore Services</Link>
+              <Link href="/packages" className="btn-ghost">View Local SEO Packages</Link>
             </div>
             <div className="hero-review">
               <div className="hero-avatars">{["TN", "UN", "ZR", "SA"].map((a) => <span className="hero-avatar" key={a}>{a}</span>)}</div>
               <div>
                 <div><span className="review-stars">★★★★★</span><span className="review-score">5.0</span></div>
-                <div className="review-text">Certified Google SEO Expert · Google &amp; Semrush Accredited</div>
+                <div className="review-text">Certified SEO Expert · Google &amp; Semrush Accredited · Rated 5.0 on Google</div>
               </div>
             </div>
           </div>
@@ -157,10 +157,10 @@ export default function Home() {
             <div className="hero-circle"><div>
               <MapPin className="big" size={92} />
               <h3>Local Rank Tracker</h3>
-              <p>Google Maps · Multan, PK</p>
+              <p>Google Maps · Local Search</p>
             </div></div>
             <div className="float-chip" style={{ top: 36, left: 6 }}><TrendingUp size={18} color="#EA580C" /><span>200%+ Growth<small>Average Client Result</small></span></div>
-            <div className="float-chip" style={{ bottom: 52, right: 0, animationDelay: "1.2s" }}><Star size={18} color="#EA580C" /><span>SEO Expert in Multan<small>Ranking #1</small></span></div>
+            <div className="float-chip" style={{ bottom: 52, right: 0, animationDelay: "1.2s" }}><Star size={18} color="#EA580C" /><span>Local SEO Services<small>Ranking #1</small></span></div>
             <div className="float-chip" style={{ bottom: 8, left: 40, animationDelay: "2s" }}><ShieldCheck size={18} color="#EA580C" /><span>Certified SEO Expert<small>Google &amp; Semrush Accredited</small></span></div>
           </div>
         </div>
@@ -168,6 +168,18 @@ export default function Home() {
           {["Google", "Semrush", "WordPress", "Next.js", "WooCommerce", "Google Maps"].map((p) => <span className="partner-item" key={p}>{p}</span>)}
         </div></div>
       </section>
+
+      {/* QUICK ANSWER + INTRO */}
+      <section><div className="wrap">
+        <div className="panel">
+          <h2 style={{ fontSize: 26, marginTop: 0 }}>What does Ahmad Local SEO Expert do?</h2>
+          <p className="lead" style={{ maxWidth: "none" }}>We provide local SEO services for small businesses: Google Business Profile optimization and management, Google Maps ranking work, local citations, review management and on-page local SEO. Monthly packages are $149, $299 and $499 with no setup fee, and every package starts with a free local SEO audit.</p>
+        </div>
+        <div style={{ marginTop: 44 }}>
+          <Head eyebrow="Local SEO Explained" title="What Is Local SEO and Why Does Your Business Need It?"
+            lead="Local SEO is how your business shows up when nearby customers search on Google — in Google Maps, the Local Pack and local search results. When someone searches for a service near them, Google shows businesses based on relevance, distance and prominence. Our local SEO services improve the parts you can control: your Google Business Profile, your website's local pages, your citations and your reviews — so more of those searches turn into calls, direction requests and customers." />
+        </div>
+      </div></section>
 
       {/* STATS */}
       <section className="stats-section"><div className="wrap">
@@ -186,8 +198,8 @@ export default function Home() {
 
       {/* 1 EXPERTISE */}
       <section id="services"><div className="wrap">
-        <Head n="1" eyebrow="Our Expertise" title="Our Proficiency in Local SEO & Online Marketing"
-          lead="Ahmad Local SEO Expert brings together SEO expertise, data-driven strategy and technical execution — helping businesses in Multan and across Pakistan grow online and turn visibility into measurable revenue." />
+        <Head n="1" eyebrow="Our Expertise" title="Our Local SEO Services"
+          lead="Local SEO services for small businesses, built around Google Business Profile optimization, Google Maps ranking, citations and reviews — with clear monthly reporting." />
         <div className="grid3">
           {services.map((s) => (
             <article className="svc-card" key={s.title}>
@@ -207,8 +219,8 @@ export default function Home() {
 
       {/* 2 WHY CHOOSE */}
       <section className="tint"><div className="wrap">
-        <Head n="2" eyebrow="Why Choose Us" title="Why Choose Ahmad Local SEO Expert as Your SEO Partner?"
-          lead="Choosing the right local SEO expert in Multan can make or break your online growth. We diagnose first, strategise second, and deliver measurable outcomes." />
+        <Head n="2" eyebrow="Why Choose Us" title="Why Businesses Choose Ahmad Local SEO Expert"
+          lead="Certified, data-driven local SEO with diagnosis first and honest expectations — no ranking guarantees, just visible work and monthly reporting." />
         <div className="grid4">
           {whyCards.map((c) => (<div className="card" key={c.title}><div className="icon">{c.icon}</div><h3>{c.title}</h3><p>{c.desc}</p></div>))}
         </div>
@@ -228,7 +240,7 @@ export default function Home() {
 
       {/* 3 BENEFITS */}
       <section><div className="wrap">
-        <Head n="3" eyebrow="Benefits" title="Benefits of Choosing a Reliable Local SEO Expert in Multan"
+        <Head n="3" eyebrow="Benefits" title="Benefits of Choosing a Reliable Local SEO Expert"
           lead="When you partner with Ahmad Local SEO Expert, you gain a strategic growth partner invested in your long-term success — not just a vendor who sends monthly reports." />
         <div className="grid3">
           {benefits.map((b) => (<div className="card" key={b.title}><div className="icon">{b.icon}</div><h3>{b.title}</h3><p>{b.desc}</p></div>))}
@@ -247,7 +259,7 @@ export default function Home() {
       {/* 5 INDUSTRIES */}
       <section><div className="wrap">
         <Head n="5" eyebrow="Industries We Serve" title="Local SEO for Every Industry"
-          lead="Whether you are a local business in Multan, an ecommerce brand, or a service provider — we have a proven playbook to grow your specific business model." />
+          lead="Whether you are a local service business, an ecommerce brand, or a professional service provider — we have a proven playbook to grow your specific business model." />
         <div className="grid4">
           {industries.map(([t, d]) => (<div className="card" key={t}><h3 style={{ marginTop: 0 }}>{t}</h3><p>{d}</p></div>))}
         </div>
@@ -266,7 +278,7 @@ export default function Home() {
       {/* 7 START */}
       <section><div className="wrap">
         <Head n="7" eyebrow="Start Your Project" title="Why Choose Ahmad Local SEO Expert for Your Next Project?"
-          lead="Whether you are launching a new business, scaling an existing brand, or fixing a broken Google listing — here is what makes us the preferred local SEO partner in Multan." />
+          lead="Whether you are launching a new business, scaling an existing brand, or fixing a broken Google listing — here is what makes us a trusted local SEO partner." />
         <ul className="tick" style={{ gridTemplateColumns: "1fr 1fr", display: "grid" }}>
           {whyList.map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
         </ul>
@@ -276,7 +288,7 @@ export default function Home() {
         </div>
         <div className="cta-band" style={{ marginTop: 44 }}>
           <div><h2>Ready to grow your business online?</h2>
-          <p>Join businesses across Multan and Pakistan who trust Ahmad Local SEO Expert for local search growth. Start with a free audit — before you pay anything.</p></div>
+          <p>Tell us about your business and website. We will review your Google Business Profile, rankings and website, and send a clear, actionable plan — before you pay anything.</p></div>
           <Link href="/seo-audit" className="btn-white btn">Claim Your Free SEO Audit <ArrowRight size={16} /></Link>
         </div>
       </div></section>
@@ -301,8 +313,8 @@ export default function Home() {
 
       {/* AGENCY INTRO + DETAILED SERVICES */}
       <section><div className="wrap">
-        <Head eyebrow="Premium SEO Agency" title="Pakistan's Growth-Focused Local SEO Agency"
-          lead="Where Brands Meet Growth. Ahmad Local SEO Expert is headquartered in Multan, Pakistan, with global delivery capabilities — over 51 integrated service specializations spanning SEO, design, development & paid ads, with direct client communication via Zoom, WhatsApp and transparent dashboard tracking." />
+        <Head eyebrow="Premium SEO Agency" title="A Growth-Focused Local SEO Agency"
+          lead="Where Brands Meet Growth. Ahmad Local SEO Expert delivers local SEO services globally — Google Business Profile optimization, Google Maps ranking, citations, reviews and technical SEO — with direct client communication via Zoom, WhatsApp and transparent monthly reporting." />
         <h3 style={{ fontSize: 28, margin: "48px 0 6px" }}>Local SEO Services That Drive Real Business Results</h3>
         <p className="lead">Every service we offer is tied to one outcome: growth. Not just traffic, not just impressions — actual growth in enquiries, leads and revenue.</p>
         <div style={{ marginTop: 20 }}>
@@ -319,7 +331,7 @@ export default function Home() {
         <div className="split" style={{ alignItems: "start" }}>
           <div><Head eyebrow="Who We Work With" title="Built for Businesses That Depend on Local Customers" />
             <ul className="tick">{audiences.map((a) => <li key={a}><Check size={17} color="#EA580C" />{a}</li>)}</ul></div>
-          <div><Head eyebrow="Why Choose Us" title="Why Businesses in Pakistan Choose Ahmad Local SEO Expert" />
+          <div><Head eyebrow="Why Choose Us" title="Why Businesses Choose Ahmad Local SEO Expert" />
             <ul className="tick">{whyList.map((a) => <li key={a}><Star size={17} color="#EA580C" />{a}</li>)}</ul></div>
         </div>
         <h3 style={{ fontSize: 28, margin: "56px 0 0" }}>Premium SEO Agency vs. Managing SEO In-House</h3>
@@ -335,12 +347,34 @@ export default function Home() {
 
       {/* PROCESS */}
       <section><div className="wrap">
-        <Head eyebrow="How We Work" title="Our Working Process"
-          lead="A proven 5-step framework to take your Multan business from invisible to #1 on Google." />
+        <Head eyebrow="How We Work" title="How Our Local SEO Process Works"
+          lead="A proven 5-step framework: audit, research, optimization, authority and monthly reporting." />
         <div style={{ marginTop: 16 }}>
           {processSteps.map(([t, d], i) => (
             <div className="svc-row" key={t}><div className="num">{String(i + 1).padStart(2, "0")}</div>
               <div><h3>{t}</h3><p>{d}</p></div></div>))}
+        </div>
+      </div></section>
+
+      {/* PACKAGES TEASER */}
+      <section><div className="wrap">
+        <Head eyebrow="Local SEO Packages" title="Local SEO Packages From $149/Month"
+          lead="Transparent pricing, no setup fee. For comparison, international managed local SEO typically starts around $499–$725/month." />
+        <div className="grid3" style={{ marginTop: 36 }}>
+          {[
+            ["Basic", "$149/month", "Google Business Profile optimization, GBP posts, citations and a monthly performance report.", false],
+            ["Standard", "$299/month", "Everything in Basic, more keywords tracked, review system and geo-grid rank tracking.", true],
+            ["Premium", "$499/month", "Everything in Standard, technical SEO, schema, local link building and a monthly strategy call.", false],
+          ].map(([name, price, desc, popular]) => (
+            <div className="card" key={name}>
+              {popular ? <div className="eyebrow" style={{ marginBottom: 8 }}>Most Popular</div> : null}
+              <h3 style={{ marginTop: 0 }}>{name}</h3>
+              <div className="stats-number" style={{ fontSize: 34 }}>{price}</div>
+              <p>{desc}</p>
+            </div>))}
+        </div>
+        <div style={{ marginTop: 36 }}>
+          <Link href="/packages" className="btn">Compare Local SEO Packages <ArrowRight size={16} /></Link>
         </div>
       </div></section>
 
@@ -362,14 +396,14 @@ export default function Home() {
 
       {/* 9 FAQ + AUDIT FORM */}
       <section id="contact"><div className="wrap">
-        <Head n="9" eyebrow="FAQs" title="Common Questions About Local SEO in Pakistan" />
+        <Head n="9" eyebrow="FAQs" title="Local SEO Questions, Answered" />
         <div style={{ marginTop: 36, maxWidth: 920 }}>
           {faqs.map(([q, a]) => (<details className="faq" key={q}><summary>{q}</summary><p>{a}</p></details>))}
         </div>
         <div className="split" style={{ marginTop: 64, alignItems: "start" }}>
           <div>
-            <Head eyebrow="Get Free Audit Now" title="Claim Your Free SEO Audit Consultation"
-              lead="Fill out the form with details of your business and website. I will manually review your site speed, keyword rankings and Google Business Profile setup to provide a free actionable growth roadmap." />
+            <Head eyebrow="Get Free Audit Now" title="Get Your Free Local SEO Audit"
+              lead="Tell us about your business and website. We will review your Google Business Profile, rankings and website, and send a clear, actionable plan — before you pay anything." />
             <div style={{ marginTop: 28 }}>
               <div className="contact-card"><div className="icon"><Phone size={22} /></div><div><h3>Phone Number</h3><p><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></p></div></div>
               <div className="contact-card"><div className="icon"><Mail size={22} /></div><div><h3>Email Address</h3><p>musk01615@gmail.com</p></div></div>

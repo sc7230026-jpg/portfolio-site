@@ -113,7 +113,7 @@ export const allServices = [
     category: "seo-local-seo",
     title: "Google Business Profile Optimization",
     heroBadge: "Google Maps Optimization & Reputation",
-    metaTitle: "Google Business Profile Optimization | Ahmad Local SEO",
+    metaTitle: "Google Business Profile Optimization & Management",
     metaDescription: "Expert Google Business Profile (GBP) optimization and management services. Boost Google Maps ranking, acquire 5-star reviews, and fight spam listings.",
     shortDesc: "Audit, verify, rank, and manage your Google Business Profile for maximum local calls.",
     headline: "Transform Your Google Business Profile Into a 24/7 Lead Machine",
@@ -145,6 +145,8 @@ export const allServices = [
       { step: "04", title: "Ongoing Weekly Management", desc: "We publish weekly Google Posts, monitor Q&A sections, fight spam competitors, and track metrics." }
     ],
     faqs: [
+      { q: "What is Google Business Profile optimization?", a: "Google Business Profile optimization is the setup and improvement of your free Google listing: correct primary and secondary categories, services, description, photos, hours and attributes, so Google can match your business to relevant local searches and Maps results. Management is the ongoing part: weekly posts, Q&A monitoring, review replies and spam fighting." },
+      { q: "How much does GBP management cost?", a: "At Ahmad Local SEO Expert, Google Business Profile optimization and management are included in monthly local SEO packages starting at $149 per month, with Standard at $299 and Premium at $499 and no setup fee. Full details are on the Packages page (/packages)." },
       { q: "Why is primary category selection so critical for GBP?", a: "Your primary category is the single strongest ranking signal in Google's local algorithm. Choosing the exact category that matches user intent often results in an immediate visibility spike." },
       { q: "How do you help get more 5-star Google reviews?", a: "We provide proven review request templates, direct short-link QR codes, and SMS/email workflows that make it effortless for your satisfied customers to leave glowing feedback." }
     ]

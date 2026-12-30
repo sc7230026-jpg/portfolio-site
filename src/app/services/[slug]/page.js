@@ -87,18 +87,35 @@ export default async function ServiceDetailPage({ params }) {
     "@type": "Service",
     name: service.title,
     description: service.shortDesc,
-    provider: {
-      "@type": "ProfessionalService",
-      name: "Ahmad Local SEO Expert",
-      telephone: "+923196902479",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Multan",
-        postalCode: "60000",
-        addressCountry: "PK",
-      },
-    },
-    areaServed: ["US", "GB", "CA", "AU", "PK"],
+    provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+    areaServed: [
+      { "@type": "Country", name: "Pakistan" },
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Canada" },
+      { "@type": "Country", name: "Australia" },
+    ],
+    url: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+  };
+
+  // Answer-first summaries, hand-written per core local SEO service only
+  // (research 30 Dec 2026). Non-local services get no box: the $149
+  // package price does not apply to web design or ads.
+  const quickAnswers = {
+    "local-seo": "Ahmad Local SEO Expert provides local SEO services for small business owners who need nearby customers to find them on Google. The work covers Google Business Profile optimization, local keyword research, citations and reviews, and acts as a Google Maps ranking service aimed at the Local 3-Pack. Monthly packages start at $149 with no setup fee; see the Packages page for details.",
+    "google-business-profile": "Google Business Profile optimization and ongoing GBP management by Ahmad Local SEO Expert: categories, services, photos, posts, Q&A and review replies are set up and maintained so your profile competes in Google Maps results. GBP work is included in monthly local SEO packages starting at $149 with no setup fee.",
+    "local-citations": "Local citations are directory listings that repeat your business name, address and phone number consistently, which supports Google Maps and local pack visibility. Ahmad Local SEO Expert builds and cleans up citations as part of monthly local SEO packages starting at $149 with no setup fee.",
+    "seo-audit": "An SEO audit is a diagnostic review of your website, Google Business Profile, citations and competitors, ending in a prioritized list of fixes. Ahmad Local SEO Expert offers a free SEO audit before any package is recommended, so you see the problems and the plan first.",
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
+      { "@type": "ListItem", position: 2, name: "Services", item: "https://ahmad-local-seo-expert.vercel.app/services" },
+      { "@type": "ListItem", position: 3, name: service.title, item: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}` },
+    ],
   };
 
   return (
@@ -111,6 +128,10 @@ export default async function ServiceDetailPage({ params }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* ── Hero Section ── */}
@@ -153,6 +174,14 @@ export default async function ServiceDetailPage({ params }) {
           <p style={{ fontSize: "1.2rem", lineHeight: "1.7", color: "var(--text-muted)", marginBottom: "35px", maxWidth: "880px" }}>
             {service.subheadline}
           </p>
+
+          {quickAnswers[service.slug] ? (
+            <div style={{ background: "#FFFFFF", border: "1px solid rgba(0, 48, 96, 0.12)", borderLeft: "4px solid var(--btn-orange, #FE7804)", borderRadius: "12px", padding: "18px 22px", marginBottom: "35px", maxWidth: "880px" }}>
+              <p style={{ margin: 0, lineHeight: "1.75", color: "var(--dark-navy)" }}>
+                <strong>Quick answer:</strong> {quickAnswers[service.slug]}
+              </p>
+            </div>
+          ) : null}
 
           <div style={{ display: "flex", gap: "15px", flexWrap: "wrap", alignItems: "center" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 32px" }}>

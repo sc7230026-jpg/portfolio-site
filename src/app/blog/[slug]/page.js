@@ -237,15 +237,19 @@ export default async function BlogPostPage({ params }) {
     description: post.excerpt,
     author: {
       "@type": "Person",
-      name: post.author,
-      url: "https://ahmad-local-seo-expert.vercel.app",
+      "@id": "https://ahmad-local-seo-expert.vercel.app/#ahmad",
+      name: "Ahmad",
+      jobTitle: "Local SEO Expert",
+      url: "https://ahmad-local-seo-expert.vercel.app/about",
+      worksFor: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" }
     },
     publisher: {
       "@type": "Organization",
+      "@id": "https://ahmad-local-seo-expert.vercel.app/#organization",
       name: "Ahmad Local SEO Expert",
       logo: {
         "@type": "ImageObject",
-        url: "https://ahmad-local-seo-expert.vercel.app/favicon.ico",
+        url: "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
       },
     },
     image: `https://ahmad-local-seo-expert.vercel.app${post.image}`,
