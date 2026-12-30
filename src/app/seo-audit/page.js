@@ -5,16 +5,66 @@ import { useState } from "react";
 import { Search, ArrowRight, CheckCircle, Shield, Zap, Globe, Phone, MessageSquare, MapPin, Star, Link2, Target } from "lucide-react";
 import StructureTail from "@/components/StructureSections";
 import FaqSection from "@/components/FaqSection";
+import { validateAuditStep1, validateAuditForm, submitLead, mailtoFallback } from "@/lib/leadForm";
+
+const SUBJECT = "New free local SEO audit request — Ahmad Local SEO Expert website";
 
 export default function SeoAudit() {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState({ url: "", category: "", name: "", email: "", phone: "" });
+  const [honeypot, setHoneypot] = useState("");
+  const [fieldErrors, setFieldErrors] = useState({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState(false);
 
-  const handleSubmit = (e) => {
+  const updateField = (field, value) => {
+    setFormData({ ...formData, [field]: value });
+    setFieldErrors({ ...fieldErrors, [field]: undefined });
+    setSubmitError(false);
+  };
+
+  const leadFields = (values) => ({
+    Name: values.name,
+    Email: values.email,
+    "Phone / WhatsApp": values.phone || "Not provided",
+    "Website URL": values.url,
+    "Business Category": values.category,
+    Source: "Free SEO audit page form",
+  });
+
+  const handleNextStep = () => {
+    const { errors, isValid } = validateAuditStep1(formData);
+    setFieldErrors(errors);
+    if (isValid) setStep(2);
+  };
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 5000);
+    const { errors, values, isValid } = validateAuditForm(formData);
+    setFieldErrors(errors);
+    if (!isValid) {
+      if (errors.url || errors.category) setStep(1);
+      return;
+    }
+    setIsSubmitting(true);
+    setSubmitError(false);
+    try {
+      await submitLead({ subject: SUBJECT, fields: leadFields(values), honeypot });
+      setSubmitted(true);
+    } catch {
+      setSubmitError(true);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  const resetForm = () => {
+    setFormData({ url: "", category: "", name: "", email: "", phone: "" });
+    setFieldErrors({});
+    setStep(1);
+    setSubmitted(false);
+    setSubmitError(false);
   };
 
   const auditChecks = [
@@ -129,10 +179,11 @@ export default function SeoAudit() {
                 <div style={{ textAlign: "center", padding: "40px 0" }}>
                   <CheckCircle size={60} style={{ color: "var(--primary)", marginBottom: "20px" }} />
                   <h3 style={{ fontSize: "1.5rem", marginBottom: "10px" }}>Audit Request Received!</h3>
-                  <p style={{ color: "var(--text-muted)" }}>We will review your business manually and send your free local SEO audit report by email within 24 hours. Please check your inbox.</p>
+                  <p style={{ color: "var(--text-muted)", marginBottom: "25px" }}>We will review your business manually and send your free local SEO audit report by email within 24 hours. Please check your inbox.</p>
+                  <button type="button" onClick={resetForm} className="btn btn-outline" style={{ justifyContent: "center" }}>Send Another Request</button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit}>
+                <form onSubmit={handleSubmit} noValidate>
                   <h3 style={{ fontSize: "1.3rem", marginBottom: "5px" }}>Request Your Free Local SEO Audit</h3>
                   <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", marginBottom: "25px" }}>Step {step} of 2</p>
 
@@ -145,14 +196,16 @@ export default function SeoAudit() {
                     <>
                       <div className="form-group">
                         <label style={{ display: "block", marginBottom: "8px", fontWeight: "600", fontSize: "0.9rem" }}>Website URL *</label>
-                        <input type="url" placeholder="https://yourwebsite.com" required value={formData.url} onChange={(e) => setFormData({ ...formData, url: e.target.value })} />
+                        <input type="url" name="url" placeholder="https://yourwebsite.com" required aria-invalid={Boolean(fieldErrors.url)} value={formData.url} onChange={(e) => updateField("url", e.target.value)} />
+                        {fieldErrors.url && <p role="alert" style={{ color: "#C2410C", fontSize: "0.85rem", marginTop: "8px" }}>{fieldErrors.url}</p>}
                       </div>
                       <div className="form-group">
                         <label style={{ display: "block", marginBottom: "8px", fontWeight: "600", fontSize: "0.9rem" }}>Business Category *</label>
-                        <input type="text" placeholder="e.g., Real Estate, Restaurant, Clinic" required value={formData.category} onChange={(e) => setFormData({ ...formData, category: e.target.value })} />
+                        <input type="text" name="category" placeholder="e.g., Real Estate, Restaurant, Clinic" required aria-invalid={Boolean(fieldErrors.category)} value={formData.category} onChange={(e) => updateField("category", e.target.value)} />
+                        {fieldErrors.category && <p role="alert" style={{ color: "#C2410C", fontSize: "0.85rem", marginTop: "8px" }}>{fieldErrors.category}</p>}
                         <p style={{ color: "var(--text-muted)", fontSize: "0.85rem", marginTop: "8px", lineHeight: "1.6" }}>Your category helps us compare you with the right local competitors.</p>
                       </div>
-                      <button type="button" onClick={() => setStep(2)} className="btn btn-primary" style={{ width: "100%", justifyContent: "center" }}>
+                      <button type="button" onClick={handleNextStep} className="btn btn-primary" style={{ width: "100%", justifyContent: "center" }}>
                         Next Step <ArrowRight size={18} />
                       </button>
                     </>
@@ -162,19 +215,31 @@ export default function SeoAudit() {
                     <>
                       <div className="form-group">
                         <label style={{ display: "block", marginBottom: "8px", fontWeight: "600", fontSize: "0.9rem" }}>Your Name *</label>
-                        <input type="text" placeholder="Full Name" required value={formData.name} onChange={(e) => setFormData({ ...formData, name: e.target.value })} />
+                        <input type="text" name="name" autoComplete="name" placeholder="Full Name" required aria-invalid={Boolean(fieldErrors.name)} value={formData.name} onChange={(e) => updateField("name", e.target.value)} />
+                        {fieldErrors.name && <p role="alert" style={{ color: "#C2410C", fontSize: "0.85rem", marginTop: "8px" }}>{fieldErrors.name}</p>}
                       </div>
                       <div className="form-group">
                         <label style={{ display: "block", marginBottom: "8px", fontWeight: "600", fontSize: "0.9rem" }}>Email Address *</label>
-                        <input type="email" placeholder="you@example.com" required value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} />
+                        <input type="email" name="email" autoComplete="email" placeholder="you@example.com" required aria-invalid={Boolean(fieldErrors.email)} value={formData.email} onChange={(e) => updateField("email", e.target.value)} />
+                        {fieldErrors.email && <p role="alert" style={{ color: "#C2410C", fontSize: "0.85rem", marginTop: "8px" }}>{fieldErrors.email}</p>}
                       </div>
                       <div className="form-group">
                         <label style={{ display: "block", marginBottom: "8px", fontWeight: "600", fontSize: "0.9rem" }}>Phone / WhatsApp (Optional)</label>
-                        <input type="tel" placeholder="03XXXXXXXXX" value={formData.phone} onChange={(e) => setFormData({ ...formData, phone: e.target.value })} />
+                        <input type="tel" name="phone" autoComplete="tel" placeholder="03XXXXXXXXX" aria-invalid={Boolean(fieldErrors.phone)} value={formData.phone} onChange={(e) => updateField("phone", e.target.value)} />
+                        {fieldErrors.phone && <p role="alert" style={{ color: "#C2410C", fontSize: "0.85rem", marginTop: "8px" }}>{fieldErrors.phone}</p>}
                       </div>
+                      {/* Honeypot: hidden from people, bots that fill it are dropped. */}
+                      <input type="text" name="_honey" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", opacity: 0 }} />
+                      {submitError && (
+                        <p role="alert" style={{ color: "#C2410C", fontSize: "0.9rem", lineHeight: "1.6", marginBottom: "16px" }}>
+                          Sorry, your audit request could not be sent just now. Please try again, or{" "}
+                          <a href={mailtoFallback(SUBJECT, leadFields(validateAuditForm(formData).values))} style={{ color: "#EA580C", fontWeight: 700 }}>send it by email instead</a>{" "}
+                          or message us on <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" style={{ color: "#EA580C", fontWeight: 700 }}>WhatsApp</a>.
+                        </p>
+                      )}
                       <div style={{ display: "flex", gap: "10px" }}>
-                        <button type="button" onClick={() => setStep(1)} className="btn btn-outline" style={{ flex: 1, justifyContent: "center" }}>Back</button>
-                        <button type="submit" className="btn btn-primary" style={{ flex: 2, justifyContent: "center" }}>Get My Free Audit Report</button>
+                        <button type="button" onClick={() => setStep(1)} className="btn btn-outline" style={{ flex: 1, justifyContent: "center" }} disabled={isSubmitting}>Back</button>
+                        <button type="submit" className="btn btn-primary" style={{ flex: 2, justifyContent: "center" }} disabled={isSubmitting}>{isSubmitting ? "Sending..." : "Get My Free Audit Report"}</button>
                       </div>
                     </>
                   )}

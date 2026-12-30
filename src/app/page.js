@@ -4,7 +4,10 @@ import { useState } from "react";
 import { ArrowRight, Check, X, Star, MapPin, Search, TrendingUp, ShieldCheck, Users, BarChart3, Target, Globe, Award, Phone, Mail, MessageSquare, BookOpen, Minus } from "lucide-react";
 import CountUp from "@/components/CountUp";
 import GoogleReviews from "@/components/GoogleReviews";
+import { validateContactForm, submitLead, mailtoFallback } from "@/lib/leadForm";
 import "./cnx.css";
+
+const HOME_SUBJECT = "New enquiry from homepage form — Ahmad Local SEO Expert website";
 
 const services = [
   { title: "Local SEO Services", desc: "Keyword research, on-page local SEO, location and service pages, and internal linking so your website ranks for the searches your customers actually make.", path: "/services/local-seo", img: "/blog/what-is-local-seo.svg", tags: ["Maps 3-Pack", "Local Schema", "Citations"] },
@@ -125,12 +128,40 @@ function Head({ n, eyebrow, title, lead }) {
 
 export default function Home() {
   const [formState, setFormState] = useState({ name: "", email: "", phone: "", service: "", message: "" });
+  const [honeypot, setHoneypot] = useState("");
+  const [fieldErrors, setFieldErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
-  const handleSubmit = (e) => {
-    e.preventDefault(); setIsSubmitting(true);
-    setTimeout(() => { setIsSubmitting(false); setSubmitSuccess(true); setFormState({ name: "", email: "", phone: "", service: "", message: "" });
-      setTimeout(() => setSubmitSuccess(false), 4000); }, 1500);
+  const [submitError, setSubmitError] = useState(false);
+  const updateField = (field, value) => {
+    setFormState({ ...formState, [field]: value });
+    setFieldErrors({ ...fieldErrors, [field]: undefined });
+    setSubmitError(false);
+  };
+  const leadFields = (values) => ({
+    Name: values.name,
+    Email: values.email,
+    "Phone / WhatsApp": values.phone || "Not provided",
+    "Service Needed": values.service || "Not selected",
+    Message: values.message,
+    Source: "Homepage form",
+  });
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const { errors, values, isValid } = validateContactForm(formState);
+    setFieldErrors(errors);
+    if (!isValid) return;
+    setIsSubmitting(true);
+    setSubmitError(false);
+    try {
+      await submitLead({ subject: HOME_SUBJECT, fields: leadFields(values), honeypot });
+      setSubmitSuccess(true);
+      setFormState({ name: "", email: "", phone: "", service: "", message: "" });
+    } catch {
+      setSubmitError(true);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
   return (
     <main className="cnx">
@@ -411,21 +442,34 @@ export default function Home() {
             </div>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line"><MessageSquare size={16} /> Chat on WhatsApp Now</a>
           </div>
-          <form className="form" onSubmit={handleSubmit}>
-            {submitSuccess ? <p style={{ color: "#EA580C", fontWeight: 700 }}>Thank you! Your request has been received. We will contact you shortly.</p> : (<>
+          <form className="form" onSubmit={handleSubmit} noValidate>
+            {submitSuccess ? (<>
+              <p role="status" style={{ color: "#EA580C", fontWeight: 700 }}>Thank you! Your request has been received. We will contact you shortly.</p>
+              <button type="button" className="btn-line" style={{ marginTop: 16 }} onClick={() => setSubmitSuccess(false)}>Send Another Message</button>
+            </>) : (<>
               <div className="form-grid">
-                <div><label>Your Name</label><input required placeholder="Name" value={formState.name} onChange={(e) => setFormState({ ...formState, name: e.target.value })} /></div>
-                <div><label>Email Address</label><input required type="email" placeholder="Email" value={formState.email} onChange={(e) => setFormState({ ...formState, email: e.target.value })} /></div>
-                <div><label>Phone Number</label><input placeholder="+92 ..." value={formState.phone} onChange={(e) => setFormState({ ...formState, phone: e.target.value })} /></div>
+                <div><label>Your Name</label><input required name="name" autoComplete="name" placeholder="Name" aria-invalid={Boolean(fieldErrors.name)} value={formState.name} onChange={(e) => updateField("name", e.target.value)} />{fieldErrors.name && <p role="alert" style={{ color: "#C2410C", fontSize: 13, margin: "-8px 0 12px" }}>{fieldErrors.name}</p>}</div>
+                <div><label>Email Address</label><input required type="email" name="email" autoComplete="email" placeholder="Email" aria-invalid={Boolean(fieldErrors.email)} value={formState.email} onChange={(e) => updateField("email", e.target.value)} />{fieldErrors.email && <p role="alert" style={{ color: "#C2410C", fontSize: 13, margin: "-8px 0 12px" }}>{fieldErrors.email}</p>}</div>
+                <div><label>Phone Number</label><input name="phone" autoComplete="tel" placeholder="+92 ..." aria-invalid={Boolean(fieldErrors.phone)} value={formState.phone} onChange={(e) => updateField("phone", e.target.value)} />{fieldErrors.phone && <p role="alert" style={{ color: "#C2410C", fontSize: 13, margin: "-8px 0 12px" }}>{fieldErrors.phone}</p>}</div>
                 <div><label>Service Needed</label>
-                  <select value={formState.service} onChange={(e) => setFormState({ ...formState, service: e.target.value })}>
+                  <select name="service" value={formState.service} onChange={(e) => updateField("service", e.target.value)}>
                     <option value="">Select a service</option>
                     <option>Local SEO Services</option><option>Google Business Profile Optimization</option>
                     <option>Technical SEO</option><option>Web Design & Development</option><option>Full SEO Strategy</option>
                   </select></div>
               </div>
               <label>Your Message</label>
-              <textarea required rows={4} placeholder="Describe your business and website URL" value={formState.message} onChange={(e) => setFormState({ ...formState, message: e.target.value })} />
+              <textarea required name="message" rows={4} placeholder="Describe your business and website URL" aria-invalid={Boolean(fieldErrors.message)} value={formState.message} onChange={(e) => updateField("message", e.target.value)} />
+              {fieldErrors.message && <p role="alert" style={{ color: "#C2410C", fontSize: 13, margin: "-8px 0 12px" }}>{fieldErrors.message}</p>}
+              {/* Honeypot: hidden from people, bots that fill it are dropped. */}
+              <input type="text" name="_honey" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", opacity: 0 }} />
+              {submitError && (
+                <p role="alert" style={{ color: "#C2410C", fontSize: 14, lineHeight: 1.6, marginBottom: 14 }}>
+                  Sorry, your message could not be sent just now. Please try again, or{" "}
+                  <a href={mailtoFallback(HOME_SUBJECT, leadFields(validateContactForm(formState).values))} style={{ color: "#EA580C", fontWeight: 700 }}>send it by email instead</a>{" "}
+                  or message us on <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" style={{ color: "#EA580C", fontWeight: 700 }}>WhatsApp</a>.
+                </p>
+              )}
               <button type="submit" className="btn" style={{ width: "100%", justifyContent: "center" }} disabled={isSubmitting}>{isSubmitting ? "Sending..." : "Send Message"}</button>
             </>)}
           </form>
