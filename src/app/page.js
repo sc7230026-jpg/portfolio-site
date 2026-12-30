@@ -57,7 +57,7 @@ const awards = [
   ["#1 Rankings", "Proven track record ranking #1 in high-density competitive markets."],
 ];
 const startSteps = [
-  ["Book Your Free SEO Audit", "Fill in the quick form. We review your rankings, site speed, technical health and Google Business Profile before your call."],
+  ["Book Your Free SEO Audit", "Fill in the quick form. We review your rankings, site speed, technical health and Google Business Profile and deliver your audit within 24 hours."],
   ["Receive Your Growth Roadmap", "A clear local SEO plan with priorities, keywords and a realistic timeline — built for your business, not a generic package."],
   ["We Execute & Scale Together", "Execution with transparent reporting. As results compound, we scale what works and optimise continuously."],
 ];
@@ -173,7 +173,7 @@ export default function Home() {
       <section><div className="wrap">
         <div className="panel">
           <h2 style={{ fontSize: 26, marginTop: 0 }}>What does Ahmad Local SEO Expert do?</h2>
-          <p className="lead" style={{ maxWidth: "none" }}>We provide local SEO services for small businesses: Google Business Profile optimization and management, Google Maps ranking work, local citations, review management and on-page local SEO. Monthly packages are $149, $299 and $499 with no setup fee, and every package starts with a free local SEO audit.</p>
+          <p className="lead" style={{ maxWidth: "none" }}>We provide local SEO services for small businesses: Google Business Profile optimization and management, Google Maps ranking work, local citations, review management and on-page local SEO. Monthly packages are $149, $299 and $499 with no setup fee, and every package starts with a free local SEO audit, delivered within 24 hours.</p>
         </div>
         <div style={{ marginTop: 44 }}>
           <Head eyebrow="Local SEO Explained" title="What Is Local SEO and Why Does Your Business Need It?"

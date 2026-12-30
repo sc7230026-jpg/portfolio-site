@@ -63,24 +63,15 @@ export default async function ServiceDetailPage({ params }) {
     notFound();
   }
 
-  // Find related services from other categories or within same category
-  const relatedServices = allServices
-    .filter((s) => s.slug !== service.slug && s.slug !== "seo-audit")
-    .slice(0, 4);
+  // Related services stay inside the same category first so design
+  // pages do not push ads pages (and vice versa).
+  const relatedServices = [
+    ...allServices.filter((s) => s.category === service.category && s.slug !== service.slug && s.slug !== "seo-audit"),
+    ...allServices.filter((s) => s.category !== service.category && s.slug !== "seo-audit"),
+  ].slice(0, 4);
 
-  // FAQ Schema JSON-LD for rich snippets
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: service.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: faq.a,
-      },
-    })),
-  };
+  // No FAQPage schema: Google retired FAQ rich results (May 2026).
+  // Visible FAQ sections below carry the answer-first value.
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -102,6 +93,7 @@ export default async function ServiceDetailPage({ params }) {
   // (research 30 Dec 2026). Non-local services get no box: the $149
   // package price does not apply to web design or ads.
   const quickAnswers = {
+    ...(service.quickAnswer ? { [service.slug]: service.quickAnswer } : {}),
     "local-seo": "Ahmad Local SEO Expert provides local SEO services for small business owners who need nearby customers to find them on Google. The work covers Google Business Profile optimization, local keyword research, citations and reviews, and acts as a Google Maps ranking service aimed at the Local 3-Pack. Monthly packages start at $149 with no setup fee; see the Packages page for details.",
     "google-business-profile": "Google Business Profile optimization and ongoing GBP management by Ahmad Local SEO Expert: categories, services, photos, posts, Q&A and review replies are set up and maintained so your profile competes in Google Maps results. GBP work is included in monthly local SEO packages starting at $149 with no setup fee.",
     "local-citations": "Local citations are directory listings that repeat your business name, address and phone number consistently, which supports Google Maps and local pack visibility. Ahmad Local SEO Expert builds and cleans up citations as part of monthly local SEO packages starting at $149 with no setup fee.",
@@ -121,10 +113,6 @@ export default async function ServiceDetailPage({ params }) {
   return (
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
       {/* Structured Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
@@ -184,7 +172,7 @@ export default async function ServiceDetailPage({ params }) {
           ) : null}
 
           <div style={{ display: "flex", gap: "15px", flexWrap: "wrap", alignItems: "center" }}>
-            <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 32px" }}>
+            <Link href={service.ctaHref || "/seo-audit"} className="btn btn-primary" style={{ padding: "16px 32px" }}>
               {service.ctaLabel || "Claim Free SEO Audit"} <ArrowRight size={18} />
             </Link>
             <a 
@@ -483,12 +471,12 @@ export default async function ServiceDetailPage({ params }) {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: "40px", flexWrap: "wrap", gap: "20px" }}>
             <div>
               <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "8px" }}>
-                Explore More Solutions
+                Keep Exploring
               </div>
-              <h2 style={{ fontSize: "2rem" }}>Complementary Digital Growth Services</h2>
+              <h2 style={{ fontSize: "2rem" }}>Related Services</h2>
             </div>
             <Link href="/services" className="btn btn-outline" style={{ padding: "12px 24px" }}>
-              View All 22 Services <ArrowRight size={16} />
+              View All Services <ArrowRight size={16} />
             </Link>
           </div>
 
@@ -537,8 +525,8 @@ export default async function ServiceDetailPage({ params }) {
             {service.finalCtaText || "Contact Ahmad Local SEO Expert today for a free custom audit and strategic consultation tailored specifically to your website."}
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
-            <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>
-              Request Free SEO Audit
+            <Link href={service.ctaHref || "/seo-audit"} className="btn btn-primary" style={{ padding: "16px 36px" }}>
+              {service.ctaLabel || "Request Free SEO Audit"}
             </Link>
             <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
               WhatsApp Directly

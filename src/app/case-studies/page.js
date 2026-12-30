@@ -3,18 +3,46 @@ import { caseStudies } from "@/data/caseStudiesData";
 import { TrendingUp, ArrowRight, CheckCircle, Award, Star } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
 import StructureTail from "@/components/StructureSections";
+import FaqSection from "@/components/FaqSection";
 
 export const metadata = {
-  title: "SEO Case Studies & Results | Ahmad Local SEO Expert",
-  description: "Explore real-world case studies and documented growth results achieved for clients across USA, UK, Canada, and Pakistan by Ahmad Local SEO Expert.",
+  title: "Local SEO Case Studies & Client Results | Ahmad Local SEO Expert",
+  description: "Local SEO case studies from Ahmad Local SEO Expert: Google Business Profile, Google Maps ranking and SEO results for real estate, dental, HVAC and e-commerce businesses — with the strategy behind each result.",
   alternates: {
     canonical: "https://ahmad-local-seo-expert.vercel.app/case-studies",
   },
 };
 
+const caseFaqs = [
+  ["How long do results like these take?", "The case studies on this page report timeframes of three to six months. Your timeline depends on your starting point, competition and reviews; profile and listing fixes can show within weeks, while competitive Maps and organic movement usually takes months."],
+  ["Do you guarantee similar results?", "No. Nobody can guarantee a Google ranking or a specific result, because Google controls the results and every market is different. We commit to the work, honest reporting, and a free audit first so you can judge the opportunity before paying."],
+  ["Can you share client references?", "Client details are shared only with permission. Start with a free audit of your own Google Business Profile and website, and ask us about references relevant to your industry during that conversation."],
+];
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
+    { "@type": "ListItem", position: 2, name: "Case Studies", item: "https://ahmad-local-seo-expert.vercel.app/case-studies" },
+  ],
+};
+const serviceLinks = {
+  "Local SEO Services": "/services/local-seo",
+  "Local SEO": "/services/local-seo",
+  "Google Business Profile Optimization": "/services/google-business-profile",
+  "Web Redesign": "/services/wordpress-web-design",
+  "High-Converting Landing Page Design": "/services/landing-page-design",
+  "Google Ads Management": "/services/google-ads",
+  "Website Maintenance": "/services/website-maintenance",
+  "E-commerce Development": "/services/ecommerce-development",
+  "Technical SEO": "/services/technical-seo",
+  "Meta Ads Management": "/services/meta-ads",
+};
+
 export default function CaseStudiesPage() {
   return (
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {/* ── Hero ── */}
       <section style={{ 
         background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
@@ -36,13 +64,13 @@ export default function CaseStudiesPage() {
             marginBottom: "24px",
             color: "#EA580C"
           }}>
-            <Award size={16} /> Documented Growth & Measurable ROI
+            <Award size={16} /> Reported Client Results
           </div>
           <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
             Client Success Stories & <span style={{ color: "var(--primary)" }}>SEO Case Studies</span>
           </h1>
           <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
-            Discover how we engineer high-converting digital strategies that take businesses from obscurity to the top of Google search results and Google Maps 3-Pack.
+            Local SEO, Google Business Profile and Google Maps work for real estate, dental, HVAC and e-commerce businesses — the challenge, the strategy, and the reported results for each project.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary">
@@ -51,6 +79,16 @@ export default function CaseStudiesPage() {
             <Link href="/contact" className="btn btn-outline" >
               Discuss Your Project
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ padding: "35px 0 0" }}>
+        <div className="container" style={{ maxWidth: "900px" }}>
+          <div style={{ background: "#FFFFFF", border: "1px solid rgba(0, 48, 96, 0.12)", borderLeft: "4px solid var(--btn-orange, #FE7804)", borderRadius: "12px", padding: "18px 22px" }}>
+            <p style={{ margin: 0, lineHeight: "1.75", color: "var(--dark-navy)" }}>
+              <strong>How to read these results:</strong> figures below are reported results for each project over the timeframe shown. They describe those businesses and markets; they are not a guarantee of the same outcome for another business.
+            </p>
           </div>
         </div>
       </section>
@@ -117,11 +155,11 @@ export default function CaseStudiesPage() {
                   <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "25px" }}>
                     <span style={{ fontSize: "0.8rem", fontWeight: "800", letterSpacing: "1px", textTransform: "uppercase", color: "var(--text-muted)", alignSelf: "center" }}>Services:</span>
                     {study.servicesProvided.map((service, sIdx) => (
-                      <span key={sIdx} style={{ background: "rgba(254, 120, 4, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
+                      <Link key={sIdx} href={serviceLinks[service] || "/services"} style={{ background: "rgba(254, 120, 4, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600", textDecoration: "none" }}>{service}</Link>
                     ))}
                   </div>
 
-                  <h3 style={{ fontSize: "1.15rem", marginBottom: "15px", color: "var(--dark-navy)" }}>Results {study.timeframe ? <span style={{ color: "var(--text-muted)", fontWeight: "500", fontSize: "0.95rem" }}>({study.timeframe})</span> : null}</h3>
+                  <h3 style={{ fontSize: "1.15rem", marginBottom: "15px", color: "var(--dark-navy)" }}>Reported Results {study.timeframe ? <span style={{ color: "var(--text-muted)", fontWeight: "500", fontSize: "0.95rem" }}>({study.timeframe})</span> : null}</h3>
                   {/* Metrics Grid */}
                   <div style={{ 
                     display: "grid", 
@@ -193,6 +231,8 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
+      <FaqSection faqs={caseFaqs} title="Case Study Questions, Answered" />
+
       {/* ── Client Reviews ── */}
       <StructureTail skip={["portfolio", "contact"]} />
 
@@ -207,14 +247,14 @@ export default function CaseStudiesPage() {
       }}>
         <div className="container" style={{ maxWidth: "800px" }}>
           <h2 style={{ fontSize: "clamp(2rem, 4vw, 2.8rem)", color: "white", marginBottom: "15px" }}>
-            Ready to Become Our Next Success Story?
+            Want Results Like These? Start With a Free Audit
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
-            Let us inspect your website and show you how to capture dominant rankings in your geographic market.
+            We will inspect your Google Business Profile, website, citations and competitors, then show you the prioritized fixes before you choose a package.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>
-              Claim Free SEO Audit
+              Get Your Free SEO Audit
             </Link>
             <Link href="/contact" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
               Contact Us Today

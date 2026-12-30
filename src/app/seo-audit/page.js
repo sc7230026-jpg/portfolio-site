@@ -31,7 +31,7 @@ export default function SeoAudit() {
   const receiveItems = [
     {
       title: "Audit Report by Email",
-      text: "After a manual review of your business, your free local SEO audit report is sent to the email address you provide in the form.",
+      text: "After a manual review of your business, your free local SEO audit report is sent within 24 hours to the email address you provide in the form.",
     },
     {
       title: "Prioritized Fix List",
@@ -67,7 +67,7 @@ export default function SeoAudit() {
   ];
 
   const faqs = [
-    ["What is included in the free local SEO audit?", <>The audit checks your <Link href="/services/google-business-profile">Google Business Profile</Link> completeness and categories, Google Maps rankings against nearby competitors, citations and NAP consistency, reviews, on-page SEO, technical health and Core Web Vitals (LCP, INP and CLS), keyword opportunities and competitor gaps. You receive a report with a prioritized fix list by email.</>],
+    ["What is included in the free local SEO audit?", <>The audit checks your <Link href="/services/google-business-profile">Google Business Profile</Link> completeness and categories, Google Maps rankings against nearby competitors, citations and NAP consistency, reviews, on-page SEO, technical health and Core Web Vitals (LCP, INP and CLS), keyword opportunities and competitor gaps. You receive a report with a prioritized fix list by email within 24 hours.</>],
     ["Is the audit really free?", <>Yes. The local SEO audit is free and carries no obligation. If you want us to implement the fixes afterwards, our <Link href="/packages">local SEO packages</Link> start at $149 per month with no setup fee — but that choice is entirely yours.</>],
     ["How long does the audit take to deliver?", "Each audit is reviewed manually rather than generated instantly, and your report is sent by email once the review is complete. If your request is urgent, message us on WhatsApp at +92 319 6902479 after submitting the form."],
     ["Do I need a website to get an audit?", <>No. Your Google Business Profile, Maps rankings, citations and reviews can be audited without a website; only the website checks need a URL. The form asks for a website URL, so if you do not have one yet, <Link href="/contact">contact us</Link> or message us on WhatsApp instead.</>],
@@ -112,7 +112,7 @@ export default function SeoAudit() {
                 Get Your <span className="text-primary">Free Local SEO Audit</span>
               </h1>
               <p style={{ fontSize: "1.1rem", color: "var(--text-muted)", lineHeight: "1.7", marginBottom: "30px" }}>
-                Find out what is holding your business back in Google Maps and local search. Our manual local SEO audit checks your Google Business Profile, Maps rankings, citations, reviews, website and competitors, and gives you a prioritized list of what to fix first — free, with no obligation.
+                Find out what is holding your business back in Google Maps and local search. Our manual local SEO audit checks your Google Business Profile, Maps rankings, citations, reviews, website and competitors, and gives you a prioritized list of what to fix first — free, with no obligation, delivered within 24 hours.
               </p>
               <ul style={{ listStyle: "none", padding: 0 }}>
                 {["Manual expert review (not automated)", "Google Business Profile, citations and reviews check", "Competitor gap insights", "Prioritized fix list", "Report sent by email after manual review"].map((item, i) => (
@@ -129,7 +129,7 @@ export default function SeoAudit() {
                 <div style={{ textAlign: "center", padding: "40px 0" }}>
                   <CheckCircle size={60} style={{ color: "var(--primary)", marginBottom: "20px" }} />
                   <h3 style={{ fontSize: "1.5rem", marginBottom: "10px" }}>Audit Request Received!</h3>
-                  <p style={{ color: "var(--text-muted)" }}>We will review your business manually and send your free local SEO audit report by email. Please check your inbox.</p>
+                  <p style={{ color: "var(--text-muted)" }}>We will review your business manually and send your free local SEO audit report by email within 24 hours. Please check your inbox.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit}>
@@ -269,7 +269,7 @@ export default function SeoAudit() {
         <div className="container">
           <h2 style={{ fontSize: "2.5rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>Don&apos;t Guess — Know Exactly Where You Stand</h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "600px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)" }}>
-            Get your free local SEO audit and a prioritized list of what to fix first — or talk to us directly on call or WhatsApp.
+            Get your free local SEO audit within 24 hours, with a prioritized list of what to fix first — or talk to us directly on call or WhatsApp.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
             <a href="tel:+923196902479" className="btn btn-call-white" aria-label="Call Now: +92 319 6902479"><Phone size={18} /> Call: +92 319 6902479</a>

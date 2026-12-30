@@ -3,18 +3,34 @@ import { portfolioProjects } from "@/data/portfolioData";
 import { ArrowRight, Layers, CheckCircle } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
 import StructureTail from "@/components/StructureSections";
+import FaqSection from "@/components/FaqSection";
 
 export const metadata = {
-  title: "Portfolio & Recent Work | Ahmad Local SEO Expert",
-  description: "Browse featured web design, web development, SEO, and digital marketing projects delivered by Ahmad Local SEO Expert for clients worldwide.",
+  title: "Our Work: SEO & Web Design Portfolio | Ahmad Local SEO Expert",
+  description: "Recent local SEO, web design and e-commerce projects from Ahmad Local SEO Expert, with the reported outcome for each project and links to detailed case studies.",
   alternates: {
     canonical: "https://ahmad-local-seo-expert.vercel.app/portfolio",
   },
 };
 
+const portfolioFaqs = [
+  ["Can I see examples of your work?", "Yes. This page summarises recent local SEO, web design and e-commerce projects, and the case studies page explains the challenge, strategy and reported results behind the main projects in more detail."],
+  ["Have you worked with businesses like mine?", "Projects shown here cover real estate, dental, home services, e-commerce, legal and automotive businesses. If your industry is different, ask during the free audit and we will explain honestly what local SEO can and cannot do in your market."],
+  ["Do you redesign existing websites?", "Yes. WordPress redesigns are planned to protect existing rankings with a URL map and redirects, and web design scope is quoted in writing before work starts."],
+];
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
+    { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://ahmad-local-seo-expert.vercel.app/portfolio" },
+  ],
+};
+
 export default function PortfolioPage() {
   return (
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {/* ── Hero ── */}
       <section style={{ 
         background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
@@ -36,13 +52,13 @@ export default function PortfolioPage() {
             marginBottom: "24px",
             color: "#EA580C"
           }}>
-            <Layers size={16} /> Verified Production Projects
+            <Layers size={16} /> Recent Client Projects
           </div>
           <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
-            Our Work & <span style={{ color: "var(--primary)" }}>Project Portfolio</span>
+            Recent Work &amp; <span style={{ color: "var(--primary)" }}>Client Projects</span>
           </h1>
           <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
-            A selection of modern web platforms, local SEO campaigns, and digital growth systems delivered for businesses worldwide.
+            Local SEO, web design and e-commerce projects for businesses in Pakistan and internationally. Each summary shows the work done and the reported outcome; detailed strategy is on the case studies page.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/services" className="btn btn-primary">
@@ -107,7 +123,7 @@ export default function PortfolioPage() {
                     marginBottom: "25px"
                   }}>
                     <div style={{ fontSize: "0.85rem", fontWeight: "700", color: "var(--primary)", marginBottom: "4px" }}>
-                      Documented Outcome:
+                      Reported Outcome:
                     </div>
                     <div style={{ color: "var(--text-main)", fontWeight: "600", fontSize: "0.92rem" }}>
                       {project.results}
@@ -144,6 +160,8 @@ export default function PortfolioPage() {
         </div>
       </section>
 
+      <FaqSection faqs={portfolioFaqs} title="Portfolio Questions, Answered" />
+
       {/* ── Client Reviews ── */}
       <StructureTail skip={["portfolio", "contact"]} />
 
@@ -158,14 +176,14 @@ export default function PortfolioPage() {
       }}>
         <div className="container" style={{ maxWidth: "800px" }}>
           <h2 style={{ fontSize: "clamp(2rem, 4vw, 2.8rem)", color: "white", marginBottom: "15px" }}>
-            Have a Vision for Your Brand?
+            Want Similar Work for Your Business?
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
-            Whether you need a full website redesign or local search engine domination, we deliver production-grade excellence.
+            Start with a free audit of your Google Business Profile and website, or tell us about your redesign or store project for a fixed quote.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>
-              Request Free Audit
+              Get Your Free SEO Audit
             </Link>
             <Link href="/contact" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
               Contact Our Team

@@ -28,6 +28,7 @@ export default function ServicesPage() {
     ["What is local SEO?", "Local SEO is search optimization for geographically targeted searches. It helps your business appear in Google Maps and the Local Pack when nearby customers search for your service, instead of only ranking web pages in standard search results."],
     ["How much do local SEO services cost?", <>Monthly local SEO packages start at $149 per month (Basic), with Standard at $299 per month and Premium at $499 per month, and no setup fee. See the <a href="/packages">Packages page</a> for full details.</>],
     ["How long does local SEO take to work?", "Google Business Profile improvements can show within weeks. Competitive organic rankings generally take three to six months of consistent work, with progress tracked and reported monthly."],
+    ["Which service should I start with?", "Start with the free SEO audit. It shows whether your biggest gap is your Google Business Profile, citations, website or technical setup, and we recommend the service or package that matches that gap instead of selling every service."],
     ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."]
   ];
 
@@ -63,24 +64,29 @@ export default function ServicesPage() {
             marginBottom: "24px",
             color: "#EA580C"
           }}>
-            <Layers size={16} /> 51 Integrated Digital Solutions Across 4 Domains
+            <Layers size={16} /> SEO Services, With Web & Ads Support
           </div>
           <h1 style={{ fontSize: "clamp(2.4rem, 5vw, 3.8rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800" }}>
-            Comprehensive Digital Growth & <span style={{ color: "var(--primary)" }}>SEO Services</span>
+            SEO Services That Help Customers Find Your Business on Google
           </h1>
           <p style={{ fontSize: "1.2rem", lineHeight: "1.8", color: "var(--text-muted)", marginBottom: "35px" }}>
-            From Google Maps 3-Pack domination and forensic technical audits to custom full-stack web development and high-ROAS paid media funnels, we provide the complete growth architecture for modern brands.
+            Local SEO is our specialism: Google Business Profile optimization, citations, reviews and Maps visibility, supported by technical and on-page SEO. Local SEO packages start at $149/month with no setup fee, and the first audit is free.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary">
-              Claim Free SEO Audit <ArrowRight size={18} />
+              Get Your Free SEO Audit <ArrowRight size={18} />
             </Link>
             <a href="tel:+923196902479" className="btn btn-call-nav" aria-label="Call Now: +92 319 6902479">
               <Phone size={16} /> +92 319 6902479
             </a>
-            <Link href="/services/local-seo-multan" className="btn btn-outline">
-              Local SEO Expert in Multan <ArrowRight size={18} />
+            <Link href="/packages" className="btn btn-outline">
+              View Packages <ArrowRight size={18} />
             </Link>
+          </div>
+          <div style={{ background: "#FFFFFF", border: "1px solid rgba(0, 48, 96, 0.12)", borderLeft: "4px solid var(--btn-orange, #FE7804)", borderRadius: "12px", padding: "18px 22px", margin: "35px auto 0", maxWidth: "820px", textAlign: "left" }}>
+            <p style={{ margin: 0, lineHeight: "1.75", color: "var(--dark-navy)" }}>
+              <strong>Quick answer:</strong> Ahmad Local SEO Expert offers local SEO, Google Business Profile optimization and management, local citations, technical SEO and on-page SEO, with web design, development and advertising as supporting services. Local SEO packages are $149, $299 and $499 per month with no setup fee. Based in Multan? See <Link href="/services/local-seo-multan">local SEO in Multan</Link>.
+            </p>
           </div>
         </div>
       </section>
@@ -263,7 +269,7 @@ export default function ServicesPage() {
                   className="btn btn-outline"
                   style={{ width: "100%", justifyContent: "center" }}
                 >
-                  Explore Details & Pricing <ArrowRight size={16} />
+                  View Service Details <ArrowRight size={16} />
                 </Link>
               </div>
             ))}
@@ -276,11 +282,11 @@ export default function ServicesPage() {
         <div className="container" style={{ maxWidth: "1100px" }}>
           <div style={{ textAlign: "center", maxWidth: "800px", margin: "0 auto 50px" }}>
             <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
-              Comprehensive Service Architecture
+              Service Directory
             </div>
-            <h2 style={{ fontSize: "2.3rem", marginBottom: "15px" }}>Complete 51-Capability Master Inventory</h2>
+            <h2 style={{ fontSize: "2.3rem", marginBottom: "15px" }}>All Services, Grouped by Category</h2>
             <p style={{ color: "var(--text-muted)" }}>
-              Every single capability from our complete master inventory is fully mapped, specialized, and executed according to international best practices.
+              Core local SEO services come first. Supporting SEO, web design, development and advertising services are listed below them, each with its own page explaining scope and pricing route.
             </p>
           </div>
 
@@ -325,6 +331,20 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+      <section style={{ padding: "70px 0", background: "var(--white)" }}>
+        <div className="container" style={{ maxWidth: "1000px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "25px" }}>
+          <div style={{ background: "rgba(0, 48, 96, 0.02)", border: "1px solid var(--border)", borderRadius: "20px", padding: "32px" }}>
+            <h2 style={{ fontSize: "1.6rem", marginBottom: "12px", color: "var(--dark-navy)" }}>Not Sure Which Service You Need?</h2>
+            <p style={{ color: "var(--text-muted)", lineHeight: "1.75", marginBottom: "20px" }}>Most businesses do not need every service. We diagnose first with a free audit of your profile, listings, website and competitors, then quote only the work that fits the gap.</p>
+            <Link href="/seo-audit" className="btn btn-primary">Get Your Free SEO Audit <ArrowRight size={16} /></Link>
+          </div>
+          <div style={{ background: "rgba(254, 120, 4, 0.05)", border: "1px solid var(--border)", borderRadius: "20px", padding: "32px" }}>
+            <h2 style={{ fontSize: "1.6rem", marginBottom: "12px", color: "var(--dark-navy)" }}>Local SEO Packages</h2>
+            <p style={{ color: "var(--text-muted)", lineHeight: "1.75", marginBottom: "20px" }}>Basic $149/month, Standard $299/month and Premium $499/month, with no setup fee. Web design, development and advertising are quoted separately after scope is confirmed.</p>
+            <Link href="/packages" className="btn btn-outline">Compare Packages <ArrowRight size={16} /></Link>
+          </div>
+        </div>
+      </section>
       <FaqSection faqs={faqs} title="SEO Services Questions, Answered" />
 
       {/* ── Client Reviews ── */}
@@ -344,11 +364,11 @@ export default function ServicesPage() {
             Need a Tailored Strategy for Your Business?
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
-            Whether you need a full-scale organic SEO roadmap or a custom web development package, our team is ready to analyze your requirements.
+            Tell us about your business and we will start with a free audit, then recommend only the services that fit.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>
-              Claim Free SEO Audit
+              Get Your Free SEO Audit
             </Link>
             <Link href="/contact" className="btn btn-outline" style={{ background: "transparent", color: "white", borderColor: "rgba(255,255,255,0.4)" }}>
               Contact Our Team

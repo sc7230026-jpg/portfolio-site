@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "SEO & Digital Marketing Services | Ahmad Local SEO Expert",
-  description: "All services from Ahmad Local SEO Expert: local SEO services for small business, Google Business Profile optimization and management, technical SEO, web design, development and advertising.",
+  title: "SEO Services | Local SEO, GBP & Technical SEO – Ahmad Local SEO Expert",
+  description: "Explore SEO services from Ahmad Local SEO Expert: local SEO, Google Business Profile optimization, citations, technical and on-page SEO. Packages from $149/month, no setup fee.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/services" },
 };
 

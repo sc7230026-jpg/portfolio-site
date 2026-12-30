@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, Check, Phone, Mail, MapPin, MessageSquare, Award } from "lucide-react";
 import GoogleReviews from "@/components/GoogleReviews";
+import FaqSection from "@/components/FaqSection";
 import { portfolioProjects } from "@/data/portfolioData";
 import "../cnx.css";
 
 export const metadata = {
-  title: "About Ahmad Local SEO Expert | Global SEO Agency",
-  description: "Learn about Ahmad Local SEO Expert. Based in Multan, Pakistan, delivering high-impact SEO, web design, and digital marketing services to clients in USA, UK, Canada, Australia, and worldwide.",
+  title: "About Ahmad Local SEO Expert | Local SEO Agency Based in Multan",
+  description: "Meet Ahmad Local SEO Expert, founded by Rana Ahmad in Multan, Pakistan. Local SEO, Google Business Profile optimization and web design for small businesses in Pakistan, the USA, UK, Canada and Australia — with transparent monthly reporting.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/about" },
 };
 
@@ -19,7 +20,7 @@ const heroStats = [
 const servicePills = ["Local SEO & Google Maps", "Google Business Profile", "Technical SEO", "Keyword Research", "Web Design & Development", "Content & Link Building"];
 const journey = [
   { n: "01", year: "Multan", title: "Headquartered in Multan, Pakistan", body: "Ahmad Local SEO Expert operates from Multan with global delivery capabilities — built on one belief: local businesses deserve real, measurable growth from Google, not vanity metrics and empty promises.", tags: ["Multan-Based", "Global Delivery", "Mission-Led"], side: "Multan, Pakistan", sideSub: "Headquarters & operations — honest about who we are and where we operate" },
-  { n: "02", year: "51+", title: "51+ Integrated Service Specializations", body: "Over 51 integrated service specializations spanning SEO, design, development & paid ads — every channel your business needs to dominate online, coordinated under one roof.", tags: ["SEO", "Design", "Development", "Paid Ads"], side: "51+ Specializations", sideSub: "SEO, design, development & paid ads under one roof" },
+  { n: "02", year: "Services", title: "SEO, Design, Development & Paid Ads", body: "Local SEO is the specialism, supported by technical SEO, web design, development and advertising services when a client needs them — coordinated under one roof.", tags: ["SEO", "Design", "Development", "Paid Ads"], side: "Supporting Services", sideSub: "SEO, design, development & paid ads under one roof" },
   { n: "03", year: "Direct", title: "Direct Communication, Transparent Tracking", body: "Direct client communication via Zoom, WhatsApp and transparent dashboard tracking. You always know exactly what we are doing, why we are doing it, and what it is producing.", tags: ["WhatsApp", "Zoom", "Transparent Reports"], side: "Direct Access", sideSub: "No handoffs — talk to the specialist doing the work" },
   { n: "04", year: "#1", title: "Ranking #1 in Competitive Markets", body: "A proven track record ranking #1 in high-density competitive metropolitan markets — from Google Maps 3-Pack visibility in Multan to organic rankings for clients in the USA, UK, Canada and Australia.", tags: ["Maps 3-Pack", "#1 Rankings", "5 Countries"], side: "5.0 ★ Google Rating", sideSub: "USA · UK · Canada · Australia · Pakistan" },
 ];
@@ -37,12 +38,42 @@ const milestones = [
   ["200+", "Multan GMB Listings Ranked"],
 ];
 const process = [
-  ["Deep Local SEO Audit", "We analyze your current rankings, citations, GMB profile and competitor landscape in Multan."],
-  ["Keyword & Market Research", "Identify the highest-value local keywords your Multan customers are searching for."],
+  ["Deep Local SEO Audit", "We analyze your current rankings, citations, Google Business Profile and competitor landscape in your market."],
+  ["Keyword & Market Research", "Identify the local keywords your customers actually search for in your service area."],
   ["On-Page & Technical Optimization", "Optimize website structure, meta tags and content for local search relevance."],
-  ["Citation & Link Building", "Build authoritative local citations and earn backlinks from relevant Pakistani websites."],
+  ["Citation & Link Building", "Build consistent local citations and earn relevant local mentions and links in your market."],
   ["Monitoring & Reporting", "Track rankings, traffic and leads with transparent monthly reports and strategy adjustments."],
 ];
+
+const aboutFaqs = [
+  ["Where is Ahmad Local SEO Expert based?", "Ahmad Local SEO Expert is based in Multan, Punjab, Pakistan and works online with clients in Pakistan and internationally. We do not use fake overseas addresses or pretend to have offices we do not operate."],
+  ["Who founded Ahmad Local SEO Expert?", "Ahmad Local SEO Expert was founded by Rana Ahmad, who leads the local SEO work and client communication directly."],
+  ["Who will work on my account?", "You communicate directly with the specialist handling your work by WhatsApp, call and email, with monthly reporting on the work completed and the changes measured."],
+  ["Do you work outside Pakistan?", "Yes. Local SEO work — Google Business Profile, citations, reviews, service pages and reporting — is delivered remotely for clients in the USA, UK, Canada, Australia and other countries."],
+  ["How do reporting and communication work?", "Communication is by WhatsApp, call and email, open 24/7 for messages. Monthly reports cover work completed, rankings and profile activity tracked, and the next steps."],
+];
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://ahmad-local-seo-expert.vercel.app/about#webpage",
+  url: "https://ahmad-local-seo-expert.vercel.app/about",
+  name: "About Ahmad Local SEO Expert",
+  about: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+  mainEntity: {
+    "@type": "Person",
+    name: "Rana Ahmad",
+    jobTitle: "Founder, Local SEO Expert",
+    worksFor: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+  },
+};
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
+    { "@type": "ListItem", position: 2, name: "About", item: "https://ahmad-local-seo-expert.vercel.app/about" },
+  ],
+};
 
 function Head({ eyebrow, title, lead }) {
   return (<div>
@@ -55,13 +86,15 @@ function Head({ eyebrow, title, lead }) {
 export default function AboutPage() {
   return (
     <main className="cnx">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {/* HERO */}
       <section className="hero">
         <div className="hero-grid">
           <div>
             <div className="hero-badge"><i /><span>About Ahmad Local SEO Expert</span></div>
-            <h1>Bridging Local Precision with <em>Global Authority</em></h1>
-            <p className="hero-desc">Ahmad Local SEO Expert is an international digital agency headquartered in Multan, Pakistan. When customers in your city search for your services, your business needs to appear at the top — in Google Maps, the Local Pack, and organic results. Our local SEO gets you there.</p>
+            <h1>About Ahmad Local SEO Expert</h1>
+            <p className="hero-desc">Ahmad Local SEO Expert is a local SEO agency founded by Rana Ahmad and based in Multan, Punjab, Pakistan. We help small businesses get found on Google and Google Maps through Google Business Profile optimization, citations, reviews and service pages, with local SEO packages from $149/month and no setup fee.</p>
             <ul className="tick" style={{ margin: "0 0 28px" }}>
               {["Certified SEO Expert — Google & Semrush Accredited", "Headquartered in Multan, serving Pakistan & worldwide", "Transparent reporting, measurable outcomes", "Direct communication — WhatsApp, Zoom, dashboards"].map((t) => <li key={t}><Check size={17} color="#EA580C" />{t}</li>)}
             </ul>
@@ -196,6 +229,8 @@ export default function AboutPage() {
       </div></section>
 
       <GoogleReviews />
+
+      <FaqSection faqs={aboutFaqs} title="About Ahmad Local SEO Expert, Answered" />
 
       {/* GET IN TOUCH */}
       <section className="tint" id="contact"><div className="wrap">
