@@ -28,18 +28,19 @@ export default function Tools() {
   const [inputVal, setInputVal] = useState("");
   const [result, setResult] = useState("");
   const [extraInput, setExtraInput] = useState("");
+  const [speedError, setSpeedError] = useState("");
 
   const seoTools = [
     {
       id: "meta-title",
       name: "Meta Title Generator",
-      desc: "Create SEO-optimized meta titles that improve your click-through rate and search rankings.",
+      desc: "Create meta title ideas for your pages, with a character count for each option.",
       icon: <Type />,
     },
     {
       id: "meta-desc",
       name: "Meta Description Generator",
-      desc: "Generate compelling meta descriptions that encourage users to click on your search results.",
+      desc: "Draft a meta description for your page, with a character count to check its length.",
       icon: <FileText />,
     },
     {
@@ -50,17 +51,17 @@ export default function Tools() {
     },
   ];
 
-  const aiTools = [
+  const contentTools = [
     {
       id: "blog-title",
-      name: "AI Blog Title Generator",
-      desc: "Get catchy and SEO-friendly blog title ideas using artificial intelligence.",
+      name: "Blog Title Generator",
+      desc: "Get blog title ideas from ready-made templates you can edit to fit your topic.",
       icon: <Sparkles />,
     },
     {
       id: "faq-gen",
-      name: "AI FAQ Generator",
-      desc: "Automatically generate frequently asked questions for your service or product pages.",
+      name: "FAQ Generator",
+      desc: "Get starter FAQ questions for your service or product pages, with placeholders for your own answers.",
       icon: <MessageSquare />,
     },
   ];
@@ -69,7 +70,7 @@ export default function Tools() {
     {
       id: "speed-check",
       name: "Website Speed Checker",
-      desc: "Measure your website's loading speed and get suggestions for improvement.",
+      desc: "Open your website in Google PageSpeed Insights for a real speed report from Google.",
       icon: <Gauge />,
     },
   ];
@@ -80,18 +81,22 @@ export default function Tools() {
 
     if (activeTool === "meta-title") {
       const kw = inputVal.trim();
+      const titles = [
+        `${kw}: A Practical Guide`,
+        `How to Choose ${kw}: What to Look For`,
+        `${kw} Services | Key Points to Compare`,
+        `${kw} Explained: Tips and Common Questions`,
+      ];
       setResult(
-        [
-          `Best ${kw} in 2026 | Top Rated Expert Services`,
-          `How to Optimize Your ${kw} (Step-by-Step Guide)`,
-          `Premium ${kw} Solutions | Dominate Search Rankings`,
-          `${kw} Guide: 10 Proven Strategies to Grow Online`,
-        ].join("\n\n")
+        titles
+          .map((t) => `${t}\n(${t.length} characters — aim for roughly 50–60)`)
+          .join("\n\n")
       );
     } else if (activeTool === "meta-desc") {
       const summary = inputVal.trim();
+      const desc = `Learn about ${summary}: what it covers, who it helps, and the key points to check before you get started.`;
       setResult(
-        `Are you looking for professional solutions? Explore our expert guide on ${summary}. Dominate search rankings and scale your organic leads today! Contact us.`
+        `${desc}\n\n(${desc.length} characters — aim for roughly 140–160)`
       );
     } else if (activeTool === "robots-txt") {
       const sitemapUrl = extraInput.trim() || "https://example.com/sitemap.xml";
@@ -109,10 +114,10 @@ export default function Tools() {
       const topic = inputVal.trim();
       setResult(
         [
-          `10 Proven Strategies About ${topic} You Need to Know`,
-          `Ultimate Guide to Mastering ${topic} in 2026`,
-          `Why ${topic} is the Growth Driver for Your Business`,
-          `How to Scale Your Results with ${topic} (Case Study)`,
+          `10 Practical Tips About ${topic}`,
+          `A Beginner's Guide to ${topic}`,
+          `Why ${topic} Matters for Your Business`,
+          `Common Questions About ${topic}, Answered`,
         ].join("\n\n")
       );
     } else if (activeTool === "faq-gen") {
@@ -120,24 +125,45 @@ export default function Tools() {
       setResult(
         [
           `Q: What is ${service}?`,
-          `A: ${service} is a professional solution designed to help businesses improve efficiency, rank higher on search engines, and scale operations smoothly.`,
+          `A: [Describe ${service} in 1–2 sentences: what it includes and who it is for.]`,
           "",
-          `Q: How long does it take to see results with ${service}?`,
-          `A: While initial improvements can be observed within 30 to 60 days, maximum performance is achieved over a 3-to-6-month optimization period.`,
+          `Q: How long does ${service} usually take?`,
+          `A: [Add your own typical timeline here, based on how you actually deliver this service.]`,
+          "",
+          `Q: How much does ${service} cost?`,
+          `A: [Add your pricing or what affects the price, so visitors know what to expect.]`,
+          "",
+          `Q: How do I get started with ${service}?`,
+          `A: [Add your next step here, for example a contact form, phone number, or booking link.]`,
         ].join("\n")
       );
     } else if (activeTool === "speed-check") {
-      const url = inputVal.trim();
+      const raw = inputVal.trim();
+      const withProtocol = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+      let parsed;
+      try {
+        parsed = new URL(withProtocol);
+      } catch {
+        setSpeedError("Please enter a valid website URL, for example https://example.com");
+        setResult("");
+        return;
+      }
+      if (!parsed.hostname.includes(".")) {
+        setSpeedError("Please enter a valid website URL, for example https://example.com");
+        setResult("");
+        return;
+      }
+      setSpeedError("");
+      const psiUrl = `https://pagespeed.web.dev/analysis?url=${encodeURIComponent(parsed.href)}`;
+      window.open(psiUrl, "_blank", "noopener,noreferrer");
       setResult(
         [
-          `Speed Analysis for: ${url}`,
-          `------------------------------`,
-          `Performance Score: 98% (Excellent)`,
-          `First Contentful Paint: 0.4s`,
-          `Largest Contentful Paint: 0.8s`,
-          `Cumulative Layout Shift: 0.01`,
-          `------------------------------`,
-          `Suggestions: Perfect speed! Images are properly deferred, CSS is minified, and responsive resizing is active.`,
+          `Opened Google PageSpeed Insights for: ${parsed.href}`,
+          "",
+          `Google runs the speed test and shows the real result on its own page — this tool does not calculate a score.`,
+          "",
+          `If a new tab did not open, copy this link into your browser:`,
+          psiUrl,
         ].join("\n")
       );
     }
@@ -150,12 +176,12 @@ export default function Tools() {
         <div className="container">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "60px", alignItems: "center" }}>
             <div>
-              <div className="badge">Free SEO & AI Tools</div>
+              <div className="badge">Free SEO Tools · No Sign-Up</div>
               <h1 style={{ fontSize: "3.5rem", marginBottom: "25px", lineHeight: "1.2" }}>
-                Powerful SEO Tools to Improve <span className="text-primary">Rankings</span> & Performance
+                Free SEO Tools to Help Improve <span className="text-primary">Rankings</span> & Performance
               </h1>
               <p style={{ fontSize: "1.2rem", color: "var(--text-muted)", marginBottom: "40px", maxWidth: "600px" }}>
-                Professional SEO and digital marketing tools designed to help businesses improve Google rankings, optimize content, and grow online visibility.
+                Six free tools for your website and content: instant generators that run in your browser, plus a speed check that opens Google PageSpeed Insights for a real report from Google.
               </p>
               <div style={{ display: "flex", gap: "20px" }}>
                 <a href="#playground" className="btn btn-primary">
@@ -212,8 +238,8 @@ export default function Tools() {
                   zIndex: 3,
                 }}
               >
-                <div style={{ fontWeight: 800, fontSize: "1.2rem" }}>98%</div>
-                <div style={{ fontSize: "0.8rem" }}>SEO Score</div>
+                <div style={{ fontWeight: 800, fontSize: "1.2rem" }}>6 Free Tools</div>
+                <div style={{ fontSize: "0.8rem" }}>No sign-up needed</div>
               </div>
             </div>
           </div>
@@ -232,7 +258,7 @@ export default function Tools() {
             {/* Tool Selection sidebar */}
             <div style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
               <h4 style={{ color: "var(--primary)", fontSize: "1.2rem", fontWeight: "700" }}>Select a Tool</h4>
-              {[...seoTools, ...aiTools, ...webTools].map((t) => (
+              {[...seoTools, ...contentTools, ...webTools].map((t) => (
                 <button
                   key={t.id}
                   onClick={() => {
@@ -240,6 +266,7 @@ export default function Tools() {
                     setInputVal("");
                     setResult("");
                     setExtraInput("");
+                    setSpeedError("");
                   }}
                   style={{
                     display: "flex",
@@ -282,8 +309,8 @@ export default function Tools() {
                     <Sparkles /> {activeTool === "meta-title" && "Meta Title Generator"}
                     {activeTool === "meta-desc" && "Meta Description Generator"}
                     {activeTool === "robots-txt" && "Robots.txt Generator"}
-                    {activeTool === "blog-title" && "AI Blog Title Generator"}
-                    {activeTool === "faq-gen" && "AI FAQ Generator"}
+                    {activeTool === "blog-title" && "Blog Title Generator"}
+                    {activeTool === "faq-gen" && "FAQ Generator"}
                     {activeTool === "speed-check" && "Website Speed Checker"}
                   </h3>
                   <form onSubmit={handleRunTool} style={{ display: "flex", flexDirection: "column", gap: "15px" }}>
@@ -325,8 +352,17 @@ export default function Tools() {
                       </div>
                     )}
 
+                    {activeTool === "speed-check" && (
+                      <p style={{ fontSize: "0.9rem", color: "var(--text-muted)", margin: 0 }}>
+                        This opens Google PageSpeed Insights in a new tab. Google runs the test and shows the real
+                        result there — we don&apos;t calculate or store a score on this page.
+                      </p>
+                    )}
+                    {speedError && (
+                      <p style={{ fontSize: "0.9rem", color: "var(--btn-orange)", margin: 0 }}>{speedError}</p>
+                    )}
                     <button type="submit" className="btn btn-primary" style={{ width: "100%", justifyContent: "center" }}>
-                      Run Tool
+                      {activeTool === "speed-check" ? "Check on Google PageSpeed Insights" : "Run Tool"}
                     </button>
                   </form>
 
@@ -376,21 +412,21 @@ export default function Tools() {
                 <Zap />
               </div>
               <h4 style={{ fontSize: "1.3rem", marginBottom: "15px" }}>Lightning Fast</h4>
-              <p style={{ color: "var(--text-muted)" }}>Our tools are optimized for speed, giving you results in milliseconds.</p>
+              <p style={{ color: "var(--text-muted)" }}>The generators run instantly in your browser — no waiting for a server.</p>
             </div>
             <div style={{ textAlign: "center" }}>
               <div style={{ fontSize: "2.5rem", color: "var(--primary)", marginBottom: "20px", display: "flex", justifyContent: "center" }}>
                 <Unlock />
               </div>
               <h4 style={{ fontSize: "1.3rem", marginBottom: "15px" }}>100% Free</h4>
-              <p style={{ color: "var(--text-muted)" }}>Access all our professional tools without any subscription or hidden fees.</p>
+              <p style={{ color: "var(--text-muted)" }}>Use all 6 tools without sign-up, subscription, or hidden fees.</p>
             </div>
             <div style={{ textAlign: "center" }}>
               <div style={{ fontSize: "2.5rem", color: "var(--primary)", marginBottom: "20px", display: "flex", justifyContent: "center" }}>
                 <Brain />
               </div>
-              <h4 style={{ fontSize: "1.3rem", marginBottom: "15px" }}>AI-Powered</h4>
-              <p style={{ color: "var(--text-muted)" }}>Leverage cutting-edge AI technology to automate your SEO workflow.</p>
+              <h4 style={{ fontSize: "1.3rem", marginBottom: "15px" }}>Instant Generators</h4>
+              <p style={{ color: "var(--text-muted)" }}>Simple templates that run in your browser and give you a starting draft to edit.</p>
             </div>
           </div>
         </div>
@@ -407,19 +443,19 @@ export default function Tools() {
             <div className="faq-item">
               <div className="faq-question">Are these tools really free to use?</div>
               <div className="faq-answer">
-                Yes, all tools on Ahmad Local SEO Expert are completely free to use. We don&apos;t require any registration or payment to access our standard SEO and AI tools.
+                Yes, all 6 tools on Ahmad Local SEO Expert are completely free to use. We don&apos;t require any registration or payment to access them.
               </div>
             </div>
             <div className="faq-item">
-              <div className="faq-question">How accurate are the AI generators?</div>
+              <div className="faq-question">How do the generators work?</div>
               <div className="faq-answer">
-                Our AI tools use advanced language models trained on SEO best practices. While highly accurate, we recommend reviewing and refining the output to match your brand&apos;s unique voice.
+                The generators use ready-made templates that run in your browser — no AI model is involved. Treat the output as a starting draft and edit it to match your brand&apos;s voice and your actual services.
               </div>
             </div>
             <div className="faq-item">
               <div className="faq-question">Do you save the data I input into the tools?</div>
               <div className="faq-answer">
-                We value your privacy. Most of our tools process data locally or without persistent storage. We do not sell or share any data you input into our generators.
+                We value your privacy. The generators process what you type locally in your browser and do not store it. The speed checker is different: when you click it, the URL you entered is sent to Google PageSpeed Insights so Google can run the test. We do not sell or share the data you input into our generators.
               </div>
             </div>
           </div>

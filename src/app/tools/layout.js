@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Free SEO Tools | Ahmad Local SEO Expert",
-  description: "Use free SEO tools from Ahmad Local SEO Expert to check and improve your website rankings, performance and local search visibility.",
+  description: "6 free SEO tools with no sign-up: meta title and description generators, robots.txt, blog title and FAQ generators, plus a website speed check via Google PageSpeed Insights.",
   alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/tools" },
 };
 

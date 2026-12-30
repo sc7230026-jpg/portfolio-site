@@ -185,7 +185,7 @@ export default async function ServiceDetailPage({ params }) {
 
           <div style={{ display: "flex", gap: "15px", flexWrap: "wrap", alignItems: "center" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 32px" }}>
-              Claim Free SEO Audit <ArrowRight size={18} />
+              {service.ctaLabel || "Claim Free SEO Audit"} <ArrowRight size={18} />
             </Link>
             <a 
               href="tel:+923196902479" 
@@ -258,18 +258,94 @@ export default async function ServiceDetailPage({ params }) {
         </div>
       </section>
 
+      {/* ── Extra answer-first sections (data-driven; only services
+             with extraSections in servicesData render these) ── */}
+      {service.extraSections?.map((section, sIdx) => (
+        <section
+          key={sIdx}
+          style={{
+            padding: "65px 0",
+            background: sIdx % 2 === 1 ? "rgba(0, 48, 96, 0.02)" : "var(--white)",
+            borderBottom: "1px solid var(--border)",
+          }}
+        >
+          <div className="container" style={{ maxWidth: "1000px" }}>
+            <h2 style={{ fontSize: "2.1rem", marginBottom: "16px", color: "var(--dark-navy)" }}>
+              {section.heading}
+            </h2>
+            {section.intro ? (
+              <p style={{ color: "var(--text-muted)", fontSize: "1.05rem", lineHeight: "1.75", maxWidth: "880px", marginBottom: section.bullets || section.columns ? "28px" : "0" }}>
+                {section.intro}
+              </p>
+            ) : null}
+
+            {section.bullets ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "14px 30px" }}>
+                {section.bullets.map((item, i) => (
+                  <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: "10px", fontSize: "0.98rem", lineHeight: "1.65" }}>
+                    <CheckCircle size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "3px" }} />
+                    <span style={{ color: "var(--text-main)" }}>{item}</span>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+
+            {section.columns ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "25px" }}>
+                {section.columns.map((col, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      background: "white",
+                      padding: "28px",
+                      borderRadius: "18px",
+                      border: "1px solid var(--border)",
+                      boxShadow: "var(--shadow)",
+                    }}
+                  >
+                    <h3 style={{ fontSize: "1.15rem", marginBottom: "14px", fontWeight: "700", color: "var(--dark-navy)" }}>{col.title}</h3>
+                    <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+                      {col.bullets.map((item, j) => (
+                        <div key={j} style={{ display: "flex", alignItems: "flex-start", gap: "10px", fontSize: "0.95rem", lineHeight: "1.6" }}>
+                          <Check size={17} className="text-primary" style={{ flexShrink: 0, marginTop: "3px" }} />
+                          <span style={{ color: "var(--text-muted)" }}>{item}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+
+            {section.links ? (
+              <div style={{ display: "flex", gap: "12px 28px", flexWrap: "wrap", marginTop: "28px" }}>
+                {section.links.map((link, i) => (
+                  <Link
+                    key={i}
+                    href={link.href}
+                    style={{ display: "inline-flex", alignItems: "center", gap: "6px", color: "var(--primary)", fontWeight: "600", fontSize: "0.95rem", textDecoration: "none" }}
+                  >
+                    {link.label} <ArrowRight size={15} />
+                  </Link>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        </section>
+      ))}
+
       {/* ── Key Strategic Benefits ── */}
       <section className="section-padding">
         <div className="container" style={{ maxWidth: "1100px" }}>
           <div style={{ textAlign: "center", maxWidth: "750px", margin: "0 auto 50px" }}>
             <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
-              Measurable Business Impact
+              {service.benefitsEyebrow || "Measurable Business Impact"}
             </div>
             <h2 style={{ fontSize: "2.4rem", marginBottom: "15px" }}>
-              Why Invest in Professional {service.title}?
+              {service.benefitsHeading || `Why Invest in Professional ${service.title}?`}
             </h2>
             <p style={{ color: "var(--text-muted)", fontSize: "1.05rem" }}>
-              Every deliverable is calibrated to produce tangible commercial growth, higher customer acquisition, and defensible digital authority.
+              {service.benefitsIntro || "Every deliverable is calibrated to produce tangible commercial growth, higher customer acquisition, and defensible digital authority."}
             </p>
           </div>
 
@@ -358,11 +434,11 @@ export default async function ServiceDetailPage({ params }) {
         <div className="container" style={{ maxWidth: "1100px" }}>
           <div style={{ textAlign: "center", maxWidth: "700px", margin: "0 auto 50px" }}>
             <div style={{ color: "var(--primary)", fontWeight: "700", textTransform: "uppercase", letterSpacing: "1px", fontSize: "0.85rem", marginBottom: "10px" }}>
-              Structured Methodology
+              {service.processEyebrow || "Structured Methodology"}
             </div>
-            <h2 style={{ fontSize: "2.4rem", marginBottom: "15px" }}>Our 4-Step Execution Framework</h2>
+            <h2 style={{ fontSize: "2.4rem", marginBottom: "15px" }}>{service.processHeading || "Our 4-Step Execution Framework"}</h2>
             <p style={{ color: "var(--text-muted)" }}>
-              A disciplined, milestone-driven process ensuring predictable delivery and compounding results.
+              {service.processIntro || "A disciplined, milestone-driven process ensuring predictable delivery and compounding results."}
             </p>
           </div>
 
@@ -455,10 +531,10 @@ export default async function ServiceDetailPage({ params }) {
       }}>
         <div className="container" style={{ maxWidth: "800px" }}>
           <h2 style={{ fontSize: "clamp(2rem, 4vw, 2.8rem)", color: "white", marginBottom: "15px" }}>
-            Ready to Accelerate Your Search Dominance?
+            {service.finalCtaHeading || "Ready to Accelerate Your Search Dominance?"}
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
-            Contact Ahmad Local SEO Expert today for a free custom audit and strategic consultation tailored specifically to your website.
+            {service.finalCtaText || "Contact Ahmad Local SEO Expert today for a free custom audit and strategic consultation tailored specifically to your website."}
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>

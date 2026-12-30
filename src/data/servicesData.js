@@ -67,43 +67,106 @@ export const allServices = [
     slug: "local-seo",
     category: "seo-local-seo",
     title: "Local SEO Services",
-    heroBadge: "Google Maps & Local 3-Pack Authority",
-    metaTitle: "Local SEO Services | Google Maps 3-Pack Ranking",
-    metaDescription: "Professional Local SEO services by Ahmad Local SEO Expert. Dominate local search, rank in Google Maps 3-Pack, and attract high-converting nearby customers.",
-    shortDesc: "Dominate Google Maps 3-pack and regional searches with localized optimization.",
-    headline: "Attract Ready-to-Buy Local Customers & Dominate Google Maps",
-    subheadline: "We engineer hyper-localized search engine optimization strategies that place your business directly in front of nearby customers when they are ready to purchase.",
+    heroBadge: "Local SEO for Small Businesses",
+    metaTitle: "Local SEO Services for Small Businesses | From $149/mo – Ahmad Local SEO Expert",
+    metaDescription: "Local SEO services for small businesses: Google Business Profile optimization, citations, reviews and Maps visibility. Packages $149–$499/month, no setup fee. Free audit first.",
+    shortDesc: "Google Business Profile, citations, reviews and Maps visibility for nearby searches.",
+    headline: "Local SEO Services That Turn Nearby Searches Into Calls",
+    subheadline: "Local SEO services for small businesses that depend on nearby customers: Google Business Profile optimization, citations, reviews and service pages, managed monthly from $149 with no setup fee.",
+    ctaLabel: "Get Your Free Local SEO Audit",
+    benefitsEyebrow: "Why This Work Matters",
+    benefitsHeading: "A Clearer, More Complete Local Presence",
+    benefitsIntro: "The work below makes your business information complete and consistent wherever nearby customers check it. Rankings are decided by Google, so we report the work done and the visibility changes we can measure — without promising a position.",
+    processEyebrow: "How It Works",
+    processHeading: "Our Local SEO Process",
+    processIntro: "A plain four-step process: audit first, then setup, listings and reviews, then monthly tracking and reporting.",
+    finalCtaHeading: "Start With a Free Local SEO Audit",
+    finalCtaText: "See what is holding back your Google Business Profile, Maps visibility and local listings before you choose a package. Packages start at $149/month with no setup fee.",
     mappedServices: [
       "Local SEO Services",
-      "Google Maps SEO",
       "Local Keyword Research",
-      "Local Search Optimization",
-      "Local Competitor Analysis"
+      "Google Business Profile Optimization",
+      "Local Citation Building",
+      "Review Management"
     ],
     technicalComponents: [
-      "Local Schema Markup (LocalBusiness, GeoCoordinates)",
-      "Local Pack Rank Tracking",
+      "LocalBusiness Schema Markup",
+      "Geo-Grid Rank Tracking",
       "NAP Consistency Auditing",
-      "Localized Content Siloing"
+      "Service & Location Page Structure"
     ],
     benefits: [
-      "Rank in the coveted Google Maps Local 3-Pack for high-intent keywords",
-      "Increase inbound phone calls, direction requests, and walk-in foot traffic",
-      "Outrank local competitors across your target service radius and suburbs",
-      "Build verified localized trust through authoritative regional citations",
-      "Capture hyper-local mobile searches with near me search optimization",
-      "Measurable month-over-month ROI with transparent ranking and lead reporting"
+      "A complete Google Business Profile with correct categories, services, hours and photos",
+      "Consistent name, address and phone details across the directories customers check",
+      "Service pages that match the searches nearby customers actually make",
+      "A review request and reply workflow based on real customer reviews only",
+      "Geo-grid tracking that shows how your Maps visibility varies across your service area",
+      "A monthly report covering work completed, rankings tracked and profile activity"
+    ],
+    extraSections: [
+      {
+        heading: "What Is Local SEO?",
+        intro: "Local SEO is the work of helping a business show up when nearby customers search on Google and Google Maps — for example, a search for a service plus a place name, or a \"near me\" search. Google mainly weighs three things, and local SEO improves the parts you control:",
+        bullets: [
+          "Relevance: how well your Google Business Profile, services and website pages match what the person searched for",
+          "Distance: how close your business is to the person searching, which no provider can change",
+          "Prominence: how established and trusted your business looks, through reviews, citations and mentions"
+        ]
+      },
+      {
+        heading: "What's Included in Our Local SEO Services",
+        intro: "Local SEO is a bundle of connected tasks, not a single setting. A monthly package covers the following deliverables, scoped to the tier you choose:",
+        bullets: [
+          "Google Business Profile optimization and monthly management",
+          "Local keyword research for your services and service area",
+          "Service and location pages on your website, where your package includes them",
+          "Local citation building and cleanup of inconsistent listings",
+          "Review request workflow and professional replies to real reviews",
+          "Geo-grid rank tracking and a monthly performance report"
+        ],
+        links: [
+          { label: "Google Business Profile optimization & management", href: "/services/google-business-profile" },
+          { label: "Local citation building", href: "/services/local-citations" }
+        ]
+      },
+      {
+        heading: "Local SEO for Small Businesses",
+        intro: "Small businesses usually win customers from a defined local area, so visibility in Maps and local results matters more than national rankings. Our entry package starts at $149/month with no setup fee, which keeps the core work — profile, citations, posts and reporting — within a small-business budget. Start with a free audit so you can see what needs fixing before you pay for anything.",
+        links: [
+          { label: "See local SEO packages and pricing", href: "/packages" },
+          { label: "Get a free local SEO audit first", href: "/seo-audit" }
+        ]
+      },
+      {
+        heading: "Google Maps & the Local 3-Pack",
+        intro: "The Local 3-Pack is the group of three business listings Google shows with the map for local searches. We work on the signals behind it — profile completeness, categories, reviews, citations and relevant service pages — and track your position across a geo-grid. We do not guarantee a 3-Pack position or any specific ranking: Google decides the order, and distance from the searcher is outside anyone's control."
+      },
+      {
+        heading: "Local SEO Pricing Snapshot",
+        intro: "Local SEO is sold as a monthly package, not by the hour. There is no setup fee on any tier, and the free audit comes first so the recommended tier matches your market and goals.",
+        columns: [
+          { title: "Basic — $149/month", bullets: ["Entry package for a small business starting local SEO"] },
+          { title: "Standard — $299/month", bullets: ["More keywords, posts and citations, plus on-page local SEO and geo-grid tracking"] },
+          { title: "Premium — $499/month", bullets: ["Adds technical SEO, schema setup, local link building and a monthly strategy call"] }
+        ],
+        links: [
+          { label: "Compare full package features on the Packages page", href: "/packages" }
+        ]
+      }
     ],
     process: [
-      { step: "01", title: "Local Market & Competitor Audit", desc: "We analyze your existing local visibility, competitor geogrids, citation health, and keyword search intent." },
-      { step: "02", title: "On-Page & Local Schema Setup", desc: "We implement structured LocalBusiness schema, localized landing pages, geo-tags, and optimized meta assets." },
-      { step: "03", title: "Citation Building & Cleanup", desc: "We submit your exact NAP to high-tier industry directories and fix inconsistent legacy citations." },
-      { step: "04", title: "Geogrid Tracking & Scaling", desc: "We monitor rank radius expansion across a 5-15 mile grid, refining signals to maximize local capture." }
+      { step: "01", title: "Local Audit & Competitor Check", desc: "We review your Google Business Profile, website, citations, reviews and the competitors showing in Maps for your main services." },
+      { step: "02", title: "Profile & Website Setup", desc: "We optimize your profile categories and services, and set up local schema and service pages where your package includes them." },
+      { step: "03", title: "Citations & Reviews", desc: "We build and clean up directory listings so your details match everywhere, and set up a workflow for requesting and replying to real reviews." },
+      { step: "04", title: "Tracking & Monthly Reporting", desc: "We track rankings and Maps visibility, publish your package's Google Posts, and report the work done and the changes measured each month." }
     ],
     faqs: [
-      { q: "What is Local SEO and why does my business need it?", a: "Local SEO focuses on optimizing your digital presence to rank for geographically-constrained searches like 'plumber near me' or 'digital agency Multan'. Over 46% of all Google searches have local intent, making local visibility crucial for customer acquisition." },
-      { q: "How long does it take to see results in Google Maps?", a: "Most local businesses begin seeing noticeable rank improvements and call volume increases within 60 to 90 days of implementing our complete on-page, citation, and profile optimization strategy." },
-      { q: "Do you work with businesses outside of Pakistan?", a: "Yes! While based in Pakistan, Ahmad Local SEO Expert provides remote international SEO services to clients across the USA, UK, Canada, Australia, and worldwide." }
+      { q: "What is local SEO and why does my business need it?", a: "Local SEO helps your business appear when nearby customers search on Google and Google Maps for the services you offer. It covers your Google Business Profile, directory listings (citations), reviews and the local pages on your website. If your customers come from a town, city or service area, this is the search visibility that puts you in front of them at the moment they are choosing a provider." },
+      { q: "How long does local SEO take?", a: "Some fixes, such as correcting profile categories or inconsistent listings, can take effect within weeks. Noticeable movement in Maps and local rankings commonly takes around 60 to 90 days, and competitive markets can take three to six months or longer. Timelines depend on your starting point, reviews and competition, so we report progress monthly rather than promising a date." },
+      { q: "How much does local SEO cost?", a: "Our local SEO packages are Basic $149/month, Standard $299/month and Premium $499/month, with no setup fee on any tier. The right tier depends on your market and how much work your profile, listings and website need. Full features are listed on the Packages page (/packages), and the audit before you choose is free." },
+      { q: "Do you guarantee #1 or first-page rankings?", a: "No. Nobody can guarantee a Google ranking, because Google controls the results and factors such as the searcher's distance are outside any provider's control. What we commit to is the work itself — profile, citations, reviews, pages and reporting — and honest monthly reporting of what changed." },
+      { q: "Is local SEO worth it for a small business?", a: "It can be, if your customers search locally before they call or visit. A small business with a defined service area gets more from Maps and local visibility than from chasing national rankings. It is not right for every business, which is why we start with a free audit: you see the gaps and the likely work before deciding whether a package from $149/month makes sense." },
+      { q: "Do you work with businesses outside Pakistan?", a: "Yes. Ahmad Local SEO Expert is based in Pakistan and works online with clients in the USA, UK, Canada, Australia and other countries. Local SEO work — profile, citations, reviews and reporting — is handled remotely, with communication by WhatsApp, call and email." }
     ]
   },
 
@@ -112,43 +175,117 @@ export const allServices = [
     slug: "google-business-profile",
     category: "seo-local-seo",
     title: "Google Business Profile Optimization",
-    heroBadge: "Google Maps Optimization & Reputation",
+    heroBadge: "GBP Optimization & Monthly Management",
     metaTitle: "Google Business Profile Optimization & Management",
-    metaDescription: "Expert Google Business Profile (GBP) optimization and management services. Boost Google Maps ranking, acquire 5-star reviews, and fight spam listings.",
-    shortDesc: "Audit, verify, rank, and manage your Google Business Profile for maximum local calls.",
-    headline: "Transform Your Google Business Profile Into a 24/7 Lead Machine",
-    subheadline: "Maximize your profile completeness, primary category weighting, review velocity, and weekly engagement to capture top Google Maps placement.",
+    metaDescription: "Google Business Profile optimization and monthly management: categories, services, photos, posts, reviews and Maps visibility. Included in packages from $149/month, no setup fee.",
+    shortDesc: "Setup and monthly management of your Google Business Profile, posts and reviews.",
+    headline: "Google Business Profile Optimization & Management",
+    subheadline: "One-time profile setup plus monthly management of categories, services, photos, posts, Q&A and reviews — included in local SEO packages from $149/month, with no setup fee.",
+    ctaLabel: "Get Your Free GBP Audit",
+    benefitsEyebrow: "Why This Work Matters",
+    benefitsHeading: "A Complete, Actively Managed Profile",
+    benefitsIntro: "Your Google Business Profile is often the first thing a nearby customer sees. We keep it complete, accurate and active, and report what changed — without promising a Maps position Google controls.",
+    processEyebrow: "How It Works",
+    processHeading: "Our GBP Optimization & Management Process",
+    processIntro: "Audit first, then the one-time setup, then the monthly management work included in your package.",
+    finalCtaHeading: "Start With a Free GBP Audit",
+    finalCtaText: "We check your categories, services, photos, reviews and Maps visibility, then show you what to fix first. GBP work is included in packages from $149/month with no setup fee.",
     mappedServices: [
       "Google Business Profile Optimization",
       "Google Business Profile Management",
       "Review Management",
-      "Google Maps SEO"
+      "Google Posts & Q&A",
+      "Google Maps Visibility Tracking"
     ],
     technicalComponents: [
-      "Primary & Secondary Category Optimization",
-      "Geo-tagged Photo Upload Workflows",
-      "Review Schema & Sentiment Management",
-      "Google Maps Spam Listing Removal"
+      "Primary & Secondary Category Setup",
+      "Services, Attributes & Hours Accuracy",
+      "Photo, Post & Q&A Management",
+      "Review Replies & Monthly Reporting"
     ],
     benefits: [
-      "Higher placement in Google Maps search and desktop Knowledge Panels",
-      "Systematic 5-star review acquisition strategies that build client trust",
-      "Weekly post updates, product cataloging, and Q&A optimization",
-      "Spam fighting to remove fraudulent competitors clogging your local radius",
-      "Optimized primary and secondary categories to capture maximum search query volume",
-      "Direct conversion triggers: click-to-call, direction requests, and message booking"
+      "Correct primary and secondary categories, services, hours and attributes",
+      "A clear business description and service list that match what customers search for",
+      "Regular Google Posts and photos, at the frequency included in your package",
+      "Professional replies to real customer reviews, positive and negative",
+      "Q&A monitoring so common customer questions have accurate answers",
+      "Monthly reporting on profile activity and Maps visibility"
+    ],
+    extraSections: [
+      {
+        heading: "Optimization vs. Management: What's the Difference?",
+        intro: "These are two different jobs. Optimization is the one-time setup that gets the profile correct and complete; management is the recurring monthly work that keeps it active and accurate. Our packages include both: setup at the start, then management every month.",
+        columns: [
+          {
+            title: "One-Time Optimization (Setup)",
+            bullets: [
+              "Primary and secondary category selection",
+              "Services, description, hours and attributes completed",
+              "Photos added and profile details corrected",
+              "Duplicate or incorrect information flagged for correction"
+            ]
+          },
+          {
+            title: "Monthly Management (Ongoing)",
+            bullets: [
+              "Google Posts published at your package frequency",
+              "Review replies and Q&A monitoring",
+              "New photos and service updates added as needed",
+              "Spam listings reported where Google policy allows, and monthly reporting"
+            ]
+          }
+        ]
+      },
+      {
+        heading: "What's Included",
+        intro: "GBP optimization and management cover the parts of your profile customers actually see and use:",
+        bullets: [
+          "Categories, services, description, opening hours and attributes",
+          "Photos that show your business, team and work accurately",
+          "Google Posts about your services and updates",
+          "Questions & Answers monitoring and accurate answers",
+          "Review request workflow and replies to real reviews",
+          "Monthly report on calls, direction requests and profile views where Google provides them"
+        ],
+        links: [
+          { label: "See how GBP fits into full local SEO services", href: "/services/local-seo" },
+          { label: "Local citation building for consistent listings", href: "/services/local-citations" }
+        ]
+      },
+      {
+        heading: "Ranking Higher on Google Maps",
+        intro: "Google Maps results are mainly shaped by relevance (how well your profile matches the search), distance (how close you are to the searcher) and prominence (reviews, citations and how established your business looks). We improve the parts you control — categories, services, photos, posts, reviews and consistent listings — and track visibility over time. We do not guarantee a top Maps position: Google decides the order, and distance cannot be changed by any provider."
+      },
+      {
+        heading: "Reviews: Real Customers Only",
+        intro: "We set up a simple workflow — a direct review link, QR code and request templates — so satisfied customers can easily leave a review, and we reply professionally to the reviews you receive. Reviews must come from real customers: we never buy reviews, write fake reviews, or ask for reviews that do not reflect a genuine experience."
+      },
+      {
+        heading: "Access & Ownership: You Stay the Owner",
+        intro: "Your Google Business Profile belongs to you, and it is free from Google — you pay us for the optimization and management work, not for the profile itself. You invite us as a manager on the profile, so we never need your Google password, and you can remove our access at any time."
+      },
+      {
+        heading: "Pricing: Included in Local SEO Packages",
+        intro: "Google Business Profile optimization and management are included in our monthly local SEO packages — Basic $149/month, Standard $299/month and Premium $499/month, with no setup fee. We do not publish a separate standalone GBP-only price; start with a free audit and we will recommend the package that fits the work your profile needs.",
+        links: [
+          { label: "Compare packages and pricing", href: "/packages" },
+          { label: "Get your free GBP audit", href: "/seo-audit" }
+        ]
+      }
     ],
     process: [
-      { step: "01", title: "Profile Diagnostic Audit", desc: "We review categories, opening hours, attributes, services, photos, and competitor benchmarks." },
-      { step: "02", title: "Optimization & Asset Enhancement", desc: "We optimize descriptions, secondary categories, service menus, and upload geo-rich high-res visuals." },
-      { step: "03", title: "Review Velocity Protocol", desc: "We implement review acquisition workflows and craft keyword-rich professional review replies." },
-      { step: "04", title: "Ongoing Weekly Management", desc: "We publish weekly Google Posts, monitor Q&A sections, fight spam competitors, and track metrics." }
+      { step: "01", title: "Profile Audit", desc: "We review your categories, services, hours, attributes, photos and reviews, and compare your profile with competitors showing in Maps." },
+      { step: "02", title: "Optimization Setup", desc: "We correct categories and services, complete the description and attributes, and add accurate photos and business details." },
+      { step: "03", title: "Review Workflow", desc: "We set up your review link and request templates for real customers, and agree how reviews will be replied to." },
+      { step: "04", title: "Monthly Management & Reporting", desc: "We publish posts at your package frequency, monitor Q&A and reviews, report spam listings where policy allows, and send a monthly report." }
     ],
     faqs: [
-      { q: "What is Google Business Profile optimization?", a: "Google Business Profile optimization is the setup and improvement of your free Google listing: correct primary and secondary categories, services, description, photos, hours and attributes, so Google can match your business to relevant local searches and Maps results. Management is the ongoing part: weekly posts, Q&A monitoring, review replies and spam fighting." },
-      { q: "How much does GBP management cost?", a: "At Ahmad Local SEO Expert, Google Business Profile optimization and management are included in monthly local SEO packages starting at $149 per month, with Standard at $299 and Premium at $499 and no setup fee. Full details are on the Packages page (/packages)." },
-      { q: "Why is primary category selection so critical for GBP?", a: "Your primary category is the single strongest ranking signal in Google's local algorithm. Choosing the exact category that matches user intent often results in an immediate visibility spike." },
-      { q: "How do you help get more 5-star Google reviews?", a: "We provide proven review request templates, direct short-link QR codes, and SMS/email workflows that make it effortless for your satisfied customers to leave glowing feedback." }
+      { q: "What is Google Business Profile optimization?", a: "Google Business Profile optimization is the setup and improvement of your free Google listing: correct primary and secondary categories, services, description, photos, hours and attributes, so Google can match your business to relevant local searches and Maps results. Management is the ongoing part: posts, Q&A monitoring, review replies and reporting each month." },
+      { q: "How much does GBP management cost?", a: "At Ahmad Local SEO Expert, Google Business Profile optimization and management are included in monthly local SEO packages: Basic $149/month, Standard $299/month and Premium $499/month, with no setup fee. We do not publish a separate standalone GBP-only price. Full package details are on the Packages page (/packages)." },
+      { q: "What is the difference between GBP optimization and management?", a: "Optimization is the one-time setup: categories, services, description, hours, attributes and photos made correct and complete. Management is the recurring monthly work: Google Posts, review replies, Q&A monitoring, updates and reporting. Our packages include the setup first, then management every month." },
+      { q: "Is GMB optimization the same thing?", a: "Yes. GMB is short for Google My Business, the former name of Google Business Profile. \"GMB optimization\" and \"Google Business Profile optimization\" describe the same work on the same free Google listing; only the product name changed." },
+      { q: "How do you help get more Google reviews?", a: "We provide a direct review link, QR code and request templates that make it easy for real, satisfied customers to leave a review, and we reply professionally to reviews you receive. We never buy or fabricate reviews — every review must come from a genuine customer experience." },
+      { q: "Can you guarantee a top Maps position?", a: "No. Google decides Maps rankings using relevance, distance and prominence, and distance from the searcher is outside anyone's control. We improve the profile signals you do control, keep the profile active, and report visibility changes honestly each month." }
     ]
   },
 

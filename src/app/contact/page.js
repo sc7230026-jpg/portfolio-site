@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Phone, Mail, MapPin, MessageSquare, Clock, CheckCircle } from "lucide-react";
+import Link from "next/link";
+import { Phone, Mail, MapPin, MessageSquare, CheckCircle } from "lucide-react";
 import StructureTail from "@/components/StructureSections";
 import FaqSection from "@/components/FaqSection";
 
@@ -22,9 +23,29 @@ export default function Contact() {
   };
 
   const faqs = [
-    ["How do I hire a local SEO expert?", "Start with the free SEO audit. We review your rankings, Google Business Profile and competitors first, then recommend the package that fits. You can call or WhatsApp +92 319 6902479, email musk01615@gmail.com, or send the contact form on this page."],
+    ["How do I hire a local SEO expert?", <>Start with the <Link href="/seo-audit" style={{ color: "#EA580C", fontWeight: 700 }}>free local SEO audit</Link>. We review your rankings, Google Business Profile and competitors first, then recommend the package that fits. You can call or WhatsApp +92 319 6902479, email musk01615@gmail.com, or send the contact form on this page.</>],
+    ["How much does local SEO cost?", <>Monthly packages start at $149 per month for Basic, $299 per month for Standard and $499 per month for Premium, with no setup fee. Full details are on the <Link href="/packages">local SEO packages page</Link>.</>],
     ["Do you work with clients outside Pakistan?", "Yes. Based in Multan, Pakistan, Ahmad Local SEO Expert serves businesses across Pakistan and clients in the USA, UK, Canada and Australia, working online through WhatsApp, Zoom and shared reporting."],
-    ["How much does local SEO cost?", <>Monthly packages start at $149 per month for Basic, $299 per month for Standard and $499 per month for Premium, with no setup fee. Full details are on the <a href="/packages">Packages page</a>.</>]
+    ["Is the first consultation and audit free?", <>Yes. The <Link href="/seo-audit">first local SEO audit</Link> is free: we check your Google Business Profile, rankings, citations, reviews, website and competitors, share the findings and recommend a package only if it fits. You then decide whether to go ahead.</>]
+  ];
+
+  const nextSteps = [
+    {
+      title: "Get in Touch",
+      text: "Message us on WhatsApp, call, email or send the form on this page with your website and goals.",
+    },
+    {
+      title: "Free Local SEO Audit",
+      text: <>We review your Google Business Profile, Maps rankings, citations, reviews, website and competitors. <Link href="/seo-audit">See what the free audit checks</Link>.</>,
+    },
+    {
+      title: "Findings & Recommendation",
+      text: <>You receive the findings with a prioritized fix list and, if it fits, a recommendation from our <Link href="/packages">local SEO packages from $149/month</Link>.</>,
+    },
+    {
+      title: "You Decide",
+      text: "If you want us to implement the fixes, we confirm the package and terms with you before any work starts. If not, the audit findings are yours to use.",
+    },
   ];
 
   return (
@@ -34,10 +55,13 @@ export default function Contact() {
         <div className="container text-center">
           <div className="badge"><MapPin size={16} /> Get In Touch</div>
           <h1 style={{ fontSize: "3rem", marginBottom: "20px" }}>
-            Contact <span className="text-primary">Ahmad Local SEO Expert</span> in Multan
+            Hire a <span className="text-primary">Local SEO Expert</span> — Start With a Free Audit
           </h1>
           <p style={{ fontSize: "1.1rem", color: "var(--text-muted)", maxWidth: "650px", margin: "0 auto", lineHeight: "1.7" }}>
-            Ready to grow your business with expert Local SEO services in Multan? Get in touch today for a free consultation and let&apos;s discuss your growth strategy.
+            Call or WhatsApp +92 319 6902479, email us, or send the form below for a <Link href="/seo-audit" style={{ color: "#EA580C", fontWeight: 700 }}>free local SEO audit</Link>. Packages start at $149/month with no setup fee — see <Link href="/packages" style={{ color: "#EA580C", fontWeight: 700 }}>local SEO packages and pricing</Link> or browse our <Link href="/services" style={{ color: "#EA580C", fontWeight: 700 }}>SEO services</Link>.
+          </p>
+          <p style={{ fontSize: "0.9rem", color: "var(--text-muted)", marginTop: "16px" }}>
+            Based in Multan, Pakistan, working online with clients worldwide.
           </p>
         </div>
       </section>
@@ -52,7 +76,7 @@ export default function Contact() {
             <div>
               <h2 style={{ fontSize: "2rem", marginBottom: "30px" }}>Let&apos;s Start a Conversation</h2>
               <p style={{ color: "var(--text-muted)", lineHeight: "1.7", marginBottom: "40px" }}>
-                Whether you need Local SEO, Google Maps optimization, or a complete SEO strategy for your Multan business, I&apos;m here to help. Reach out through any of these channels:
+                Whether you need local SEO, Google Maps optimization, or a complete SEO strategy for your business, I&apos;m here to help. Reach out through any of these channels:
               </p>
 
               <div style={{ display: "flex", flexDirection: "column", gap: "25px", marginBottom: "40px" }}>
@@ -95,23 +119,13 @@ export default function Contact() {
                     <span style={{ color: "var(--text-muted)", fontSize: "0.9rem" }}>Multan, Punjab, Pakistan</span>
                   </div>
                 </div>
-
-                <div style={{ display: "flex", alignItems: "center", gap: "15px", padding: "20px", background: "var(--light)", borderRadius: "16px" }}>
-                  <div style={{ width: "50px", height: "50px", background: "var(--primary-glow)", borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                    <Clock size={22} style={{ color: "var(--primary)" }} />
-                  </div>
-                  <div>
-                    <strong style={{ display: "block" }}>Working Hours</strong>
-                    <span style={{ color: "var(--text-muted)", fontSize: "0.9rem" }}>Mon – Sat: 9:00 AM – 7:00 PM (PKT)</span>
-                  </div>
-                </div>
               </div>
             </div>
 
             {/* Contact Form */}
             <div style={{ background: "white", padding: "45px", borderRadius: "24px", boxShadow: "0 30px 60px rgba(0, 48, 96, 0.08)", border: "1px solid rgba(0, 48, 96, 0.12)" }}>
               <h3 style={{ fontSize: "1.4rem", marginBottom: "5px" }}>Send Us a Message</h3>
-              <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", marginBottom: "30px" }}>Fill out the form and we&apos;ll respond within 24 hours.</p>
+              <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", marginBottom: "30px" }}>Tell us about your business and goals — or message us on WhatsApp if you prefer.</p>
 
               <form onSubmit={handleSubmit}>
                 <div className="form-group">
@@ -137,18 +151,52 @@ export default function Contact() {
         </div>
       </section>
 
+      {/* What Happens Next */}
+      <section className="section-padding" style={{ background: "var(--light)" }}>
+        <div className="container">
+          <div className="text-center">
+            <h2 className="section-title">What Happens Next?</h2>
+            <p className="section-subtitle">No pressure and no guesswork: audit first, findings second, and you decide whether to go ahead.</p>
+          </div>
+          <div className="services-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" }}>
+            {nextSteps.map((step, index) => (
+              <div key={step.title} className="service-card">
+                <div
+                  style={{
+                    width: "44px",
+                    height: "44px",
+                    borderRadius: "50%",
+                    background: "var(--btn-orange)",
+                    color: "white",
+                    fontWeight: "800",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    marginBottom: "18px",
+                  }}
+                >
+                  {index + 1}
+                </div>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <FaqSection faqs={faqs} title="Contact Questions, Answered" />
 
       {/* Map Section */}
       <section style={{ background: "var(--dark)", padding: "60px 0", color: "white", textAlign: "center" }}>
         <div className="container">
-          <h2 style={{ fontSize: "2rem", marginBottom: "15px", color: "white" }}>Based in Multan, Serving Pakistan & Beyond</h2>
-          <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "30px" }}>Professional Local SEO services from the heart of South Punjab.</p>
+          <h2 style={{ fontSize: "2rem", marginBottom: "15px", color: "white" }}>Working Online With Clients Worldwide</h2>
+          <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "30px" }}>Local SEO services for businesses in Pakistan, the USA, UK, Canada, Australia and beyond — delivered online through WhatsApp, calls and shared reporting.</p>
           <div style={{ background: "rgba(255,255,255,0.05)", borderRadius: "20px", padding: "60px", border: "1px solid rgba(255,255,255,0.1)", display: "flex", alignItems: "center", justifyContent: "center", gap: "15px" }}>
             <MapPin size={40} style={{ color: "var(--primary)" }} />
             <div style={{ textAlign: "left" }}>
-              <strong style={{ fontSize: "1.3rem", display: "block", color: "white" }}>Multan, Punjab, Pakistan</strong>
-              <span style={{ color: "rgba(255,255,255,0.6)" }}>SEO Expert Ahmad — Available for local and remote consultations</span>
+              <strong style={{ fontSize: "1.3rem", display: "block", color: "white" }}>Online, Worldwide</strong>
+              <span style={{ color: "rgba(255,255,255,0.6)" }}>Ahmad Local SEO Expert — based in Multan, Pakistan, available for remote consultations</span>
             </div>
           </div>
         </div>
