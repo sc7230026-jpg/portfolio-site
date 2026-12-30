@@ -204,7 +204,7 @@ export default function AboutPage() {
         <div className="split" style={{ marginTop: 44, alignItems: "start" }}>
           <div>
             <div className="img-panel" style={{ marginBottom: 24 }}>
-              <img src="/about-ahmad-sign.svg" alt="Ahmad Local SEO Expert gold sign in Multan office" style={{ minHeight: 260 }} />
+              <img src="/about-ahmad-sign.svg" alt="Ahmad Local SEO Expert gold sign in Multan office" />
             </div>
             <div className="contact-card"><div className="icon"><Mail size={22} /></div><div><h3>Email Address</h3><p>musk01615@gmail.com</p></div></div>
             <div className="contact-card"><div className="icon"><Phone size={22} /></div><div><h3>Phone Number</h3><p><a href="tel:+923196902479" style={{ color: "inherit" }}>+92 319 6902479</a></p></div></div>

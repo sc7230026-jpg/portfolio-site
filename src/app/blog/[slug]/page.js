@@ -453,7 +453,7 @@ export default async function BlogPostPage({ params }) {
                     src={rPost.image}
                     alt={rPost.title}
                     loading="lazy"
-                    style={{ width: "100%", height: "170px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "18px" }}
+                    style={{ width: "100%", height: "auto", aspectRatio: "1200 / 630", objectFit: "contain", background: "white", borderRadius: "14px", display: "block", marginBottom: "18px" }}
                   />
                   <span style={{ color: "var(--primary)", fontWeight: "700", fontSize: "0.8rem", marginBottom: "10px", textTransform: "uppercase" }}>
                     {rPost.category}

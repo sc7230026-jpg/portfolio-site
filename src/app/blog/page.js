@@ -159,17 +159,17 @@ export default function BlogPage() {
                 }}
               >
                 {/* Card Image */}
-                <div style={{ height: "200px", position: "relative", borderBottom: "1px solid rgba(0, 48, 96, 0.12)" }}>
+                <div style={{ aspectRatio: "1200 / 630", position: "relative", borderBottom: "1px solid rgba(0, 48, 96, 0.12)", background: "white" }}>
                   <img
                     src={post.image}
                     alt={post.title}
                     loading="lazy"
-                    style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                    style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }}
                   />
                   <span
                     style={{
                       position: "absolute",
-                      top: "16px",
+                      bottom: "16px",
                       left: "16px",
                       background: "white",
                       color: "var(--primary)",

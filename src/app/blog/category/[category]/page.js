@@ -113,7 +113,7 @@ export default async function BlogCategoryPage({ params }) {
                       src={post.image}
                       alt={post.title}
                       loading="lazy"
-                      style={{ width: "100%", height: "180px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "20px" }}
+                      style={{ width: "100%", height: "auto", aspectRatio: "1200 / 630", objectFit: "contain", background: "white", borderRadius: "14px", display: "block", marginBottom: "20px" }}
                     />
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "15px", fontSize: "0.85rem", color: "var(--text-muted)" }}>
                       <span style={{ background: "var(--light-blue)", color: "var(--primary)", padding: "4px 10px", borderRadius: "50px", fontWeight: "600" }}>
