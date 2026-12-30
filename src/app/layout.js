@@ -30,6 +30,9 @@ export default function RootLayout({ children }) {
     "url": "https://ahmad-local-seo-expert.vercel.app/",
     "logo": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
     "telephone": "+92 319 6902479",
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61596952538275"
+    ],
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Multan",
