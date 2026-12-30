@@ -21,6 +21,7 @@ import {
   Brain,
   CheckCircle,
 } from "lucide-react";
+import Link from "next/link";
 import StructureTail from "@/components/StructureSections";
 
 export default function Tools() {
@@ -176,16 +177,19 @@ export default function Tools() {
         <div className="container">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "60px", alignItems: "center" }}>
             <div>
-              <div className="badge">Free SEO Tools · No Sign-Up</div>
+              <div className="badge">Free Local SEO Tools · No Sign-Up</div>
               <h1 style={{ fontSize: "3.5rem", marginBottom: "25px", lineHeight: "1.2" }}>
-                Free SEO Tools to Help Improve <span className="text-primary">Rankings</span> & Performance
+                Free <span className="text-primary">Local SEO Tools</span>
               </h1>
               <p style={{ fontSize: "1.2rem", color: "var(--text-muted)", marginBottom: "40px", maxWidth: "600px" }}>
-                Six free tools for your website and content: instant generators that run in your browser, plus a speed check that opens Google PageSpeed Insights for a real report from Google.
+                Ten free tools for local businesses: a Google review link generator, LocalBusiness schema generator, GBP audit self-check and review calculator — plus instant generators that run in your browser and a speed check that opens Google PageSpeed Insights for a real report from Google. No sign-up, no email gate.
               </p>
               <div style={{ display: "flex", gap: "20px" }}>
-                <a href="#playground" className="btn btn-primary">
-                  Interactive Playground
+                <a href="#local-tools" className="btn btn-primary">
+                  Local SEO Tools
+                </a>
+                <a href="#playground" className="btn btn-outline">
+                  Website &amp; Content Tools
                 </a>
               </div>
             </div>
@@ -238,7 +242,7 @@ export default function Tools() {
                   zIndex: 3,
                 }}
               >
-                <div style={{ fontWeight: 800, fontSize: "1.2rem" }}>6 Free Tools</div>
+                <div style={{ fontWeight: 800, fontSize: "1.2rem" }}>10 Free Tools</div>
                 <div style={{ fontSize: "0.8rem" }}>No sign-up needed</div>
               </div>
             </div>
@@ -246,11 +250,42 @@ export default function Tools() {
         </div>
       </section>
 
+
+      {/* Local SEO tool pages */}
+      <section id="local-tools" className="section-padding" style={{ background: "white", scrollMarginTop: "90px" }}>
+        <div className="container">
+          <div className="text-center">
+            <h2 className="section-title">Google Business Profile &amp; Review Tools</h2>
+            <p className="section-subtitle">Free local SEO tools for your Google Business Profile, reviews and website schema. Each tool has its own page, runs in your browser, and needs no sign-up.</p>
+          </div>
+          <div className="services-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))" }}>
+            {[
+              { href: "/tools/google-review-link-generator", name: "Google Review Link Generator", desc: "Paste your Place ID and get a direct link customers use to leave a Google review, plus ready-made request messages." },
+              { href: "/tools/google-business-profile-audit", name: "GBP Audit Self-Check", desc: "Answer 15 quick questions about your Google Business Profile and get a self-check score with a prioritized fix list." },
+              { href: "/tools/local-business-schema-generator", name: "Local Business Schema Generator", desc: "Fill in your business details and copy ready-to-paste LocalBusiness JSON-LD schema for your website." },
+              { href: "/tools/google-review-calculator", name: "Google Review Calculator", desc: "Work out how many 5-star reviews you need to reach your target rating — and what one 1-star review costs." },
+            ].map((tool) => (
+              <div key={tool.href} className="service-card">
+                <h3><Link href={tool.href}>{tool.name}</Link></h3>
+                <p>{tool.desc}</p>
+                <Link href={tool.href} className="btn btn-outline" style={{ marginTop: "18px" }}>Use this free tool</Link>
+              </div>
+            ))}
+          </div>
+          <p style={{ textAlign: "center", color: "var(--text-muted)", marginTop: "36px", lineHeight: "1.7" }}>
+            Want these done for you? See our <Link href="/services/google-business-profile">Google Business Profile optimization</Link>,{" "}
+            <Link href="/packages">local SEO packages from $149/month</Link>, or start with a{" "}
+            <Link href="/seo-audit">free local SEO audit</Link>. For third-party tools we recommend, read{" "}
+            <Link href="/blog/top-free-seo-tools">our guide to the top free SEO tools</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* Interactive Tool Playground */}
       <section id="playground" className="section-padding" style={{ background: "var(--light)", scrollMarginTop: "90px" }}>
         <div className="container">
           <div className="text-center">
-            <h2 className="section-title">Interactive Tool Playground</h2>
+            <h2 className="section-title">Website &amp; Content Tools</h2>
             <p className="section-subtitle">Select any tool below to run it instantly in your browser.</p>
           </div>
 
@@ -419,7 +454,7 @@ export default function Tools() {
                 <Unlock />
               </div>
               <h4 style={{ fontSize: "1.3rem", marginBottom: "15px" }}>100% Free</h4>
-              <p style={{ color: "var(--text-muted)" }}>Use all 6 tools without sign-up, subscription, or hidden fees.</p>
+              <p style={{ color: "var(--text-muted)" }}>Use all 10 tools without sign-up, subscription, or hidden fees.</p>
             </div>
             <div style={{ textAlign: "center" }}>
               <div style={{ fontSize: "2.5rem", color: "var(--primary)", marginBottom: "20px", display: "flex", justifyContent: "center" }}>
@@ -443,7 +478,7 @@ export default function Tools() {
             <div className="faq-item">
               <div className="faq-question">Are these tools really free to use?</div>
               <div className="faq-answer">
-                Yes, all 6 tools on Ahmad Local SEO Expert are completely free to use. We don&apos;t require any registration or payment to access them.
+                Yes, all 10 tools on Ahmad Local SEO Expert are completely free to use. We don&apos;t require any registration, email address or payment to access them.
               </div>
             </div>
             <div className="faq-item">
@@ -455,7 +490,7 @@ export default function Tools() {
             <div className="faq-item">
               <div className="faq-question">Do you save the data I input into the tools?</div>
               <div className="faq-answer">
-                We value your privacy. The generators process what you type locally in your browser and do not store it. The speed checker is different: when you click it, the URL you entered is sent to Google PageSpeed Insights so Google can run the test. We do not sell or share the data you input into our generators.
+                We value your privacy. The generators and local SEO tools process what you type locally in your browser and do not store it. The speed checker is different: when you click it, the URL you entered is sent to Google PageSpeed Insights so Google can run the test. We do not sell or share the data you input into our tools.
               </div>
             </div>
           </div>

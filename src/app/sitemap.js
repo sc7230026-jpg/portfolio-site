@@ -19,6 +19,10 @@ export default function sitemap() {
     { url: `${baseUrl}/seo-audit`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.85 },
     { url: `${baseUrl}/packages`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/tools`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools/google-review-link-generator`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools/local-business-schema-generator`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools/google-business-profile-audit`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/tools/google-review-calculator`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/privacy-policy`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/terms-and-conditions`, lastModified: currentDate, changeFrequency: "yearly", priority: 0.3 },
   ];

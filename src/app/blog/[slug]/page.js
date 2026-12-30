@@ -54,6 +54,7 @@ export async function generateMetadata({ params }) {
       url: canonicalUrl,
       type: "article",
       publishedTime: toISODate(post.date),
+      modifiedTime: toISODate(post.dateModified || post.date),
       authors: [post.author],
       siteName: "Ahmad Local SEO Expert",
       images: [{ url: `${siteUrl}${post.image}`, width: 1200, height: 630, alt: post.title }],
@@ -114,7 +115,7 @@ function ArticleContent({ content }) {
               <tr style={{ background: "var(--light)" }}>
                 {headerRow.map((cell, idx) => (
                   <th key={idx} style={{ padding: "14px 18px", textAlign: "left", border: "1px solid rgba(0, 48, 96, 0.12)", fontWeight: "700" }}>
-                    {cell}
+                    {renderInline(cell)}
                   </th>
                 ))}
               </tr>
@@ -124,7 +125,7 @@ function ArticleContent({ content }) {
                 <tr key={rIdx} style={{ background: rIdx % 2 === 0 ? "white" : "var(--light)" }}>
                   {row.map((cell, cIdx) => (
                     <td key={cIdx} style={{ padding: "12px 18px", border: "1px solid rgba(0, 48, 96, 0.12)" }}>
-                      {cell}
+                      {renderInline(cell)}
                     </td>
                   ))}
                 </tr>
@@ -254,7 +255,7 @@ export default async function BlogPostPage({ params }) {
     },
     image: `https://ahmad-local-seo-expert.vercel.app${post.image}`,
     datePublished: toISODate(post.date),
-    dateModified: toISODate(post.date),
+    dateModified: toISODate(post.dateModified || post.date),
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,
@@ -342,13 +343,18 @@ export default async function BlogPostPage({ params }) {
           <div style={{ display: "flex", alignItems: "center", gap: "25px", paddingTop: "20px", borderTop: "1px solid rgba(0, 48, 96, 0.12)", color: "var(--text-muted)", fontSize: "0.9rem", flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <div style={{ width: "32px", height: "32px", borderRadius: "50%", background: "var(--btn-orange)", color: "white", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "700", fontSize: "0.85rem" }}>
-                AL
+                A
               </div>
-              <span style={{ fontWeight: "600", color: "var(--dark)" }}>{post.author}</span>
+              <Link href="/about" style={{ fontWeight: "600", color: "var(--dark)", textDecoration: "none" }}>{post.author}</Link>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              <Calendar size={15} /> {post.date}
+              <Calendar size={15} /> Published {post.date}
             </div>
+            {post.dateModified && post.dateModified !== post.date && (
+              <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
+                <Clock size={15} /> Updated {post.dateModified}
+              </div>
+            )}
           </div>
         </div>
       </section>
@@ -425,7 +431,7 @@ export default async function BlogPostPage({ params }) {
               Need Help Implementing This Strategy?
             </h3>
             <p style={{ color: "var(--text-muted)", fontSize: "1.05rem", maxWidth: "600px", margin: "0 auto 25px", lineHeight: "1.6" }}>
-              Get in touch with Ahmad Local SEO Expert for a free consultation. We help local and national businesses dominate Google search results.
+              Get in touch with Ahmad Local SEO Expert for a free consultation. We help local and national businesses improve their visibility in Google Search and Maps.
             </p>
             <div style={{ display: "flex", justifyContent: "center", gap: "15px", flexWrap: "wrap" }}>
               <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "14px 28px" }}>
@@ -508,7 +514,7 @@ export default async function BlogPostPage({ params }) {
             Ready to Scale Your Online Revenue?
           </h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "600px", margin: "0 auto 35px", color: "rgba(255,255,255,0.9)", lineHeight: "1.7" }}>
-            Get a tailored search optimization audit and unlock first-page Google rankings.
+            Get a tailored search optimization audit and a clear, honest plan for improving your Google visibility.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-call-white" style={{ padding: "16px 36px" }}>

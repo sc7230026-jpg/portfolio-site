@@ -53,8 +53,30 @@ export default async function RegionalLocationPage({ params }) {
     notFound();
   }
 
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `Local SEO Services for ${location.country} Businesses`,
+    serviceType: "Local SEO",
+    description: location.metaDescription,
+    provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+    areaServed: { "@type": "Country", name: location.country },
+    url: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}`,
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
+      { "@type": "ListItem", position: 2, name: `Local SEO in ${location.country}`, item: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}` },
+    ],
+  };
+
   return (
     <main style={{ minHeight: "100vh", background: "var(--white)" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {/* ── Hero ── */}
       <section style={{ 
         background: "linear-gradient(180deg, #FFFBF5 0%, #FFFFFF 100%)", 
@@ -67,7 +89,7 @@ export default async function RegionalLocationPage({ params }) {
           <nav style={{ marginBottom: "20px", fontSize: "0.85rem", color: "#52677D" }}>
             <Link href="/" style={{ color: "#52677D", textDecoration: "none" }}>Home</Link>
             {" / "}
-            <Link href="/services" style={{ color: "#52677D", textDecoration: "none" }}>Locations</Link>
+            <span>Locations</span>
             {" / "}
             <span style={{ color: "var(--primary)", fontWeight: "600" }}>{location.country}</span>
           </nav>
@@ -85,7 +107,7 @@ export default async function RegionalLocationPage({ params }) {
             marginBottom: "20px",
             color: "#EA580C"
           }}>
-            <span>{location.flag}</span> International Remote Delivery Model
+            <span>{location.flag}</span> {location.slug === "pakistan" ? "Based in Multan · Nationwide Delivery" : "International Remote Delivery Model"}
           </div>
 
           <h1 style={{ fontSize: "clamp(2.3rem, 4.5vw, 3.6rem)", color: "var(--dark-navy)", marginBottom: "20px", fontWeight: "800", lineHeight: "1.2" }}>
@@ -128,13 +150,13 @@ export default async function RegionalLocationPage({ params }) {
               <Clock className="text-primary" size={24} />
               <div>
                 <div style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Time Zone Overlap:</div>
-                <div style={{ fontWeight: "700", fontSize: "0.95rem" }}>Direct Overlap Windows</div>
+                <div style={{ fontWeight: "700", fontSize: "0.95rem" }}>{location.timeZoneOverlap}</div>
               </div>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
               <CreditCard className="text-primary" size={24} />
               <div>
-                <div style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Invoicing Currency:</div>
+                <div style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Package Pricing:</div>
                 <div style={{ fontWeight: "700", fontSize: "0.95rem" }}>{location.currency}</div>
               </div>
             </div>
@@ -142,7 +164,7 @@ export default async function RegionalLocationPage({ params }) {
               <ShieldCheck className="text-primary" size={24} />
               <div>
                 <div style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>Delivery Model:</div>
-                <div style={{ fontWeight: "700", fontSize: "0.95rem" }}>Senior Remote Specialists</div>
+                <div style={{ fontWeight: "700", fontSize: "0.95rem" }}>{location.deliveryModel}</div>
               </div>
             </div>
           </div>
@@ -160,8 +182,11 @@ export default async function RegionalLocationPage({ params }) {
               <h2 style={{ fontSize: "2.3rem", marginBottom: "20px" }}>
                 Tailored Digital Strategy for {location.country}
               </h2>
-              <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginBottom: "25px" }}>
+              <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginBottom: "16px" }}>
                 {location.overview}
+              </p>
+              <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginBottom: "25px" }}>
+                {location.overview2}
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {location.whyUs.map((point, idx) => (
@@ -211,13 +236,35 @@ export default async function RegionalLocationPage({ params }) {
         </div>
       </section>
 
+      {/* ── Local Search Detail ── */}
+      <section className="section-padding" style={{ paddingTop: "0" }}>
+        <div className="container" style={{ maxWidth: "1050px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "25px" }}>
+            {location.details.map((d, idx) => (
+              <div key={idx} style={{ background: "white", padding: "30px", borderRadius: "16px", border: "1px solid var(--border)", boxShadow: "var(--shadow)" }}>
+                <h3 style={{ fontSize: "1.15rem", marginBottom: "12px", color: "var(--dark-navy)" }}>{d.title}</h3>
+                <p style={{ color: "var(--text-muted)", fontSize: "0.95rem", lineHeight: "1.7" }}>{d.text}</p>
+              </div>
+            ))}
+          </div>
+          <p style={{ color: "var(--text-muted)", lineHeight: "1.8", marginTop: "35px", textAlign: "center" }}>
+            See how the work is structured: <Link href="/services/local-seo" style={{ color: "var(--primary)", fontWeight: "600" }}>Local SEO services</Link>,{" "}
+            <Link href="/services/google-business-profile" style={{ color: "var(--primary)", fontWeight: "600" }}>Google Business Profile optimization</Link>,{" "}
+            <Link href="/packages" style={{ color: "var(--primary)", fontWeight: "600" }}>monthly packages from $149</Link> and{" "}
+            <Link href="/case-studies" style={{ color: "var(--primary)", fontWeight: "600" }}>case studies</Link>
+            {location.slug === "pakistan" && (<>, or our <Link href="/services/local-seo-multan" style={{ color: "var(--primary)", fontWeight: "600" }}>Local SEO in Multan</Link> page if your business is in Multan</>)}
+            {" "}— or start with a <Link href="/seo-audit" style={{ color: "var(--primary)", fontWeight: "600" }}>free SEO audit</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* ── Honest Transparency Notice ── */}
       <section style={{ background: "rgba(0, 48, 96, 0.02)", padding: "60px 0", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
         <div className="container" style={{ maxWidth: "850px", textAlign: "center" }}>
           <ShieldCheck size={36} className="text-primary" style={{ margin: "0 auto 15px" }} />
           <h3 style={{ fontSize: "1.5rem", marginBottom: "12px" }}>Radical Transparency & Zero Deception</h3>
           <p style={{ color: "var(--text-muted)", lineHeight: "1.7", fontSize: "0.98rem" }}>
-            Ahmad Local SEO Expert is proudly based in Multan, Pakistan. We never set up fake foreign mailboxes, virtual front offices, or pretend to be locally domiciled in {location.country}. Our clients choose us for our world-class technical competence, white-hat integrity, and exceptional return on investment.
+            {location.transparencyNote}
           </p>
         </div>
       </section>
@@ -267,10 +314,10 @@ export default async function RegionalLocationPage({ params }) {
       }}>
         <div className="container" style={{ maxWidth: "800px" }}>
           <h2 style={{ fontSize: "clamp(2rem, 4vw, 2.8rem)", color: "white", marginBottom: "15px" }}>
-            Scale Your {location.country} Search Presence Today
+            Grow Your {location.country} Search Presence
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", fontSize: "1.1rem", lineHeight: "1.7", marginBottom: "35px" }}>
-            Receive a forensic analysis of your local rankings, competitor gap analysis, and tailored quote.
+            Start with a free audit of your Google Business Profile, local rankings and website — then a clear quote before anything begins. Monthly packages start at $149 with no setup fee.
           </p>
           <div style={{ display: "flex", gap: "15px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-primary" style={{ padding: "16px 36px" }}>

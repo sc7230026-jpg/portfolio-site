@@ -1,4 +1,6 @@
 // Ahmad Local SEO Expert - Regional Target Locations & International Remote Delivery
+// Honest remote-delivery pages: based in Multan, Pakistan; no foreign offices,
+// no invented clients, rankings, payment methods or compliance claims.
 
 export const targetLocations = [
   {
@@ -6,29 +8,40 @@ export const targetLocations = [
     country: "United States",
     code: "US",
     flag: "🇺🇸",
-    currency: "USD ($)",
-    timeZoneOverlap: "EST / CST / PST afternoon and evening overlap with dedicated comms channels",
-    metaTitle: "Local SEO Services for US Businesses | Ahmad Local SEO",
-    metaDescription: "Remote SEO, Google Business Profile optimization, and custom web development for United States businesses. High ROI, US market expertise, seamless communication.",
-    headline: "High-ROI Local SEO & Web Development for US Businesses",
-    subheadline: "Scale your US local visibility and outrank high-competition American competitors with expert remote SEO, Google Maps optimization, and custom websites.",
-    overview: "We partner with US business owners, healthcare practices, contractors, and digital agencies to dominate Google search results across major metropolitan areas and regional markets throughout the United States.",
+    currency: "USD ($) — packages from $149/mo",
+    timeZoneOverlap: "24/7 WhatsApp support; calls in your business hours",
+    deliveryModel: "Remote from Multan, Pakistan",
+    metaTitle: "Local SEO Services for US Businesses | Ahmad Local SEO Expert",
+    metaDescription: "Local SEO and Google Business Profile optimization for US businesses, delivered remotely from Pakistan. Monthly packages from $149, no setup fee, transparent monthly reporting and 24/7 WhatsApp support.",
+    headline: "Local SEO for US Businesses, Delivered Remotely from Pakistan",
+    subheadline: "Google Business Profile optimization, Google Maps visibility and local SEO for American small businesses — managed online from Multan, Pakistan, with monthly reporting and no fake US office.",
+    overview: "Most US customers start with a local search: \"near me\", a city name, or a ZIP code. Google answers with the Map Pack first, so a complete Google Business Profile, consistent business details and a website that matches how Americans actually search decide who gets the call.",
+    overview2: "We work on that whole picture remotely: profile categories and services, local keyword research by city and ZIP code, citation consistency, genuine review routines and the service pages your profile links to. You grant access, approve the plan, and see the work in a monthly report — nothing depends on us being in your state.",
     whyUs: [
-      "Deep understanding of US consumer search intent, city-level geo-grids, and competitive densities",
-      "Over 60% cost efficiency compared to US-based agencies without sacrificing technical caliber",
-      "Seamless EST/CST/PST scheduling for weekly strategy calls and WhatsApp / Slack updates",
-      "Transparent USD invoicing via Stripe, wire transfer, or Payoneer",
-      "100% white-hat techniques strictly adhering to Google's Helpful Content and local search guidelines"
+      "Local keyword research built around US search habits: city, neighborhood and ZIP-code phrasing, in American spelling",
+      "Google Business Profile setup and management: categories, services, photos, posts, Q&A and review replies",
+      "Citation cleanup so your name, address and phone number match everywhere they appear online",
+      "Monthly reporting on rankings, calls, direction requests and website traffic — plain numbers, no vanity metrics",
+      "24/7 support on WhatsApp, with calls scheduled inside your US business hours"
+    ],
+    details: [
+      { title: "How US local search behaves", text: "American searchers lean heavily on \"near me\" and Map Pack results, and they compare ratings and review counts before calling. That makes your Google Business Profile — its categories, services, photos and recent reviews — the first thing to fix, before any blog content." },
+      { title: "ZIP codes, cities and service areas", text: "US targeting is geographic at a fine grain: one business can serve several ZIP codes or suburbs, each with its own search demand. We map keywords and service pages to the areas you actually serve instead of stuffing one page with every city name." },
+      { title: "Directories and consistency", text: "Your business details likely sit on general and industry directories already. We check that the name, address and phone number agree across the listings that matter for your trade, because conflicting details confuse both customers and Google." }
     ],
     topServices: [
-      { slug: "local-seo", title: "US Local SEO & Google 3-Pack Domination" },
-      { slug: "google-business-profile", title: "US Google Business Profile Management & Spam Fighting" },
-      { slug: "web-development", title: "Custom Next.js & WordPress Development for US Brands" },
-      { slug: "google-ads", title: "US Google Ads PPC Campaign Management" }
+      { slug: "local-seo", title: "Local SEO & Google 3-Pack Visibility" },
+      { slug: "google-business-profile", title: "Google Business Profile Management" },
+      { slug: "local-citations", title: "Citation Cleanup & Directory Consistency" },
+      { slug: "web-design", title: "Web Design for US Small Businesses" }
     ],
+    transparencyNote: "Ahmad Local SEO Expert is based in Multan, Pakistan. We do not have a US office, a US mailbox or a virtual address pretending otherwise — the work is delivered remotely, and the price and reporting reflect that honestly.",
     faqs: [
-      { q: "How do you handle time zone differences between Pakistan and the USA?", a: "We maintain dedicated afternoon and evening shifts that directly overlap with US business hours (EST, CST, and PST). Our US clients enjoy responsive daily communication, scheduled Zoom calls, and real-time support." },
-      { q: "Do you have experience with US local search markets?", a: "Yes! We have successfully ranked local service clients in competitive US metropolitan areas including Texas, Florida, California, New York, and the Midwest." }
+      { q: "Do you work with businesses in the United States?", a: "Yes. Our local SEO packages are open to US businesses and delivered entirely online from Multan, Pakistan: Google Business Profile work, local keyword research, citations, reviews and website optimization. You keep ownership of every account and approve changes before they go live." },
+      { q: "How do time zones and communication work from the USA?", a: "Pakistan is roughly 9–13 hours ahead of US time zones depending on your state and daylight saving. Support is available 24/7 on WhatsApp, and calls are scheduled at a time inside your business hours — you will never need to be awake at 3 a.m. to reach us." },
+      { q: "How do I pay from the United States?", a: "Packages are priced in USD from $149/month with no setup fee. Card payment options are being set up; until then, payment is arranged in writing (for example by bank transfer) and confirmed before any work begins. We will never send you to an unverified checkout link." },
+      { q: "Do you have an office in the United States?", a: "No — and we will not pretend otherwise. We are based in Multan, Pakistan, with no fake US address. Local SEO is account and website work, so it is delivered remotely with direct WhatsApp communication and monthly reports." },
+      { q: "How does reporting work?", a: "You receive a monthly report covering local rankings, Google Business Profile calls and direction requests, website traffic and the work completed that month, plus what is planned next. If a number goes down, the report says so and explains what we are doing about it." }
     ]
   },
   {
@@ -36,28 +49,40 @@ export const targetLocations = [
     country: "United Kingdom",
     code: "GB",
     flag: "🇬🇧",
-    currency: "GBP (£)",
-    timeZoneOverlap: "GMT / BST morning and afternoon near-synchronous communication",
-    metaTitle: "Local SEO Services for UK Businesses | Ahmad Local SEO",
-    metaDescription: "Drive UK organic traffic and Google Maps rankings. Professional remote SEO, web design, and digital marketing tailored to the British market.",
-    headline: "Dominate UK Local Search & Google Maps with Proven SEO Strategies",
-    subheadline: "Capture high-intent British search traffic across London, Manchester, Birmingham, and regional UK markets with data-driven remote SEO and web design.",
-    overview: "UK local search is fiercely competitive. We help British trades, professional firms, eCommerce brands, and service companies outrank national competitors and secure top Google 3-Pack placement.",
+    currency: "USD ($) — packages from $149/mo",
+    timeZoneOverlap: "24/7 WhatsApp support; calls in UK business hours",
+    deliveryModel: "Remote from Multan, Pakistan",
+    metaTitle: "Local SEO Services for UK Businesses | Ahmad Local SEO Expert",
+    metaDescription: "Local SEO and Google Business Profile optimisation for UK businesses, delivered remotely from Pakistan. Monthly packages from $149, no setup fee, transparent monthly reporting and 24/7 WhatsApp support.",
+    headline: "Local SEO for UK Businesses, Delivered Remotely from Pakistan",
+    subheadline: "Google Business Profile optimisation, Google Maps visibility and local SEO for British small businesses — managed online from Multan, Pakistan, in British English, with no pretend London office.",
+    overview: "UK customers search locally with town names, postcode areas and \"near me\" — and they read reviews closely before ringing. The Map Pack takes the top of those results, so your Google Business Profile and the consistency of your business details matter more than any single blog post.",
+    overview2: "We handle that work remotely: profile categories and services, keyword research in British spelling, postcode-aware service pages, citation consistency and a genuine review routine. Everything is done in accounts you own, with a monthly report showing rankings, calls and enquiries.",
     whyUs: [
-      "Convenient GMT / BST time zone alignment allowing near-synchronous daily collaboration",
-      "Substantial cost savings compared to Central London and regional UK marketing agencies",
-      "Familiarity with UK geographical nuances, postcode-level targeting, and British search vernacular",
-      "Full compliance with UK GDPR and data protection requirements",
-      "Transparent GBP billing with clear milestone deliverables"
+      "Keyword research and copy in British English — optimisation, enquiries, organisation — matched to how UK customers search",
+      "Google Business Profile setup and management: categories, services, photos, posts, Q&A and review replies",
+      "Postcode and town-level targeting for the areas you genuinely serve, not a stuffed list of place names",
+      "Monthly reporting on rankings, calls, direction requests and website traffic in plain language",
+      "24/7 support on WhatsApp, with calls scheduled inside UK business hours"
+    ],
+    details: [
+      { title: "Postcode-level local search", text: "British searchers often include a town or postcode district, and Google localises results tightly. We structure keywords and service pages around the towns and postcode areas you actually cover, so each page answers a real local search instead of competing with your own homepage." },
+      { title: "British spelling and vernacular", text: "Copy written in American spelling reads as foreign to UK customers and can miss the exact phrases they type. Service pages, profile descriptions and posts are written in British English with UK terms for your trade." },
+      { title: "Directories and consistency", text: "UK businesses usually appear on a mix of general and trade directories. We check that your name, address and phone number are identical across the listings that matter, since mismatches weaken local rankings and send customers to old numbers." }
     ],
     topServices: [
-      { slug: "local-seo", title: "UK Local SEO & Town-Level Geo Targeting" },
-      { slug: "technical-seo", title: "Core Web Vitals & Technical Speed Audits for UK Sites" },
-      { slug: "web-design", title: "Modern Conversion-Focused Web Design for UK Firms" },
-      { slug: "meta-ads", title: "Meta Ads & Social Lead Generation for British Brands" }
+      { slug: "local-seo", title: "Local SEO & Town-Level Targeting" },
+      { slug: "google-business-profile", title: "Google Business Profile Management" },
+      { slug: "technical-seo", title: "Technical SEO & Site Speed Audits" },
+      { slug: "web-design", title: "Web Design for UK Small Businesses" }
     ],
+    transparencyNote: "Ahmad Local SEO Expert is based in Multan, Pakistan. We do not have a UK office, a London mailbox or a virtual address pretending otherwise — the work is delivered remotely, and the price and reporting reflect that honestly.",
     faqs: [
-      { q: "Is your work compliant with UK GDPR regulations?", a: "Yes. All web development, tracking setups, and cookie consent mechanisms we engineer strictly comply with UK GDPR and Privacy and Electronic Communications Regulations (PECR)." }
+      { q: "Do you work with businesses in the United Kingdom?", a: "Yes. Our local SEO packages are open to UK businesses and delivered entirely online from Multan, Pakistan: Google Business Profile work, local keyword research, citations, reviews and website optimisation, written in British English. You keep ownership of every account." },
+      { q: "How do time zones and communication work from the UK?", a: "Pakistan is 4–5 hours ahead of the UK depending on British Summer Time, so there is a comfortable overlap with your working day. Support is available 24/7 on WhatsApp, and calls are scheduled inside UK business hours." },
+      { q: "How do I pay from the United Kingdom?", a: "Packages are priced in USD from $149/month with no setup fee. Card payment options are being set up; until then, payment is arranged in writing (for example by bank transfer) and confirmed before any work begins." },
+      { q: "Do you have an office in the United Kingdom?", a: "No — and we will not pretend otherwise. We are based in Multan, Pakistan, with no fake UK address. Local SEO is account and website work, delivered remotely with direct WhatsApp communication and monthly reports." },
+      { q: "How does reporting work?", a: "You receive a monthly report covering local rankings, Google Business Profile calls and direction requests, website traffic and the work completed that month, plus the plan for next month. If a number goes down, the report says so plainly." }
     ]
   },
   {
@@ -65,28 +90,40 @@ export const targetLocations = [
     country: "Canada",
     code: "CA",
     flag: "🇨🇦",
-    currency: "CAD ($)",
-    timeZoneOverlap: "EST / MST / PST direct communication overlap",
-    metaTitle: "Local SEO for Canadian Businesses | Ahmad Local SEO",
-    metaDescription: "Grow your Canadian business with professional remote Local SEO, Google Business Profile optimization, and high-performance web development.",
-    headline: "Attract Ready-to-Buy Canadian Customers with Targeted Local SEO",
-    subheadline: "From Toronto and Vancouver to Calgary and Montreal, we deliver hyper-targeted local SEO and web development that converts Canadian searchers into loyal clients.",
-    overview: "Canadian consumers rely heavily on Google Maps and localized search to discover local service providers and retailers. We optimize your digital presence to dominate Canadian search engines.",
+    currency: "USD ($) — packages from $149/mo",
+    timeZoneOverlap: "24/7 WhatsApp support; calls in your business hours",
+    deliveryModel: "Remote from Multan, Pakistan",
+    metaTitle: "Local SEO Services for Canadian Businesses | Ahmad Local SEO Expert",
+    metaDescription: "Local SEO and Google Business Profile optimization for Canadian businesses, delivered remotely from Pakistan. Monthly packages from $149, no setup fee, transparent monthly reporting and 24/7 WhatsApp support.",
+    headline: "Local SEO for Canadian Businesses, Delivered Remotely from Pakistan",
+    subheadline: "Google Business Profile optimization, Google Maps visibility and local SEO for Canadian small businesses — managed online from Multan, Pakistan, with monthly reporting and no fake Canadian office.",
+    overview: "Canadian customers search by city, neighbourhood and postal code area, then compare Map Pack listings and reviews before calling. A complete Google Business Profile, consistent business details and pages written the way Canadians search decide who gets that call.",
+    overview2: "We do that work remotely: profile categories and services, city-level keyword research, citation consistency, a genuine review routine and service pages for the areas you cover. Accounts stay in your name, and a monthly report shows rankings, calls and direction requests.",
     whyUs: [
-      "Expertise in province-level and bilingual SEO considerations across Canada",
-      "Direct timezone overlap with Ontario, Alberta, and British Columbia business hours",
-      "Significant ROI advantage over high-overhead domestic Canadian marketing agencies",
-      "Full transparency with regular reporting on Canadian rankings, traffic, and phone inquiries",
-      "Clean, modern web development built for Canadian mobile networks and searchers"
+      "Keyword research and copy in Canadian spelling — neighbourhood, centre, organized/organised as your market uses it",
+      "Google Business Profile setup and management: categories, services, photos, posts, Q&A and review replies",
+      "City and postal-code-area targeting matched to the areas you genuinely serve",
+      "Monthly reporting on rankings, calls, direction requests and website traffic in plain language",
+      "24/7 support on WhatsApp, with calls scheduled inside your Canadian business hours"
+    ],
+    details: [
+      { title: "City and neighbourhood search", text: "In larger Canadian metros, customers search by neighbourhood as much as by city. We map keywords and service pages to the districts you actually serve so each page targets a distinct local search instead of one generic city page trying to rank for everything." },
+      { title: "Canadian spelling and terms", text: "Canadian English mixes British and American conventions, and customers notice when copy reads as imported. Profile text, service pages and posts use Canadian spelling and the terms your trade uses locally." },
+      { title: "Directories and consistency", text: "Your details likely sit on general and industry directories already. We check that name, address and phone number match across the listings that matter, because conflicting details weaken local visibility and misdirect customers." }
     ],
     topServices: [
-      { slug: "local-seo", title: "Canadian Local 3-Pack & City Ranking Services" },
-      { slug: "google-business-profile", title: "Canadian GBP Verification & Review Acquisition" },
-      { slug: "ecommerce-development", title: "E-commerce Development with CAD & Interac Support" },
-      { slug: "lead-generation", title: "Inbound Lead Generation for Canadian Contractors & Pros" }
+      { slug: "local-seo", title: "Local SEO & Google 3-Pack Visibility" },
+      { slug: "google-business-profile", title: "Google Business Profile Management" },
+      { slug: "local-citations", title: "Citation Cleanup & Directory Consistency" },
+      { slug: "web-design", title: "Web Design for Canadian Small Businesses" }
     ],
+    transparencyNote: "Ahmad Local SEO Expert is based in Multan, Pakistan. We do not have a Canadian office, mailbox or virtual address pretending otherwise — the work is delivered remotely, and the price and reporting reflect that honestly.",
     faqs: [
-      { q: "Can you target specific Canadian cities and provinces?", a: "Absolutely. We build localized landing pages, manage city-specific citations, and optimize Google Business Profiles for exact metropolitan areas across Ontario, BC, Alberta, Quebec, and beyond." }
+      { q: "Do you work with businesses in Canada?", a: "Yes. Our local SEO packages are open to Canadian businesses and delivered entirely online from Multan, Pakistan: Google Business Profile work, local keyword research, citations, reviews and website optimization in Canadian spelling. You keep ownership of every account." },
+      { q: "How do time zones and communication work from Canada?", a: "Pakistan is roughly 9–13 hours ahead of Canadian time zones depending on your province and daylight saving. Support is available 24/7 on WhatsApp, and calls are scheduled at a time inside your business hours." },
+      { q: "How do I pay from Canada?", a: "Packages are priced in USD from $149/month with no setup fee. Card payment options are being set up; until then, payment is arranged in writing (for example by bank transfer) and confirmed before any work begins. We will never send you to an unverified checkout link." },
+      { q: "Do you have an office in Canada?", a: "No — and we will not pretend otherwise. We are based in Multan, Pakistan, with no fake Canadian address. Local SEO is account and website work, delivered remotely with direct WhatsApp communication and monthly reports." },
+      { q: "How does reporting work?", a: "You receive a monthly report covering local rankings, Google Business Profile calls and direction requests, website traffic and the work completed that month, plus what is planned next. If a number goes down, the report says so and explains the response." }
     ]
   },
   {
@@ -94,28 +131,40 @@ export const targetLocations = [
     country: "Australia",
     code: "AU",
     flag: "🇦🇺",
-    currency: "AUD ($)",
-    timeZoneOverlap: "AEST / AWST morning and afternoon dedicated communication windows",
-    metaTitle: "Local SEO for Australian Businesses | Ahmad Local SEO",
-    metaDescription: "Dominate Google search in Sydney, Melbourne, Brisbane, and Perth. Expert remote Local SEO, web design, and digital marketing for Australian businesses.",
-    headline: "Dominate Australian Google Search & Local Maps Rankings",
-    subheadline: "Help your Australian business stand out in Sydney, Melbourne, Brisbane, and beyond with strategic remote SEO and high-converting web design.",
-    overview: "The Australian digital economy is booming, and local search visibility is essential for service businesses and trades. We provide cutting-edge SEO and development services tailored for the Australian landscape.",
+    currency: "USD ($) — packages from $149/mo",
+    timeZoneOverlap: "24/7 WhatsApp support; good daytime overlap",
+    deliveryModel: "Remote from Multan, Pakistan",
+    metaTitle: "Local SEO Services for Australian Businesses | Ahmad Local SEO Expert",
+    metaDescription: "Local SEO and Google Business Profile optimisation for Australian businesses, delivered remotely from Pakistan. Monthly packages from $149, no setup fee, transparent monthly reporting and 24/7 WhatsApp support.",
+    headline: "Local SEO for Australian Businesses, Delivered Remotely from Pakistan",
+    subheadline: "Google Business Profile optimisation, Google Maps visibility and local SEO for Australian small businesses and tradies — managed online from Multan, Pakistan, with no pretend Sydney office.",
+    overview: "Australian customers search on their phones, by suburb and postcode, and they check ratings before they ring. The Map Pack sits above the regular results for those searches, so your Google Business Profile, reviews and consistent business details carry most of the weight.",
+    overview2: "We handle that work remotely: profile categories and services, suburb-level keyword research in Australian spelling, citation consistency, a genuine review routine and service pages for the areas you cover. Accounts stay in your name, with a monthly report on rankings, calls and enquiries.",
     whyUs: [
-      "Targeted Australian directory citations (TrueLocal, Yellow Pages AU, Hotfrog, AussieWeb)",
-      "Dedicated morning communication windows aligned with Sydney and Melbourne business hours",
-      "Cost-effective agency partnership offering premium technical caliber at unmatched value",
-      "Expertise in mobile-first optimization suited for Australia's mobile-first consumer base",
-      "Clear AUD reporting with monthly video breakdowns of keyword ranking leaps"
+      "Keyword research and copy in Australian English — optimisation, enquiries, local trade terms",
+      "Google Business Profile setup and management: categories, services, photos, posts, Q&A and review replies",
+      "Suburb and postcode targeting matched to the service area you genuinely cover",
+      "Monthly reporting on rankings, calls, direction requests and website traffic in plain language",
+      "24/7 support on WhatsApp, with a comfortable daytime overlap for calls"
+    ],
+    details: [
+      { title: "Suburb-level local search", text: "In Australian cities, customers search by suburb as often as by city. We structure keywords and service pages around the suburbs you actually work in, so each page answers a real local search instead of one city page stretched over the whole metro area." },
+      { title: "Mobile-first customers", text: "Most local searches happen on a phone, often with intent to call straight away. Profile accuracy, tap-to-call details, opening hours and a fast mobile website matter more than long articles — that is where the work starts." },
+      { title: "Directories and consistency", text: "Australian businesses usually appear on a mix of general and trade directories. We check that your name, address and phone number agree across the listings that matter, since mismatches weaken local rankings and send customers to old numbers." }
     ],
     topServices: [
-      { slug: "local-seo", title: "Aussie Local SEO & Google Maps Optimization" },
-      { slug: "local-citations", title: "Australian NAP Citations & Niche Directory Building" },
-      { slug: "web-design", title: "Responsive Web Design for Australian Tradies & Businesses" },
-      { slug: "google-ads", title: "Australian Google Ads Management for Immediate Leads" }
+      { slug: "local-seo", title: "Local SEO & Google Maps Visibility" },
+      { slug: "google-business-profile", title: "Google Business Profile Management" },
+      { slug: "local-citations", title: "Citation Cleanup & Directory Consistency" },
+      { slug: "web-design", title: "Web Design for Australian Businesses" }
     ],
+    transparencyNote: "Ahmad Local SEO Expert is based in Multan, Pakistan. We do not have an Australian office, mailbox or virtual address pretending otherwise — the work is delivered remotely, and the price and reporting reflect that honestly.",
     faqs: [
-      { q: "Do you build citations on Australian-specific directories?", a: "Yes! We manually submit and verify your business on prominent Australian platforms such as TrueLocal, YellowPages AU, Hotfrog Australia, PureLocal, and industry-specific portals." }
+      { q: "Do you work with businesses in Australia?", a: "Yes. Our local SEO packages are open to Australian businesses and delivered entirely online from Multan, Pakistan: Google Business Profile work, local keyword research, citations, reviews and website optimisation in Australian spelling. You keep ownership of every account." },
+      { q: "How do time zones and communication work from Australia?", a: "Australia is only about 3–5 hours ahead of Pakistan, so our working days overlap comfortably. Support is available 24/7 on WhatsApp, and calls are scheduled inside your business hours." },
+      { q: "How do I pay from Australia?", a: "Packages are priced in USD from $149/month with no setup fee. Card payment options are being set up; until then, payment is arranged in writing (for example by bank transfer) and confirmed before any work begins. We will never send you to an unverified checkout link." },
+      { q: "Do you have an office in Australia?", a: "No — and we will not pretend otherwise. We are based in Multan, Pakistan, with no fake Australian address. Local SEO is account and website work, delivered remotely with direct WhatsApp communication and monthly reports." },
+      { q: "How does reporting work?", a: "You receive a monthly report covering local rankings, Google Business Profile calls and direction requests, website traffic and the work completed that month, plus the plan for next month. If a number goes down, the report says so plainly." }
     ]
   },
   {
@@ -123,28 +172,40 @@ export const targetLocations = [
     country: "Pakistan",
     code: "PK",
     flag: "🇵🇰",
-    currency: "PKR (Rs)",
-    timeZoneOverlap: "PKT local time, same-day meetings and direct phone/WhatsApp communication",
-    metaTitle: "Local SEO Services in Pakistan | Ahmad Local SEO",
-    metaDescription: "Pakistan's leading Local SEO and web development specialist based in Multan. Dominate Google search across Lahore, Karachi, Islamabad, and Multan.",
-    headline: "Pakistan's Premier Local SEO Expert & Web Development Specialist",
-    subheadline: "Headquartered in Multan, we empower Pakistani businesses to dominate local Google search, establish brand authority, and compete on the international stage.",
-    overview: "As Pakistan's digital economy surges, businesses that establish organic search dominance today will lead their industries tomorrow. We deliver world-class SEO, custom web development, and digital marketing tailored to the Pakistani market.",
+    currency: "USD ($) — packages from $149/mo",
+    timeZoneOverlap: "PKT — same time zone, direct phone & WhatsApp",
+    deliveryModel: "Based in Multan, nationwide remote delivery",
+    metaTitle: "Local SEO Services in Pakistan | Ahmad Local SEO Expert",
+    metaDescription: "Local SEO and Google Business Profile optimization for businesses across Pakistan, based in Multan. Monthly packages from $149, no setup fee, transparent monthly reporting and 24/7 WhatsApp support.",
+    headline: "Local SEO Services Across Pakistan, Based in Multan",
+    subheadline: "Nationwide local SEO and Google Business Profile optimization for Pakistani businesses — delivered online from our base in Multan, Punjab, with direct WhatsApp communication in your own time zone.",
+    overview: "Pakistani customers search in English, in Roman Urdu and by area name, then check Google Maps ratings before calling or messaging on WhatsApp. Businesses with a complete Google Business Profile, genuine reviews and consistent details take most of those enquiries.",
+    overview2: "This page is for businesses anywhere in Pakistan — Lahore, Karachi, Islamabad, Faisalabad and beyond — served remotely from Multan. If your business is in Multan itself, our dedicated Local SEO in Multan page covers city-level services and the areas we serve locally.",
     whyUs: [
-      "Physical office presence in Multan with direct face-to-face and local phone availability (+92 319 6902479)",
-      "Deep understanding of Pakistani consumer search habits, Urdu/English bilingual queries, and WhatsApp purchasing flows",
-      "Integration with local payment gateways including JazzCash, Easypaisa, Safepay, and direct bank transfers",
-      "Proven track record ranking businesses #1 across Multan, Lahore, Islamabad, and Karachi",
-      "Transparent PKR pricing packages tailored for local Pakistani SMEs and startups"
+      "Based in Multan, Punjab — same time zone, direct phone and WhatsApp communication (+92 319 6902479)",
+      "Keyword research that reflects how Pakistani customers search, in English and Roman Urdu phrasing",
+      "Google Business Profile setup and management: categories, services, photos, posts, Q&A and review replies",
+      "Citation consistency so your name, address and phone number match across directories",
+      "Monthly reporting on rankings, calls, direction requests and website traffic in plain language"
+    ],
+    details: [
+      { title: "Nationwide, delivered online", text: "Local SEO is account and website work, so a business in Karachi or Islamabad gets the same process as one in Multan: audit, keyword research, profile optimization, citations, reviews and monthly reporting — all coordinated on WhatsApp and calls, no travel needed." },
+      { title: "How Pakistani customers search", text: "Searches mix English service terms with city and area names, and many customers move straight to a call or WhatsApp message from the Maps listing. Accurate phone numbers, opening hours, photos and recent reviews on your profile therefore matter as much as your website." },
+      { title: "Multan businesses", text: "Our home city has its own page: Local SEO in Multan covers Google Maps ranking, the Multan areas we serve and city-level services. Businesses elsewhere in Pakistan are served through the nationwide packages described here." }
     ],
     topServices: [
-      { slug: "local-seo", title: "Local SEO Multan & Nationwide City Domination" },
-      { slug: "google-business-profile", title: "Google Business Profile Setup & Local Maps 3-Pack" },
-      { slug: "web-development", title: "Custom Web Development & Urdu/English E-commerce" },
-      { slug: "lead-generation", title: "WhatsApp & Call Lead Generation for Pakistani Businesses" }
+      { slug: "local-seo", title: "Local SEO Services Across Pakistan" },
+      { slug: "google-business-profile", title: "Google Business Profile Setup & Management" },
+      { slug: "local-citations", title: "Citation Cleanup & Directory Consistency" },
+      { slug: "web-design", title: "Web Design for Pakistani Businesses" }
     ],
+    transparencyNote: "Ahmad Local SEO Expert is based in Multan, Punjab, Pakistan. Nationwide work is delivered online with direct WhatsApp communication — we do not claim branch offices in other cities that do not exist.",
     faqs: [
-      { q: "Can I visit your office in Multan?", a: "Yes! We are based in Multan, Pakistan. You can schedule an in-person meeting or call us directly at +92 319 6902479." }
+      { q: "Do you work with businesses across Pakistan?", a: "Yes. We serve businesses nationwide from our base in Multan — local SEO, Google Business Profile optimization, citations, reviews and website work, all delivered online. Multan businesses can also see our dedicated Local SEO in Multan page for city-level detail." },
+      { q: "How do communication and meetings work?", a: "We are in the same time zone (PKT). Support is available 24/7 on WhatsApp, calls are direct on +92 319 6902479, and Multan clients can arrange an in-person meeting by appointment." },
+      { q: "How do I pay from Pakistan?", a: "Packages are priced in USD from $149/month with no setup fee. Card payment options are being set up; until then, payment is arranged in writing (for example by bank transfer) and confirmed before any work begins. Ask us about PKR payment when you request your free audit — the exact arrangement is confirmed in writing first." },
+      { q: "Do you have an office in Pakistan?", a: "Yes — we are based in Multan, Punjab, and Multan clients can meet by appointment. We do not claim branch offices in other cities; nationwide work is delivered online with direct WhatsApp communication." },
+      { q: "How does reporting work?", a: "You receive a monthly report covering local rankings, Google Business Profile calls and direction requests, website traffic and the work completed that month, plus what is planned next. If a number goes down, the report says so and explains the response." }
     ]
   }
 ];

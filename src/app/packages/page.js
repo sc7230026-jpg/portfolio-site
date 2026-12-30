@@ -66,7 +66,7 @@ export default function Packages() {
     ["Google Posts per Month", "4", "8", false],
     ["Keywords Tracking", "5", "10", "20"],
     ["Local Citations", "20", "40", false],
-    ["Monthly Performance Report", true, false, false],
+    ["Monthly Performance Report", true, true, true],
     ["Review Generation System", false, true, false],
     ["On-Page Local SEO", false, true, false],
     ["Geo-Grid Rank Tracking", false, true, false],
@@ -131,7 +131,9 @@ export default function Packages() {
     ["How long does local SEO take to show results?", "Google Business Profile improvements can show within weeks. Competitive rankings generally take three to six months of consistent work. Progress is tracked and reported monthly, so you can see movement before full results arrive."],
     ["Do you guarantee first-page or #1 rankings?", "No. No honest agency can guarantee Google rankings, because Google controls the results. What we guarantee is the work itself: a properly optimized Google Business Profile, citations, posts, review system and monthly reporting, all visible to you."],
     ["Is local SEO worth it for a small business?", "Yes, if customers search for your service near them. Local SEO services for small business put your business in Google Maps and the Local Pack, where nearby customers call and visit. The Basic Package at $149 per month is built for small businesses that want a properly optimized Google presence without a setup fee."],
-    ["Is there a setup fee or long contract?", <>There is no setup fee on any package — Basic is $149 per month, Standard is $299 per month and Premium is $499 per month. Contract length, cancellation and payment terms are confirmed with you in writing before any work starts, so there are no surprises. <Link href="/contact">Ask us</Link> if you would like the terms explained before choosing a package.</>],
+    ["Is there a setup fee or long contract?", "No. There is no setup fee on any package, and every package is month-to-month with no long-term contract — Basic is $149 per month, Standard is $299 per month and Premium is $499 per month. You stay because the work and monthly reports are worth it, not because a contract locks you in."],
+    ["How do I cancel my package?", <>Cancel anytime by giving us notice in writing (email or WhatsApp message) before your next billing cycle starts, and you will not be charged again. Cancellation takes effect at the end of your current paid cycle. We do not offer a refund guarantee, so fees for a cycle that has already started are not refunded. Full details are in our <Link href="/terms-and-conditions">terms and conditions</Link>.</>],
+    ["How do I pay, and when does work start?", "Work starts after your first payment. Payment is by bank transfer, with card payment coming soon — ask us about the current payment options when you choose a package, and we will confirm the details in writing before you pay anything. After that, each monthly cycle is billed in advance and you receive a monthly report on the work done."],
     ["What is the difference between Standard and Premium?", "Standard ($299/month) focuses on local visibility: 10 keywords tracked, 8 Google Posts per month, a review generation system, 40 local citations, on-page local SEO and geo-grid rank tracking. Premium ($499/month) is for competitive markets: 20 keywords tracked, technical SEO, schema markup setup, local link building and a monthly strategy call. The comparison table above lists both packages exactly; if you are unsure which fits, start with the free audit and we will recommend one."],
   ];
 
@@ -354,7 +356,7 @@ export default function Packages() {
         <div className="container" style={{ maxWidth: "880px" }}>
           <div className="text-center">
             <h2 className="section-title">Package Terms, Plainly</h2>
-            <p className="section-subtitle">The prices below are the full monthly prices. Anything else is confirmed with you before work starts.</p>
+            <p className="section-subtitle">Month-to-month packages with no long-term contract. Here is exactly how billing, cancellation and reporting work.</p>
           </div>
           <div style={{ background: "var(--light)", border: "1px solid rgba(0, 48, 96, 0.12)", borderRadius: "16px", padding: "32px" }}>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "14px", color: "var(--text-muted)", lineHeight: "1.7" }}>
@@ -368,7 +370,23 @@ export default function Packages() {
               </li>
               <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
                 <Check size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
-                <span><strong style={{ color: "var(--dark)" }}>Contract, cancellation and payment terms</strong> are confirmed with you in writing before any work starts. <Link href="/contact">Ask us</Link> and we will explain them before you choose a package.</span>
+                <span><strong style={{ color: "var(--dark)" }}>Month-to-month, no long-term contract.</strong> Every package runs one monthly billing cycle at a time.</span>
+              </li>
+              <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
+                <Check size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
+                <span><strong style={{ color: "var(--dark)" }}>Cancel anytime:</strong> give us notice in writing (email or WhatsApp message) before your next billing cycle starts and you will not be charged again. Cancellation takes effect at the end of your current paid cycle, and we do not offer a refund guarantee for a cycle that has already started.</span>
+              </li>
+              <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
+                <Check size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
+                <span><strong style={{ color: "var(--dark)" }}>Payment:</strong> by bank transfer, with card payment coming soon. Work starts after your first payment, and each monthly cycle is billed in advance. Ask us about current payment options before you start — details are confirmed in writing before you pay.</span>
+              </li>
+              <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
+                <Check size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
+                <span><strong style={{ color: "var(--dark)" }}>Monthly reports:</strong> every package includes a monthly report on the work done and your tracked rankings and profile actions.</span>
+              </li>
+              <li style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
+                <Check size={18} style={{ color: "var(--primary)", flexShrink: 0, marginTop: "4px" }} />
+                <span><strong style={{ color: "var(--dark)" }}>No ranking or refund guarantee:</strong> we guarantee the work and reporting described above, not Google rankings or sales. See our <Link href="/terms-and-conditions">terms and conditions</Link> for the full terms, or <Link href="/contact">ask us</Link> before choosing a package.</span>
               </li>
             </ul>
           </div>

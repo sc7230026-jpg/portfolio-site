@@ -6,9 +6,37 @@ import { BookOpen, ArrowRight, Clock, Calendar, User, Search, Phone, MessageSqua
 import { blogPosts, blogCategories, getFeaturedPost } from "@/data/blogData";
 import StructureTail from "@/components/StructureSections";
 
+const blogClusters = [
+  {
+    title: "Start Here: Local SEO Basics",
+    description: "What local SEO is, and whether it or traditional SEO should come first for your business.",
+    slugs: ["what-is-local-seo", "seo-vs-local-seo"],
+  },
+  {
+    title: "Google Business Profile & Maps",
+    description: "Set up your profile properly, then work the levers that move your Maps position.",
+    slugs: ["google-business-profile-optimization", "improve-google-maps-ranking"],
+  },
+  {
+    title: "SEO Fundamentals",
+    description: "Keywords, on-page structure, technical health, content, internal links and backlinks.",
+    slugs: ["how-to-find-right-keywords", "on-page-seo-guide", "technical-seo-checklist", "seo-friendly-content", "internal-linking-seo", "what-are-backlinks"],
+  },
+  {
+    title: "Tools & Growth",
+    description: "Free tools worth using, and the order to run marketing channels in.",
+    slugs: ["top-free-seo-tools", "digital-marketing-strategies-growth"],
+  },
+];
+
+function categorySlug(cat) {
+  return cat.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+
 export default function BlogPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const featuredPost = getFeaturedPost();
+  const postBySlug = Object.fromEntries(blogPosts.map((post) => [post.slug, post]));
 
   const filteredPosts =
     selectedCategory === "All"
@@ -24,10 +52,16 @@ export default function BlogPage() {
             <BookOpen size={16} /> SEO Knowledge Hub
           </div>
           <h1 style={{ fontSize: "3.2rem", marginBottom: "20px", lineHeight: "1.2" }}>
-            SEO Blog & <span className="text-primary">Digital Marketing Insights</span>
+            Local SEO Blog: <span className="text-primary">Google Maps & Business Profile Guides</span>
           </h1>
           <p style={{ fontSize: "1.15rem", color: "var(--text-muted)", maxWidth: "750px", margin: "0 auto", lineHeight: "1.7" }}>
-            Practical SEO, Local SEO, Google Business Profile, technical SEO, content marketing, and digital marketing strategies to help businesses grow their online visibility.
+            Practical guides for small and local businesses, written by{" "}
+            <Link href="/about" style={{ color: "var(--primary)", fontWeight: "600" }}>Ahmad</Link>{" "}
+            and updated as Google changes. New here? Start with{" "}
+            <Link href="/blog/what-is-local-seo" style={{ color: "var(--primary)", fontWeight: "600" }}>what local SEO is</Link>,
+            then browse the clusters below — or skip straight to a{" "}
+            <Link href="/seo-audit" style={{ color: "var(--primary)", fontWeight: "600" }}>free SEO audit</Link>{" "}
+            of your own business.
           </p>
         </div>
       </section>
@@ -125,6 +159,44 @@ export default function BlogPage() {
                 />
               </div>
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* Topic Clusters (all posts linked with descriptive anchors) */}
+      {selectedCategory === "All" && (
+        <section className="section-padding" style={{ paddingTop: "20px", paddingBottom: "20px" }}>
+          <div className="container">
+            <h2 className="section-title" style={{ textAlign: "left", marginBottom: "8px" }}>Browse by Topic</h2>
+            <p style={{ color: "var(--text-muted)", marginBottom: "35px" }}>
+              Every guide on this blog, grouped into the order most businesses should read them.
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "30px" }}>
+              {blogClusters.map((cluster) => (
+                <div key={cluster.title} style={{ background: "white", border: "1px solid rgba(0, 48, 96, 0.12)", borderRadius: "24px", padding: "30px", boxShadow: "var(--shadow)" }}>
+                  <h3 style={{ fontSize: "1.25rem", color: "var(--dark)", marginBottom: "10px", lineHeight: "1.35" }}>{cluster.title}</h3>
+                  <p style={{ color: "var(--text-muted)", fontSize: "0.92rem", lineHeight: "1.65", marginBottom: "18px" }}>{cluster.description}</p>
+                  <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+                    {cluster.slugs.map((slug) => (
+                      <li key={slug} style={{ marginBottom: "12px" }}>
+                        <Link href={`/blog/${slug}`} style={{ color: "var(--primary)", fontWeight: "600", fontSize: "0.95rem", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "6px" }}>
+                          {postBySlug[slug]?.title} <ArrowRight size={14} />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <p style={{ color: "var(--text-muted)", fontSize: "0.9rem", marginTop: "30px" }}>
+              Browse by category:{" "}
+              {blogCategories.filter((cat) => cat !== "All").map((cat, i) => (
+                <span key={cat}>
+                  {i > 0 ? " · " : ""}
+                  <Link href={`/blog/category/${categorySlug(cat)}`} style={{ color: "var(--primary)", fontWeight: "600" }}>{cat}</Link>
+                </span>
+              ))}
+            </p>
           </div>
         </section>
       )}
@@ -252,7 +324,7 @@ export default function BlogPage() {
       <section style={{ background: "var(--dark-navy)", padding: "80px 0", color: "white", textAlign: "center" }}>
         <div className="container">
           <h2 style={{ fontSize: "2.6rem", fontWeight: "800", marginBottom: "20px", color: "white" }}>
-            Ready to Dominate Your Local Search Results?
+            Ready to Improve Your Local Search Visibility?
           </h2>
           <p style={{ fontSize: "1.15rem", maxWidth: "650px", margin: "0 auto 40px", color: "rgba(255,255,255,0.9)", lineHeight: "1.7" }}>
             Don&apos;t just read about SEO — let Ahmad Local SEO Expert implement a custom, data-driven local SEO roadmap for your business.
@@ -260,6 +332,9 @@ export default function BlogPage() {
           <div style={{ display: "flex", justifyContent: "center", gap: "20px", flexWrap: "wrap" }}>
             <Link href="/seo-audit" className="btn btn-call-white" style={{ padding: "16px 36px" }}>
               Book Free Consultation <ArrowRight size={18} />
+            </Link>
+            <Link href="/packages" className="btn btn-call-white" style={{ padding: "16px 36px" }}>
+              View Packages <ArrowRight size={18} />
             </Link>
             <a
               href="tel:+923196902479"
