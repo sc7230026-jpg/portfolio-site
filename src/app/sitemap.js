@@ -11,6 +11,7 @@ export default function sitemap() {
     { url: `${baseUrl}`, lastModified: currentDate, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/about`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/services`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${baseUrl}/services/local-seo-multan`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/case-studies`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.85 },
     { url: `${baseUrl}/portfolio`, lastModified: currentDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/blog`, lastModified: currentDate, changeFrequency: "daily", priority: 0.8 },

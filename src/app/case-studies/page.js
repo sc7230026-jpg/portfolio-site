@@ -113,6 +113,15 @@ export default function CaseStudiesPage() {
                     {study.summary}
                   </p>
 
+                  {/* Services Provided */}
+                  <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "25px" }}>
+                    <span style={{ fontSize: "0.8rem", fontWeight: "800", letterSpacing: "1px", textTransform: "uppercase", color: "var(--text-muted)", alignSelf: "center" }}>Services:</span>
+                    {study.servicesProvided.map((service, sIdx) => (
+                      <span key={sIdx} style={{ background: "rgba(16, 96, 208, 0.08)", color: "var(--dark-navy)", borderRadius: "100px", padding: "6px 14px", fontSize: "0.82rem", fontWeight: "600" }}>{service}</span>
+                    ))}
+                  </div>
+
+                  <h3 style={{ fontSize: "1.15rem", marginBottom: "15px", color: "var(--dark-navy)" }}>Results {study.timeframe ? <span style={{ color: "var(--text-muted)", fontWeight: "500", fontSize: "0.95rem" }}>({study.timeframe})</span> : null}</h3>
                   {/* Metrics Grid */}
                   <div style={{ 
                     display: "grid", 

@@ -79,21 +79,24 @@ export default function Home() {
       desc: "Learn what local SEO is, how it works, and why every business needs Google Maps optimization to attract customers.",
       date: "August 20, 2026",
       readTime: "8 min read",
-      path: "/blog/what-is-local-seo"
+      path: "/blog/what-is-local-seo",
+      image: "/blog/what-is-local-seo.svg"
     },
     {
       title: "How to Optimize Your Google Business Profile for Local SEO",
       desc: "Step-by-step blueprint to optimize your Google Business Profile to rank in the coveted Local 3-Pack.",
       date: "August 18, 2026",
       readTime: "7 min read",
-      path: "/blog/google-business-profile-optimization"
+      path: "/blog/google-business-profile-optimization",
+      image: "/blog/google-business-profile-optimization.svg"
     },
     {
       title: "What Are Backlinks and Why Are They Important for SEO?",
       desc: "Understand how backlinks build domain authority, drive referral traffic, and improve Google rankings.",
       date: "August 15, 2026",
       readTime: "6 min read",
-      path: "/blog/what-are-backlinks"
+      path: "/blog/what-are-backlinks",
+      image: "/blog/what-are-backlinks.svg"
     }
   ];
 
@@ -147,7 +150,7 @@ export default function Home() {
             <h1>Local SEO Expert in Multan – Dominate Your Market with <em>Precision SEO</em></h1>
             <p className="lead">Double your organic leads and traffic. I help local businesses in Multan and across Pakistan rank on the first page of Google through professional Local SEO services and Google Business Profile optimization.</p>
             <div style={{display:"flex",gap:14,flexWrap:"wrap",marginTop:32}}>
-              <a href="#contact" className="btn-gold">Book Free Consultation <ArrowRight size={18} /></a>
+              <Link href="/seo-audit" className="btn-gold">Get Your Free SEO Audit <ArrowRight size={18} /></Link>
               <a href="https://wa.me/923196902479" target="_blank" rel="noopener noreferrer" className="btn-line" style={{color:"#fff",borderColor:"rgba(255,255,255,.5)"}}><MessageSquare size={18} /> Chat on WhatsApp Now</a>
             </div>
             <div style={{display:"flex",gap:34,marginTop:42,flexWrap:"wrap"}}>
@@ -183,6 +186,7 @@ export default function Home() {
                 <Link href={s.path} style={{color:"#1060D0",fontWeight:700,textDecoration:"none"}}>Learn More <ArrowRight size={15} style={{verticalAlign:"-2px"}} /></Link>
               </div>))}
           </div>
+          <div className="center" style={{marginTop:40}}><Link href="/services/local-seo-multan" className="btn-line">Local SEO Expert in Multan <ArrowRight size={16} /></Link></div>
         </div>
       </section>
 
@@ -231,7 +235,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section>
+      <section className="white">
         <div className="wrap">
           <div className="center"><div className="eyebrow">The Comparison</div>
           <h2>Premium SEO Agency vs. Managing SEO In-House</h2></div>
@@ -250,6 +254,19 @@ export default function Home() {
         </div>
       </section>
 
+      <section style={{padding:"70px 0"}}>
+        <div className="wrap">
+          <div style={{background:"linear-gradient(135deg,#003060,#1060D0)",borderRadius:26,padding:"48px 44px",display:"flex",gap:30,alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",boxShadow:"0 20px 50px rgba(0,48,96,.18)"}}>
+            <div style={{maxWidth:680}}>
+              <div className="eyebrow" style={{color:"#9cc8ff"}}>Start Free</div>
+              <h2 style={{color:"#fff",margin:"0 0 12px"}}>Not Sure Where You Stand on Google? Get a Free SEO Audit First</h2>
+              <p style={{color:"rgba(255,255,255,.85)",lineHeight:1.75,margin:0}}>Before you pay anything, see exactly what is holding your rankings back — keyword rankings, page speed, technical SEO health and your Google Business Profile, checked in one free report.</p>
+            </div>
+            <Link href="/seo-audit" className="btn-gold" style={{flexShrink:0}}>Claim Your Free SEO Audit <ArrowRight size={18} /></Link>
+          </div>
+        </div>
+      </section>
+
       <section className="white">
         <div className="wrap">
           <div className="center"><div className="eyebrow">Proven SEO Results</div>
@@ -257,8 +274,14 @@ export default function Home() {
           <p className="lead">See how we optimize local and international businesses to capture top Google rankings.</p></div>
           <div className="grid2">
             {caseStudies.map((c,i)=>(<div className="card" key={i}>
-              <div className="eyebrow">{c.niche}</div><h3 style={{fontSize:"1.8rem"}}>{c.growth}</h3><p>{c.description}</p>
-              <p style={{marginTop:14}}><strong>Before:</strong> {c.before}<br/><strong>After:</strong> {c.after}</p>
+              <div className="eyebrow">{c.niche}</div>
+              <div style={{fontSize:".75rem",fontWeight:800,letterSpacing:1.5,textTransform:"uppercase",color:"var(--muted)"}}>Result</div>
+              <h3 style={{fontSize:"1.8rem",color:"#1060D0",margin:"4px 0 10px"}}>{c.growth}</h3><p>{c.description}</p>
+              <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:14,marginTop:18}}>
+                <div style={{background:"rgba(0,48,96,.04)",borderRadius:14,padding:"14px 16px"}}><div style={{fontSize:".72rem",fontWeight:800,letterSpacing:1.2,textTransform:"uppercase",color:"var(--muted)",marginBottom:5}}>Before</div><strong style={{color:"#003060"}}>{c.before}</strong></div>
+                <div style={{background:"rgba(16,96,208,.08)",borderRadius:14,padding:"14px 16px"}}><div style={{fontSize:".72rem",fontWeight:800,letterSpacing:1.2,textTransform:"uppercase",color:"#1060D0",marginBottom:5}}>After</div><strong style={{color:"#003060"}}>{c.after}</strong></div>
+              </div>
+              <div style={{fontSize:".72rem",fontWeight:800,letterSpacing:1.2,textTransform:"uppercase",color:"var(--muted)",marginTop:18}}>Keywords Ranked</div>
               <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:14}}>{c.keywords.map((k,j)=>(<span key={j} style={{background:"rgba(16,96,208,.08)",borderRadius:100,padding:"5px 12px",fontSize:".78rem"}}>{k}</span>))}</div>
             </div>))}
           </div>
@@ -272,6 +295,7 @@ export default function Home() {
         <div className="wrap">
           <div className="center"><div className="eyebrow">SEO Resources</div><h2>Latest Local SEO Insights</h2></div>
           <div className="grid3">{blogPosts.map((b,i)=>(<div className="card" key={i}>
+            <img src={b.image} alt={b.title} loading="lazy" style={{width:"100%",height:"190px",objectFit:"cover",borderRadius:"14px",display:"block",marginBottom:"18px"}} />
             <div style={{fontSize:".8rem",color:"var(--muted)"}}>{b.date} · {b.readTime}</div>
             <h3>{b.title}</h3><p>{b.desc}</p>
             <Link href={b.path} style={{color:"#1060D0",fontWeight:700,textDecoration:"none"}}><BookOpen size={15} style={{verticalAlign:"-2px"}} /> Read Full Article</Link>

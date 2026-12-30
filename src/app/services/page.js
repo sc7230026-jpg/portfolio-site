@@ -70,6 +70,9 @@ export default function ServicesPage() {
             <a href="tel:+923196902479" className="btn btn-call-nav" aria-label="Call Now: 03196902479">
               <Phone size={16} /> +92 319 6902479
             </a>
+            <Link href="/services/local-seo-multan" className="btn btn-outline">
+              Local SEO Expert in Multan <ArrowRight size={18} />
+            </Link>
           </div>
         </div>
       </section>

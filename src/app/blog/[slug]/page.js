@@ -50,11 +50,13 @@ export async function generateMetadata({ params }) {
       publishedTime: post.date,
       authors: [post.author],
       siteName: "Ahmad Local SEO Expert",
+      images: [{ url: `${siteUrl}${post.image}`, width: 1200, height: 630, alt: post.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: post.metaTitle || post.title,
       description: post.metaDescription || post.excerpt,
+      images: [`${siteUrl}${post.image}`],
     },
   };
 }
@@ -228,6 +230,7 @@ export default async function BlogPostPage({ params }) {
         url: "https://ahmad-local-seo-expert.vercel.app/favicon.ico",
       },
     },
+    image: `https://ahmad-local-seo-expert.vercel.app${post.image}`,
     datePublished: post.date,
     dateModified: post.date,
     mainEntityOfPage: {
@@ -328,33 +331,16 @@ export default async function BlogPostPage({ params }) {
         </div>
       </section>
 
-      {/* Featured Image Placeholder */}
+      {/* Featured Image */}
       <section style={{ paddingBottom: "50px" }}>
         <div className="container" style={{ maxWidth: "880px" }}>
-          <div
-            style={{
-              width: "100%",
-              height: "320px",
-              borderRadius: "24px",
-              background: "var(--dark)",
-              border: "1px solid rgba(0, 48, 96, 0.2)",
-              boxShadow: "0 20px 40px rgba(0, 48, 96, 0.08)",
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              justifyContent: "center",
-              color: "white",
-              padding: "30px",
-              textAlign: "center",
-              gap: "15px",
-            }}
-          >
-            <div style={{ width: "64px", height: "64px", borderRadius: "18px", background: "var(--primary-glow)", color: "var(--primary)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <BookOpen size={32} />
-            </div>
-            <h2 style={{ fontSize: "1.6rem", color: "white", margin: 0, maxWidth: "600px" }}>{post.title}</h2>
-            <span style={{ color: "var(--primary)", fontWeight: "600", fontSize: "0.9rem" }}>Ahmad Local SEO Expert Knowledge Hub • {post.category}</span>
-          </div>
+          <img
+            src={post.image}
+            alt={post.title}
+            width={1200}
+            height={630}
+            style={{ width: "100%", height: "auto", borderRadius: "24px", display: "block", boxShadow: "0 20px 40px rgba(0, 48, 96, 0.08)" }}
+          />
         </div>
       </section>
 
@@ -463,6 +449,12 @@ export default async function BlogPostPage({ params }) {
                     boxShadow: "var(--shadow)",
                   }}
                 >
+                  <img
+                    src={rPost.image}
+                    alt={rPost.title}
+                    loading="lazy"
+                    style={{ width: "100%", height: "170px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "18px" }}
+                  />
                   <span style={{ color: "var(--primary)", fontWeight: "700", fontSize: "0.8rem", marginBottom: "10px", textTransform: "uppercase" }}>
                     {rPost.category}
                   </span>

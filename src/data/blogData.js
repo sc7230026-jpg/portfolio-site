@@ -17,6 +17,7 @@ export const blogCategories = [
 export const blogPosts = [
   {
     slug: "what-is-local-seo",
+    image: "/blog/what-is-local-seo.svg",
     title: "What Is Local SEO? A Beginner's Guide to Ranking in Google Maps",
     excerpt: "Local SEO helps your business appear in local search results and Google Maps. Learn what local SEO is, how it works, and why every local business needs it.",
     category: "Local SEO",
@@ -87,6 +88,7 @@ Local SEO is one of the most cost-effective marketing strategies for local busin
   },
   {
     slug: "google-business-profile-optimization",
+    image: "/blog/google-business-profile-optimization.svg",
     title: "How to Optimize Your Google Business Profile for Local SEO",
     excerpt: "Your Google Business Profile is the most important free tool for local visibility. Learn how to fully optimize it for maximum local search rankings.",
     category: "Google Business Profile",
@@ -138,6 +140,7 @@ Google Posts appear on your profile and signal to Google that your business is a
   },
   {
     slug: "what-are-backlinks",
+    image: "/blog/what-are-backlinks.svg",
     title: "What Are Backlinks and Why Are They Important for SEO?",
     excerpt: "Backlinks are one of the most important ranking factors in SEO. Learn what they are, why they matter, and how to build quality backlinks for your website.",
     category: "Off-Page SEO",
@@ -177,6 +180,7 @@ Backlinks remain one of Google's top ranking signals:
   },
   {
     slug: "on-page-seo-guide",
+    image: "/blog/on-page-seo-guide.svg",
     title: "On-Page SEO: Complete Guide for Beginners",
     excerpt: "Master the fundamentals of on-page SEO. Learn how to optimize your title tags, meta descriptions, headings, content, images, and internal links.",
     category: "On-Page SEO",
@@ -218,6 +222,7 @@ On-page SEO refers to the practice of optimizing individual web pages to rank hi
   },
   {
     slug: "how-to-find-right-keywords",
+    image: "/blog/how-to-find-right-keywords.svg",
     title: "How to Find the Right Keywords for Your Business",
     excerpt: "Keyword research is the foundation of SEO. Learn how to find profitable keywords that your potential customers are actually searching for.",
     category: "Keyword Research",
@@ -248,6 +253,7 @@ Keyword research helps you identify the exact phrases potential buyers type into
   },
   {
     slug: "technical-seo-checklist",
+    image: "/blog/technical-seo-checklist.svg",
     title: "Technical SEO Checklist for Small Businesses",
     excerpt: "Technical SEO ensures search engines can crawl and index your website properly. Use this checklist to identify and fix common technical SEO issues.",
     category: "Technical SEO",
@@ -282,6 +288,7 @@ Technical SEO focuses on server, rendering, and indexing optimizations that make
   },
   {
     slug: "improve-google-maps-ranking",
+    image: "/blog/improve-google-maps-ranking.svg",
     title: "How to Improve Your Google Maps Ranking",
     excerpt: "Want your business to appear in the Google Maps Local 3-Pack? Here are proven strategies to boost your Google Maps visibility and attract more local customers.",
     category: "Google Business Profile",
@@ -306,6 +313,7 @@ The Google Maps 3-Pack is the most prominent position in local search. It captur
   },
   {
     slug: "seo-vs-local-seo",
+    image: "/blog/seo-vs-local-seo.svg",
     title: "SEO vs Local SEO: What's the Difference?",
     excerpt: "SEO and Local SEO share common principles but target different audiences. Understand the key differences to choose the right strategy for your business.",
     category: "Local SEO",
@@ -329,6 +337,7 @@ Local SEO targets proximity-based queries like "near me" or "[service] in [city]
   },
   {
     slug: "internal-linking-seo",
+    image: "/blog/internal-linking-seo.svg",
     title: "How Internal Linking Helps SEO",
     excerpt: "Internal links are one of the most underrated SEO strategies. Learn how proper internal linking improves rankings, user experience, and site structure.",
     category: "On-Page SEO",
@@ -355,6 +364,7 @@ Internal links connect one page of your website to another page within the same 
   },
   {
     slug: "seo-friendly-content",
+    image: "/blog/seo-friendly-content.svg",
     title: "How to Write SEO-Friendly Content",
     excerpt: "Writing for SEO doesn't mean stuffing keywords. Learn how to create content that ranks well on Google while providing genuine value to readers.",
     category: "Content Marketing",
@@ -378,6 +388,7 @@ SEO-friendly content satisfies both search engine indexing algorithms and human 
   },
   {
     slug: "top-free-seo-tools",
+    image: "/blog/top-free-seo-tools.svg",
     title: "10 Best Free SEO Tools to Grow Your Online Visibility",
     excerpt: "Discover the top free SEO tools for keyword research, rank tracking, technical audits, and competitor analysis in 2026.",
     category: "SEO Tools",
@@ -402,6 +413,7 @@ You don't need an expensive enterprise software stack to improve your Google ran
   },
   {
     slug: "digital-marketing-strategies-growth",
+    image: "/blog/digital-marketing-strategies-growth.svg",
     title: "Digital Marketing Strategies to Scale Local Businesses",
     excerpt: "Learn how combining Local SEO, Google Ads, and social media creates a high-converting lead generation engine for local companies.",
     category: "Digital Marketing",

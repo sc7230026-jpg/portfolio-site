@@ -109,6 +109,12 @@ export default async function BlogCategoryPage({ params }) {
                   }}
                 >
                   <div>
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      loading="lazy"
+                      style={{ width: "100%", height: "180px", objectFit: "cover", borderRadius: "14px", display: "block", marginBottom: "20px" }}
+                    />
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "15px", fontSize: "0.85rem", color: "var(--text-muted)" }}>
                       <span style={{ background: "var(--light-blue)", color: "var(--primary)", padding: "4px 10px", borderRadius: "50px", fontWeight: "600" }}>
                         {post.category}

@@ -116,39 +116,13 @@ export default function BlogPage() {
                 </div>
               </div>
 
-              {/* Right Visual Image Placeholder */}
-              <div
-                style={{
-                  background: "var(--dark)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  padding: "40px",
-                  position: "relative",
-                  borderLeft: "1px solid rgba(255,255,255,0.05)",
-                }}
-              >
-                <div
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    minHeight: "260px",
-                    borderRadius: "20px",
-                    background: "rgba(16, 96, 208, 0.08)",
-                    border: "2px dashed rgba(16, 96, 208, 0.3)",
-                    display: "flex",
-                    flexDirection: "column",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    gap: "12px",
-                    textAlign: "center",
-                    padding: "20px",
-                  }}
-                >
-                  <Search size={48} style={{ color: "var(--primary)" }} />
-                  <span style={{ color: "white", fontWeight: "700", fontSize: "1.2rem" }}>Google Maps Local 3-Pack</span>
-                  <span style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.85rem" }}>Complete Ranking Strategy & Blueprint</span>
-                </div>
+              {/* Right Featured Image */}
+              <div style={{ position: "relative", minHeight: "300px", background: "white", display: "flex", alignItems: "center", overflow: "hidden", minWidth: 0 }}>
+                <img
+                  src={featuredPost.image}
+                  alt={featuredPost.title}
+                  style={{ width: "100%", maxWidth: "100%", height: "auto", display: "block" }}
+                />
               </div>
             </div>
           </div>
@@ -184,33 +158,14 @@ export default function BlogPage() {
                   boxShadow: "var(--shadow)",
                 }}
               >
-                {/* Image Placeholder */}
-                <div
-                  style={{
-                    height: "180px",
-                    background: "linear-gradient(135deg, var(--light) 0%, var(--light) 100%)",
-                    borderBottom: "1px solid rgba(0, 48, 96, 0.12)",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    position: "relative",
-                    padding: "20px",
-                  }}
-                >
-                  <div
-                    style={{
-                      width: "60px",
-                      height: "60px",
-                      borderRadius: "16px",
-                      background: "var(--primary-glow)",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: "var(--primary)",
-                    }}
-                  >
-                    <BookOpen size={28} />
-                  </div>
+                {/* Card Image */}
+                <div style={{ height: "200px", position: "relative", borderBottom: "1px solid rgba(0, 48, 96, 0.12)" }}>
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    loading="lazy"
+                    style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                  />
                   <span
                     style={{
                       position: "absolute",
