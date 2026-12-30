@@ -46,6 +46,7 @@ export default function Navbar() {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Services", path: "/services", hasDropdown: true },
+    { name: "Packages", path: "/packages" },
     { name: "Case Studies", path: "/case-studies" },
     { name: "Portfolio", path: "/portfolio" },
     { name: "Blog", path: "/blog" },

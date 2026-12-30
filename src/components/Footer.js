@@ -7,6 +7,8 @@ const quickLinks = [
   { href: "/about", label: "About Us" },
   { href: "/services", label: "All Services" },
   { href: "/services/local-seo-multan", label: "Local SEO in Multan" },
+  { href: "/packages", label: "Packages" },
+  { href: "/tools", label: "Free SEO Tools" },
   { href: "/case-studies", label: "Case Studies" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/blog", label: "Blog Articles" },
