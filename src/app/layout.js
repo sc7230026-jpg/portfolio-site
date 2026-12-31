@@ -75,6 +75,12 @@ export default function RootLayout({ children }) {
     },
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61596952538275",
+      "https://www.instagram.com/ahmadlocalseoerpert/",
+      "https://www.threads.com/@ahmadlocalseoerpert",
+      "https://uk.pinterest.com/ahmadlocalseoexpert/",
+      "https://x.com/ahmadlocalseo",
+      "https://www.youtube.com/@ahmadlocalseoexpert",
+      "https://www.quora.com/profile/Ahmad-Local-SEO-Expert",
       "https://share.google/dky0iUJ80iS5IvN25"
     ],
     "hasMap": "https://share.google/dky0iUJ80iS5IvN25",
