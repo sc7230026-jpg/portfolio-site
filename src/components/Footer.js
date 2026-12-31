@@ -48,22 +48,6 @@ export default function Footer() {
             </p>
             <div className="footer-socials">
               <a
-                href="tel:+923196902479"
-                className="footer-social"
-                title="Call +92 319 6902479"
-                aria-label="Call Ahmad Local SEO Expert"
-              >
-                <Phone size={18} aria-hidden="true" />
-              </a>
-              <a
-                href="mailto:musk01615@gmail.com"
-                className="footer-social"
-                title="Email musk01615@gmail.com"
-                aria-label="Email Ahmad Local SEO Expert"
-              >
-                <Mail size={18} aria-hidden="true" />
-              </a>
-              <a
                 href="https://wa.me/923196902479"
                 target="_blank"
                 rel="noopener noreferrer"
