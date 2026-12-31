@@ -123,6 +123,116 @@ Claim and complete your Google Business Profile, make sure your website's servic
     `,
   },
   {
+    slug: "local-seo-checklist",
+    image: "/blog/local-seo-checklist.svg",
+    title: "Local SEO Checklist: 15 Steps to Rank Higher on Google Maps",
+    excerpt: "A practical local SEO checklist in the right order: Google Business Profile, reviews, service pages, citations, local links and tracking — with a priority table.",
+    category: "Local SEO",
+    author: "Ahmad",
+    date: "December 31, 2026",
+    dateModified: "December 31, 2026",
+    readTime: "6 min read",
+    featured: false,
+    metaTitle: "Local SEO Checklist: 15 Steps for Google Maps",
+    metaDescription: "Use this local SEO checklist to rank higher on Google Maps: profile, category, reviews, service pages, citations, local links and tracking, in priority order.",
+    content: `
+## The Short Answer
+
+A **local SEO checklist** is the ordered list of fixes that helps your business show up when nearby customers search on Google Search and Google Maps. Work through it in order: claim and complete your Google Business Profile, choose the right category, keep your name, address and phone number consistent everywhere, build a steady flow of genuine reviews, publish service pages that match what you sell, and track calls and enquiries so you know what is working. Google explains local ranking with three factors — relevance, distance and prominence — and this checklist is built around the two you control: relevance and prominence. If you want the background first, read [what local SEO is](/blog/what-is-local-seo); if you want it done for you, our [local SEO services](/services/local-seo) cover every step below.
+
+## Before You Start: What This Checklist Can and Cannot Do
+
+This checklist improves how well Google understands and trusts your business. It cannot guarantee a position, because results change with the searcher's location, and you cannot pay Google for a better local ranking — ads are separate and labelled. Distance also matters: a competitor standing next to the searcher usually has an advantage no checklist removes. What the steps below do is make sure you win the searches where distance is roughly equal, instead of losing them to a more complete, better reviewed competitor.
+
+## Part 1: Google Business Profile (Steps 1–5)
+
+Your Google Business Profile is the listing that appears in Maps and the Local Pack, so it comes first. Our full guide to [Google Business Profile optimization](/blog/google-business-profile-optimization) covers each field in detail.
+
+### 1. Claim and verify your profile
+Make sure you own the profile and it is verified. An unclaimed or duplicate listing splits your reviews and confuses Google about which business is real.
+
+### 2. Choose the most specific primary category
+Your primary category is one of the strongest relevance signals. Pick the category that describes what you are, not everything you might sell, then add secondary categories only for services you genuinely offer.
+
+### 3. Complete every field
+Add your services with short descriptions, accurate opening hours including holidays, service areas you actually cover, attributes that apply, and a description that says what you do and who it is for, written for people rather than stuffed with keywords.
+
+### 4. Use your real business name
+Do not add cities or service words to your business name to chase rankings. That breaks Google's guidelines and risks the profile being edited or suspended.
+
+### 5. Add real photos regularly
+Photos of your premises, team and finished work help customers choose you. Add fresh photos over time instead of uploading everything once and never returning.
+
+## Part 2: Reviews (Steps 6–8)
+
+### 6. Ask every happy customer for a review
+A steady flow of recent, genuine reviews beats a sudden burst followed by silence. Ask soon after the job, while the experience is fresh, and make it easy with a direct review link.
+
+### 7. Reply to every review
+Thank positive reviewers by name and respond calmly and helpfully to negative ones. Replies show future customers — and Google — that the business is active and cares.
+
+### 8. Never buy or fake reviews
+Paid, incentivised or invented reviews break Google's rules and can get reviews removed or the profile restricted. There is no safe shortcut here.
+
+## Part 3: Your Website (Steps 9–11)
+
+### 9. Publish a page for each core service
+Google cross-checks your profile against your website. A dedicated page for each main service, answering what it includes, what it costs and who it is for, strengthens the match between searches and your business.
+
+### 10. Match your contact details exactly
+Your business name, address and phone number on your website should match your profile exactly, including in the footer and contact page. Small differences quietly undermine trust.
+
+### 11. Make the site fast and usable on mobile
+Most local searches happen on phones. Clear call buttons, readable text, fast loading and working contact forms turn visibility into enquiries instead of bounces.
+
+## Part 4: Citations and Local Links (Steps 12–13)
+
+### 12. Keep citations consistent
+A citation is a mention of your name, address and phone number on another website — directories, industry listings and local guides. Fix old addresses and phone numbers on the main listings first, then build accurate listings on relevant ones.
+
+### 13. Earn relevant local links
+Links from suppliers, partners, community organisations and local news tell Google your business is a real part of its area. A handful of relevant links is worth more than hundreds of generic ones.
+
+## Part 5: Tracking (Steps 14–15)
+
+### 14. Track calls, directions and enquiries
+Rankings vary by where the searcher stands, so judge progress by actions: calls from your profile, direction requests, form submissions and booked jobs. Check your profile performance and website analytics monthly.
+
+### 15. Review and repeat quarterly
+Local SEO is not a one-time fix. Each quarter, recheck categories and services, refresh photos, review new competitors, and keep reviews flowing. Consistency is what separates businesses that stay visible from those that fade.
+
+## Priority Table: Where to Start
+
+| Priority | Steps | Why first |
+|---|---|---|
+| Do this week | 1–5 Profile claim, category, completeness | Biggest relevance gains, mostly free |
+| Do this month | 6–8 Reviews, 9–11 Service pages and matching details | Builds prominence and conversion |
+| Ongoing | 12–13 Citations and local links | Trust builds gradually |
+| Monthly | 14–15 Tracking and quarterly review | Proves what is working |
+
+## Frequently Asked Questions
+
+### What is a local SEO checklist?
+It is an ordered list of the fixes that help a business appear in Google Search and Maps for nearby customers: a complete Google Business Profile, consistent business details, genuine reviews, matching service pages, citations, local links and tracking.
+
+### How long does local SEO take to work?
+Profile completeness fixes can help within weeks. Reviews, citations and links build over months because they depend on real customers and real websites. Judge progress over a quarter by calls and enquiries, not by one ranking check.
+
+### Can I do local SEO myself?
+Yes. The profile is free and most steps in this checklist cost time rather than money. Businesses usually hire help when they lack time, face strong competition, or want the work done consistently every month.
+
+### Does paying Google improve my Maps ranking?
+No. Google states there is no way to pay for a better local ranking. Ads are a separate, labelled product. Anyone selling a guaranteed Maps position is not being honest.
+
+### How much does local SEO cost?
+It depends on competition and how much foundation work is missing. As a concrete anchor, our published [local SEO packages](/packages) start at $149 per month with no setup fee.
+
+## Get Your Checklist Checked Free
+
+Not sure which steps your business is missing? Request a [free SEO audit](/seo-audit) and we will check your profile, reviews, citations and website against this checklist and show you the gaps within 24 hours — before you spend anything. If you would rather hand the whole list over, compare our [local SEO packages](/packages) starting at $149 per month, no setup fee, cancel anytime.
+    `,
+  },
+  {
     slug: "google-business-profile-optimization",
     image: "/blog/google-business-profile-optimization.svg",
     title: "How to Optimize Your Google Business Profile for Local SEO",
@@ -983,6 +1093,7 @@ export function getFeaturedPost() {
 
 // Cluster-aware related posts: same cluster first, then same category, then rest.
 const blogClusters = {
+  "local-seo-checklist": ["what-is-local-seo", "google-business-profile-optimization", "improve-google-maps-ranking"],
   "what-is-local-seo": ["seo-vs-local-seo", "google-business-profile-optimization", "improve-google-maps-ranking"],
   "google-business-profile-optimization": ["improve-google-maps-ranking", "what-is-local-seo", "seo-vs-local-seo"],
   "improve-google-maps-ranking": ["google-business-profile-optimization", "what-is-local-seo", "seo-vs-local-seo"],
