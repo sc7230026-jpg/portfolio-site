@@ -9,7 +9,7 @@ export const metadata = {
   title: "Local SEO Case Studies & Client Results | Ahmad Local SEO Expert",
   description: "Local SEO case studies from Ahmad Local SEO Expert: Google Business Profile, Google Maps ranking and SEO results for real estate, dental, HVAC and e-commerce businesses — with the strategy behind each result.",
   alternates: {
-    canonical: "https://ahmad-local-seo-expert.vercel.app/case-studies",
+    canonical: "https://www.ahmadlocalseoexpert.site/case-studies",
   },
 };
 
@@ -22,8 +22,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Case Studies", item: "https://ahmad-local-seo-expert.vercel.app/case-studies" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+    { "@type": "ListItem", position: 2, name: "Case Studies", item: "https://www.ahmadlocalseoexpert.site/case-studies" },
   ],
 };
 const serviceLinks = {

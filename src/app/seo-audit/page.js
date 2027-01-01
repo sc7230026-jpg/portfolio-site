@@ -129,13 +129,13 @@ export default function SeoAudit() {
     "@type": "Service",
     name: "Free Local SEO Audit",
     description: "Free local SEO audit covering Google Business Profile, Maps rankings, citations, reviews, website and competitor check with a prioritized fix list.",
-    provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
-    url: "https://ahmad-local-seo-expert.vercel.app/seo-audit",
+    provider: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
+    url: "https://www.ahmadlocalseoexpert.site/seo-audit",
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      url: "https://ahmad-local-seo-expert.vercel.app/seo-audit",
+      url: "https://www.ahmadlocalseoexpert.site/seo-audit",
     },
   };
 
@@ -143,8 +143,8 @@ export default function SeoAudit() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-      { "@type": "ListItem", position: 2, name: "Free Local SEO Audit", item: "https://ahmad-local-seo-expert.vercel.app/seo-audit" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+      { "@type": "ListItem", position: 2, name: "Free Local SEO Audit", item: "https://www.ahmadlocalseoexpert.site/seo-audit" },
     ],
   };
 

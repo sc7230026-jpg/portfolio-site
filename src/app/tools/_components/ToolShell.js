@@ -3,7 +3,7 @@ import { Check, X } from "lucide-react";
 import FaqSection from "@/components/FaqSection";
 import StructureTail from "@/components/StructureSections";
 
-const BASE = "https://ahmad-local-seo-expert.vercel.app";
+const BASE = "https://www.ahmadlocalseoexpert.site";
 
 // Shared shell for individual free-tool pages: breadcrumb, H1, answer-first
 // intro, the tool itself, how-to, honest does/doesn't trust block, visible

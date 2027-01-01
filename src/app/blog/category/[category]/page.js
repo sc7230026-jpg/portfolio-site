@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
     title: `${originalCat} Articles & Guides | Ahmad Local SEO Expert Blog`,
     description: `Read the latest expert articles, case studies, and actionable guides on ${originalCat} by Ahmad Local SEO Expert.`,
     alternates: {
-      canonical: `https://ahmad-local-seo-expert.vercel.app/blog/category/${category}`,
+      canonical: `https://www.ahmadlocalseoexpert.site/blog/category/${category}`,
     },
   };
 }

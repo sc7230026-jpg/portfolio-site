@@ -5,11 +5,11 @@ import ScrollTop from "@/components/ScrollTop";
 import AhmadChatbot from "@/components/AhmadChatbot";
 
 export const metadata = {
-  metadataBase: new URL("https://ahmad-local-seo-expert.vercel.app"),
+  metadataBase: new URL("https://www.ahmadlocalseoexpert.site"),
   title: "Local SEO Services | Ahmad Local SEO Expert – Premium SEO Agency",
   description: "Local SEO services for small businesses: Google Business Profile optimization, Google Maps ranking, citations and reviews. Packages from $149/month, no setup fee. Get a free local SEO audit.",
   icons: { icon: "/logo-icon.svg" },
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/" },
   openGraph: {
     title: "Local SEO Services | Ahmad Local SEO Expert – Premium SEO Agency",
     description: "Local SEO services for small businesses: Google Business Profile optimization, Google Maps ranking, citations and reviews. Packages from $149/month, no setup fee. Get a free local SEO audit.",
@@ -26,12 +26,12 @@ export default function RootLayout({ children }) {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "MarketingAgency",
-    "@id": "https://ahmad-local-seo-expert.vercel.app/#organization",
+    "@id": "https://www.ahmadlocalseoexpert.site/#organization",
     "name": "Ahmad Local SEO Expert",
     "description": "Global local SEO agency based in Pakistan, specialising in Local SEO, Google Business Profile optimization and Google Maps ranking for businesses in Pakistan, the USA, UK, Canada and Australia.",
-    "url": "https://ahmad-local-seo-expert.vercel.app/",
-    "logo": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
-    "image": "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
+    "url": "https://www.ahmadlocalseoexpert.site/",
+    "logo": "https://www.ahmadlocalseoexpert.site/logo-og.svg",
+    "image": "https://www.ahmadlocalseoexpert.site/logo-og.svg",
     "telephone": "+92 319 6902479",
     "email": "musk01615@gmail.com",
     "priceRange": "$149-$499",
@@ -63,15 +63,15 @@ export default function RootLayout({ children }) {
     ],
     "founder": {
       "@type": "Person",
-      "@id": "https://ahmad-local-seo-expert.vercel.app/#ahmad",
+      "@id": "https://www.ahmadlocalseoexpert.site/#ahmad",
       "name": "Ahmad",
       "jobTitle": "Local SEO Expert",
-      "worksFor": { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" }
+      "worksFor": { "@id": "https://www.ahmadlocalseoexpert.site/#organization" }
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Local SEO Packages",
-      "url": "https://ahmad-local-seo-expert.vercel.app/packages"
+      "url": "https://www.ahmadlocalseoexpert.site/packages"
     },
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61596952538275",
@@ -114,10 +114,10 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "@id": "https://ahmad-local-seo-expert.vercel.app/#website",
+              "@id": "https://www.ahmadlocalseoexpert.site/#website",
               name: "Ahmad Local SEO Expert",
-              url: "https://ahmad-local-seo-expert.vercel.app/",
-              publisher: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+              url: "https://www.ahmadlocalseoexpert.site/",
+              publisher: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
               inLanguage: "en",
             }),
           }}

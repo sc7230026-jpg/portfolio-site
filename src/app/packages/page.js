@@ -6,7 +6,7 @@ import FaqSection from "@/components/FaqSection";
 export const metadata = {
   title: "Local SEO Packages & Pricing | From $149/mo – Ahmad Local SEO Expert",
   description: "Transparent local SEO packages: Basic $149, Standard $299 and Premium $499 per month, no setup fee. GBP optimization, citations, reviews and monthly reporting included.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/packages" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/packages" },
 };
 
 export default function Packages() {
@@ -115,7 +115,7 @@ export default function Packages() {
     "@context": "https://schema.org",
     "@type": "OfferCatalog",
     name: "Local SEO Packages",
-    url: "https://ahmad-local-seo-expert.vercel.app/packages",
+    url: "https://www.ahmadlocalseoexpert.site/packages",
     itemListElement: plans.map((plan) => ({
       "@type": "Offer",
       name: plan.name,

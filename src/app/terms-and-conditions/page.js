@@ -6,7 +6,7 @@ export const metadata = {
   title: "Terms and Conditions | Ahmad Local SEO Expert",
   description: "Read the Terms and Conditions for Ahmad Local SEO Expert. Professional service agreements for SEO, web design, web development, and digital marketing.",
   alternates: {
-    canonical: "https://ahmad-local-seo-expert.vercel.app/terms-and-conditions",
+    canonical: "https://www.ahmadlocalseoexpert.site/terms-and-conditions",
   },
 };
 
@@ -36,7 +36,7 @@ export default function TermsAndConditionsPage() {
             <div>
               <h2 style={{ fontSize: "1.6rem", marginBottom: "15px", color: "var(--dark-navy)" }}>1. Agreement to Terms</h2>
               <p style={{ color: "var(--text-muted)" }}>
-                By accessing or using the website of Ahmad Local SEO Expert (https://ahmad-local-seo-expert.vercel.app/) or engaging our services, you agree to be bound by these Terms and Conditions. If you disagree with any part of these terms, you should discontinue use of our site and services.
+                By accessing or using the website of Ahmad Local SEO Expert (https://www.ahmadlocalseoexpert.site/) or engaging our services, you agree to be bound by these Terms and Conditions. If you disagree with any part of these terms, you should discontinue use of our site and services.
               </p>
             </div>
 

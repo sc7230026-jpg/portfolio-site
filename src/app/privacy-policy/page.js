@@ -6,7 +6,7 @@ export const metadata = {
   title: "Privacy Policy | Ahmad Local SEO Expert",
   description: "Read the Privacy Policy for Ahmad Local SEO Expert. Understand how we collect, use, and protect your personal data in accordance with international standards.",
   alternates: {
-    canonical: "https://ahmad-local-seo-expert.vercel.app/privacy-policy",
+    canonical: "https://www.ahmadlocalseoexpert.site/privacy-policy",
   },
 };
 

@@ -43,12 +43,12 @@ export async function generateMetadata({ params }) {
     title: service.metaTitle,
     description: service.metaDescription,
     alternates: {
-      canonical: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+      canonical: `https://www.ahmadlocalseoexpert.site/services/${service.slug}`,
     },
     openGraph: {
       title: service.metaTitle,
       description: service.metaDescription,
-      url: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+      url: `https://www.ahmadlocalseoexpert.site/services/${service.slug}`,
       type: "website",
       images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
     },
@@ -78,7 +78,7 @@ export default async function ServiceDetailPage({ params }) {
     "@type": "Service",
     name: service.title,
     description: service.shortDesc,
-    provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+    provider: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
     areaServed: [
       { "@type": "Country", name: "Pakistan" },
       { "@type": "Country", name: "United States" },
@@ -86,7 +86,7 @@ export default async function ServiceDetailPage({ params }) {
       { "@type": "Country", name: "Canada" },
       { "@type": "Country", name: "Australia" },
     ],
-    url: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}`,
+    url: `https://www.ahmadlocalseoexpert.site/services/${service.slug}`,
   };
 
   // Answer-first summaries, hand-written per core local SEO service only
@@ -104,9 +104,9 @@ export default async function ServiceDetailPage({ params }) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-      { "@type": "ListItem", position: 2, name: "Services", item: "https://ahmad-local-seo-expert.vercel.app/services" },
-      { "@type": "ListItem", position: 3, name: service.title, item: `https://ahmad-local-seo-expert.vercel.app/services/${service.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+      { "@type": "ListItem", position: 2, name: "Services", item: "https://www.ahmadlocalseoexpert.site/services" },
+      { "@type": "ListItem", position: 3, name: service.title, item: `https://www.ahmadlocalseoexpert.site/services/${service.slug}` },
     ],
   };
 

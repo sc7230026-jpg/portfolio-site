@@ -5,7 +5,7 @@ import { ValuesSection, NumbersSection, PortfolioSection } from "@/components/St
 export const metadata = {
   title: "Google My Business (GMB) Optimization | Rank in Google Maps | Ahmad Local SEO Expert",
   description: "Professional Google Business Profile optimization services for businesses worldwide. Get ranked in Google Maps Local 3-Pack, generate more calls, and dominate local search results.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/gmb-optimization" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/gmb-optimization" },
 };
 
 export default function GmbOptimization() {

@@ -5,7 +5,7 @@ import AuditChecklistTool from "./AuditChecklistTool";
 export const metadata = {
   title: "Free Google Business Profile Audit Checklist & Score | Ahmad Local SEO Expert",
   description: "Check your Google Business Profile in 2 minutes: answer 15 quick questions, get a self-check score and a prioritized fix list. Free, no Google login needed.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/tools/google-business-profile-audit" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/tools/google-business-profile-audit" },
 };
 
 export default function GoogleBusinessProfileAuditPage() {

@@ -3,7 +3,7 @@ import { targetLocations } from "@/data/locationsData";
 import { blogPosts } from "@/data/blogData";
 
 export default function sitemap() {
-  const baseUrl = "https://ahmad-local-seo-expert.vercel.app";
+  const baseUrl = "https://www.ahmadlocalseoexpert.site";
   const currentDate = new Date().toISOString().split("T")[0];
 
   // 1. Static Core Pages

@@ -6,11 +6,11 @@ import "../../cnx.css";
 export const metadata = {
   title: "Local SEO Expert in Multan | Google Maps Ranking",
   description: "Local SEO expert in Multan: Google Business Profile optimization, Google Maps ranking and local SEO services for Multan businesses. Packages from $149/month. Free SEO audit — call or WhatsApp +92 319 6902479.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/services/local-seo-multan" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/services/local-seo-multan" },
   openGraph: {
     title: "Local SEO Expert in Multan | Google Maps Ranking",
     description: "Local SEO expert in Multan: Google Business Profile optimization, Google Maps ranking and local SEO services for Multan businesses. Packages from $149/month. Free SEO audit — call or WhatsApp +92 319 6902479.",
-    url: "https://ahmad-local-seo-expert.vercel.app/services/local-seo-multan",
+    url: "https://www.ahmadlocalseoexpert.site/services/local-seo-multan",
     images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
   },
 };
@@ -21,18 +21,18 @@ const serviceSchema = {
   name: "Local SEO Services in Multan",
   serviceType: "Local SEO",
   description: "Local SEO, Google Business Profile optimization and Google Maps ranking services for businesses in Multan, Pakistan. Monthly packages from $149 with no setup fee.",
-  provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+  provider: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
   areaServed: { "@type": "City", name: "Multan" },
-  url: "https://ahmad-local-seo-expert.vercel.app/services/local-seo-multan",
+  url: "https://www.ahmadlocalseoexpert.site/services/local-seo-multan",
 };
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Services", item: "https://ahmad-local-seo-expert.vercel.app/services" },
-    { "@type": "ListItem", position: 3, name: "Local SEO in Multan", item: "https://ahmad-local-seo-expert.vercel.app/services/local-seo-multan" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://www.ahmadlocalseoexpert.site/services" },
+    { "@type": "ListItem", position: 3, name: "Local SEO in Multan", item: "https://www.ahmadlocalseoexpert.site/services/local-seo-multan" },
   ],
 };
 

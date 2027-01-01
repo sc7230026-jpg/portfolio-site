@@ -5,7 +5,7 @@ import SchemaTool from "./SchemaTool";
 export const metadata = {
   title: "Free Local Business Schema Generator (JSON-LD) | Ahmad Local SEO Expert",
   description: "Generate LocalBusiness schema markup for your website free — fill in your business details, copy the JSON-LD. No sign-up, nothing uploaded.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/tools/local-business-schema-generator" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/tools/local-business-schema-generator" },
 };
 
 export default function LocalBusinessSchemaGeneratorPage() {

@@ -5,7 +5,7 @@ import ReviewLinkTool from "./ReviewLinkTool";
 export const metadata = {
   title: "Free Google Review Link Generator | Ahmad Local SEO Expert",
   description: "Create a direct Google review link for your business in seconds. Free, no sign-up — paste your Place ID, copy the link and share it anywhere.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/tools/google-review-link-generator" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/tools/google-review-link-generator" },
 };
 
 export default function GoogleReviewLinkGeneratorPage() {

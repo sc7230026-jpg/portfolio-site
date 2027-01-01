@@ -56,4 +56,4 @@ User-agent: CCBot
 Allow: /
 Disallow: /api/
 
-Sitemap: https://ahmad-local-seo-expert.vercel.app/sitemap.xml
+Sitemap: https://www.ahmadlocalseoexpert.site/sitemap.xml

@@ -5,7 +5,7 @@ import ReviewCalculatorTool from "./ReviewCalculatorTool";
 export const metadata = {
   title: "Google Review Calculator — Reviews Needed for Your Target Rating | Ahmad Local SEO Expert",
   description: "Calculate how many 5-star reviews you need to reach your target Google rating, and how much one 1-star review hurts. Free, no sign-up.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/tools/google-review-calculator" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/tools/google-review-calculator" },
 };
 
 export default function GoogleReviewCalculatorPage() {

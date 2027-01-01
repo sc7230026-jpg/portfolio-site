@@ -26,7 +26,7 @@ BUSINESS CONTEXT & BRAND:
 - Contact Information:
   * Location: Pakistan (serving clients worldwide)
   * WhatsApp / Phone: +92 319 6902479
-  * Website: https://ahmad-local-seo-expert.vercel.app/
+  * Website: https://www.ahmadlocalseoexpert.site/
 
 CORE RULES & PERSONALITY:
 1. Professional, friendly, helpful, clear, concise, and trustworthy.

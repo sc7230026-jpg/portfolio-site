@@ -9,7 +9,7 @@ export const metadata = {
   title: "Our Work: SEO & Web Design Portfolio | Ahmad Local SEO Expert",
   description: "Recent local SEO, web design and e-commerce projects from Ahmad Local SEO Expert, with the reported outcome for each project and links to detailed case studies.",
   alternates: {
-    canonical: "https://ahmad-local-seo-expert.vercel.app/portfolio",
+    canonical: "https://www.ahmadlocalseoexpert.site/portfolio",
   },
 };
 
@@ -22,8 +22,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://ahmad-local-seo-expert.vercel.app/portfolio" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+    { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://www.ahmadlocalseoexpert.site/portfolio" },
   ],
 };
 

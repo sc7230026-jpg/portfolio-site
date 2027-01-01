@@ -39,7 +39,7 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const siteUrl = "https://ahmad-local-seo-expert.vercel.app";
+  const siteUrl = "https://www.ahmadlocalseoexpert.site";
   const canonicalUrl = `${siteUrl}/blog/${post.slug}`;
 
   return {
@@ -238,27 +238,27 @@ export default async function BlogPostPage({ params }) {
     description: post.excerpt,
     author: {
       "@type": "Person",
-      "@id": "https://ahmad-local-seo-expert.vercel.app/#ahmad",
+      "@id": "https://www.ahmadlocalseoexpert.site/#ahmad",
       name: "Ahmad",
       jobTitle: "Local SEO Expert",
-      url: "https://ahmad-local-seo-expert.vercel.app/about",
-      worksFor: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" }
+      url: "https://www.ahmadlocalseoexpert.site/about",
+      worksFor: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" }
     },
     publisher: {
       "@type": "Organization",
-      "@id": "https://ahmad-local-seo-expert.vercel.app/#organization",
+      "@id": "https://www.ahmadlocalseoexpert.site/#organization",
       name: "Ahmad Local SEO Expert",
       logo: {
         "@type": "ImageObject",
-        url: "https://ahmad-local-seo-expert.vercel.app/logo-og.svg",
+        url: "https://www.ahmadlocalseoexpert.site/logo-og.svg",
       },
     },
-    image: `https://ahmad-local-seo-expert.vercel.app${post.image}`,
+    image: `https://www.ahmadlocalseoexpert.site${post.image}`,
     datePublished: toISODate(post.date),
     dateModified: toISODate(post.dateModified || post.date),
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,
+      "@id": `https://www.ahmadlocalseoexpert.site/blog/${post.slug}`,
     },
   };
 
@@ -270,19 +270,19 @@ export default async function BlogPostPage({ params }) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://ahmad-local-seo-expert.vercel.app",
+        item: "https://www.ahmadlocalseoexpert.site",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: "https://ahmad-local-seo-expert.vercel.app/blog",
+        item: "https://www.ahmadlocalseoexpert.site/blog",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: post.title,
-        item: `https://ahmad-local-seo-expert.vercel.app/blog/${post.slug}`,
+        item: `https://www.ahmadlocalseoexpert.site/blog/${post.slug}`,
       },
     ],
   };

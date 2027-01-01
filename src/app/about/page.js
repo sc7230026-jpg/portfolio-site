@@ -8,7 +8,7 @@ import "../cnx.css";
 export const metadata = {
   title: "About Ahmad Local SEO Expert | Global Local SEO Agency",
   description: "Meet Ahmad Local SEO Expert, founded by Rana Ahmad. Local SEO, Google Business Profile optimization and web design for small businesses in Pakistan, the USA, UK, Canada and Australia — with transparent monthly reporting.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/about" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/about" },
 };
 
 const heroStats = [
@@ -55,23 +55,23 @@ const aboutFaqs = [
 const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "@id": "https://ahmad-local-seo-expert.vercel.app/about#webpage",
-  url: "https://ahmad-local-seo-expert.vercel.app/about",
+  "@id": "https://www.ahmadlocalseoexpert.site/about#webpage",
+  url: "https://www.ahmadlocalseoexpert.site/about",
   name: "About Ahmad Local SEO Expert",
-  about: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+  about: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
   mainEntity: {
     "@type": "Person",
     name: "Rana Ahmad",
     jobTitle: "Founder, Local SEO Expert",
-    worksFor: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+    worksFor: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
   },
 };
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-    { "@type": "ListItem", position: 2, name: "About", item: "https://ahmad-local-seo-expert.vercel.app/about" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+    { "@type": "ListItem", position: 2, name: "About", item: "https://www.ahmadlocalseoexpert.site/about" },
   ],
 };
 

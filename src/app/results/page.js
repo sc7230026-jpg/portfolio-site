@@ -5,7 +5,7 @@ import StructureTail from "@/components/StructureSections";
 export const metadata = {
   title: "SEO Results & Case Studies | Ahmad Local SEO Expert",
   description: "Explore our track record of ranking businesses at the top of Google search results with proven SEO results and case studies.",
-  alternates: { canonical: "https://ahmad-local-seo-expert.vercel.app/results" },
+  alternates: { canonical: "https://www.ahmadlocalseoexpert.site/results" },
 };
 
 export default function Results() {

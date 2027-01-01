@@ -34,12 +34,12 @@ export async function generateMetadata({ params }) {
     title: location.metaTitle,
     description: location.metaDescription,
     alternates: {
-      canonical: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}`,
+      canonical: `https://www.ahmadlocalseoexpert.site/locations/${location.slug}`,
     },
     openGraph: {
       title: location.metaTitle,
       description: location.metaDescription,
-      url: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}`,
+      url: `https://www.ahmadlocalseoexpert.site/locations/${location.slug}`,
       images: [{ url: "/logo-og.svg", alt: "Ahmad Local SEO Expert" }],
     },
   };
@@ -59,17 +59,17 @@ export default async function RegionalLocationPage({ params }) {
     name: `Local SEO Services for ${location.country} Businesses`,
     serviceType: "Local SEO",
     description: location.metaDescription,
-    provider: { "@id": "https://ahmad-local-seo-expert.vercel.app/#organization" },
+    provider: { "@id": "https://www.ahmadlocalseoexpert.site/#organization" },
     areaServed: { "@type": "Country", name: location.country },
-    url: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}`,
+    url: `https://www.ahmadlocalseoexpert.site/locations/${location.slug}`,
   };
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://ahmad-local-seo-expert.vercel.app/" },
-      { "@type": "ListItem", position: 2, name: `Local SEO in ${location.country}`, item: `https://ahmad-local-seo-expert.vercel.app/locations/${location.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.ahmadlocalseoexpert.site/" },
+      { "@type": "ListItem", position: 2, name: `Local SEO in ${location.country}`, item: `https://www.ahmadlocalseoexpert.site/locations/${location.slug}` },
     ],
   };
 
