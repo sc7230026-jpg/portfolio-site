@@ -46,7 +46,7 @@ export default function sitemap() {
   // 4. Dynamic Blog Post URLs
   const blogRoutes = (blogPosts || []).map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: post.date || currentDate,
+    lastModified: post.date ? new Date(post.date).toISOString().split("T")[0] : currentDate,
     changeFrequency: "monthly",
     priority: 0.7,
   }));
